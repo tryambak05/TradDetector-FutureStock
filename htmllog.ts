@@ -2,6 +2,7 @@ import fs from "fs/promises";
 import path from "path";
 import { StockWithScores } from "./stocktracker";
 import { StockItem } from "./types/stock-items.type";
+import { StockItemWithScore } from "./services/score.service";
 
 // 🔧 Helper: Get today's date as DDMMYYYY
 function getCurrentDateString(): string {
@@ -19,7 +20,7 @@ function getCurrentDateString(): string {
 }
 
 // 🔧 Helper: Generate HTML rows
-function generateTableRows(data: StockItem[], headers: string[]): string {
+function generateTableRows1(data: StockItemWithScore[], headers: string[]): string {
   return data
     .map(
       (row) => `
@@ -31,8 +32,30 @@ function generateTableRows(data: StockItem[], headers: string[]): string {
     .join("");
 }
 
+function generateTableRows(data: StockItem[], headers: string[]): string {
+  return data
+    .map(
+      (row) => `
+    <tr>
+      ${headers
+        .map((h) => {
+          const value = row[h] ?? "";
+
+          const numericValue = parseFloat(String(value).replace(/,/g, ""));
+          const isHighlight =
+            h.toLowerCase() === "latest" && numericValue > 80000;
+
+          return `<td style="${isHighlight ? "color:green" : ""}">${value}</td>`;
+        })
+        .join("")}
+    </tr>
+  `
+    )
+    .join("");
+}
+
 export async function updateFixedStockLogHTML(
-  data: StockItem[],
+  data: StockItemWithScore[],
   captionData: StockWithScores[],
   outputDir: string = "./logs"
 ): Promise<void> {
@@ -47,7 +70,7 @@ export async function updateFixedStockLogHTML(
   // Generate table rows
   const newTableBody = `
     <tbody>
-      ${generateTableRows(data, headers)}
+      ${generateTableRows1(data, headers)}
     </tbody>
   `.trim();
 

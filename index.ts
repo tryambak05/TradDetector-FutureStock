@@ -22,7 +22,7 @@ import { MarketStock } from "./models/market-data.model";
 import { StockData } from "./models/stock.model";
 import { updateFixedStockLogHTML } from "./htmllog";
 import { logDataToDailyFile } from "./logger";
-import { getScoredStocks } from "./services/score.service";
+import { getScoredStocks, getWithScoredStocks } from "./services/score.service";
 
 var cron = require("node-cron");
 // var EventLogger = require("node-windows").EventLogger;
@@ -172,6 +172,8 @@ async function runUnderlyingOI() {
       id: s.baseRank,
       symbol: s.symbol,
       avgInOI: parseFloat(s.avgInOI.toFixed(2)),
+      latestAvgInOI: parseFloat(s.latestOI.toFixed(2)),
+      rankAvgInOI: parseFloat(s.rankAvgInOI.toFixed(2)),
       changeInOI: parseFloat(s.changeInOI.toFixed(2)),
       latestOI: parseFloat(s.latestOI.toFixed(2)),
       latestRank: parseFloat(s.latestRank.toFixed(2)),
@@ -194,6 +196,8 @@ async function runUnderlyingOI() {
         id: s.baseRank,
         symbol: s.symbol,
         avgInOI: s.avgInOI,
+        latestAvgInOI: parseFloat(s.latestOI.toFixed(2)),
+        rankAvgInOI: parseFloat(s.rankAvgInOI.toFixed(2)),
         changeInOI: s.changeInOI,
         latestOI: s.latestOI,
         latestRank: s.latestRank,
@@ -205,9 +209,9 @@ async function runUnderlyingOI() {
           (s.rankChangePct * 1 + s.volumeChangePct * 0.01).toFixed(2)
         ),
       }))
-      .sort((a: any, b: any) => a.rankChangePct - b.rankChangePct);
+      .sort((a: any, b: any) => a.rankAvgInOI - b.rankAvgInOI);
 
-    const standardScoreStockItems = getScoredStocks(stockItems);
+    const standardScoreStockItems = getWithScoredStocks(stockItems);
 
     if (stockItems.length > 0) {
       await updateFixedStockLogHTML(
