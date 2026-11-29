@@ -1,0 +1,494 @@
+{
+  "generatedAt": "29/11/2026, 8:18:00 pm",
+  "buy": [
+    {
+      "symbol": "DATAPATTNS",
+      "pChange": 4.39,
+      "avgInOI": 61.2,
+      "priceRank": 3,
+      "oiRank": 1,
+      "combinedRank": 4
+    },
+    {
+      "symbol": "MAZDOCK",
+      "pChange": 4.02,
+      "avgInOI": 15.87,
+      "priceRank": 5,
+      "oiRank": 10,
+      "combinedRank": 15
+    },
+    {
+      "symbol": "SOLARINDS",
+      "pChange": 6.58,
+      "avgInOI": 11.06,
+      "priceRank": 1,
+      "oiRank": 16,
+      "combinedRank": 17
+    },
+    {
+      "symbol": "HAL",
+      "pChange": 3.35,
+      "avgInOI": 19.02,
+      "priceRank": 9,
+      "oiRank": 9,
+      "combinedRank": 18
+    },
+    {
+      "symbol": "ANGELONE",
+      "pChange": 5.03,
+      "avgInOI": 9.17,
+      "priceRank": 2,
+      "oiRank": 22,
+      "combinedRank": 24
+    },
+    {
+      "symbol": "BDL",
+      "pChange": 4.13,
+      "avgInOI": 7.71,
+      "priceRank": 4,
+      "oiRank": 25,
+      "combinedRank": 29
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "pChange": 2.09,
+      "avgInOI": 13.19,
+      "priceRank": 20,
+      "oiRank": 14,
+      "combinedRank": 34
+    },
+    {
+      "symbol": "GVT&D",
+      "pChange": 2.48,
+      "avgInOI": 9.83,
+      "priceRank": 18,
+      "oiRank": 18,
+      "combinedRank": 36
+    },
+    {
+      "symbol": "360ONE",
+      "pChange": 1.65,
+      "avgInOI": 22.23,
+      "priceRank": 31,
+      "oiRank": 6,
+      "combinedRank": 37
+    },
+    {
+      "symbol": "GLENMARK",
+      "pChange": 3.46,
+      "avgInOI": 5.58,
+      "priceRank": 8,
+      "oiRank": 32,
+      "combinedRank": 40
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "pChange": 3.08,
+      "avgInOI": 6.21,
+      "priceRank": 13,
+      "oiRank": 29,
+      "combinedRank": 42
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "pChange": 2.01,
+      "avgInOI": 6.66,
+      "priceRank": 21,
+      "oiRank": 28,
+      "combinedRank": 49
+    },
+    {
+      "symbol": "BANKINDIA",
+      "pChange": 1.38,
+      "avgInOI": 10.56,
+      "priceRank": 42,
+      "oiRank": 17,
+      "combinedRank": 59
+    },
+    {
+      "symbol": "CDSL",
+      "pChange": 0.83,
+      "avgInOI": 21.58,
+      "priceRank": 52,
+      "oiRank": 8,
+      "combinedRank": 60
+    },
+    {
+      "symbol": "TITAN",
+      "pChange": 0.95,
+      "avgInOI": 9.43,
+      "priceRank": 47,
+      "oiRank": 20,
+      "combinedRank": 67
+    },
+    {
+      "symbol": "OIL",
+      "pChange": 1.49,
+      "avgInOI": 3.76,
+      "priceRank": 35,
+      "oiRank": 45,
+      "combinedRank": 80
+    },
+    {
+      "symbol": "MAHABANK",
+      "pChange": 1.62,
+      "avgInOI": 3.69,
+      "priceRank": 32,
+      "oiRank": 48,
+      "combinedRank": 80
+    },
+    {
+      "symbol": "SRF",
+      "pChange": 1.71,
+      "avgInOI": 3.45,
+      "priceRank": 29,
+      "oiRank": 53,
+      "combinedRank": 82
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "pChange": 1.82,
+      "avgInOI": 3.38,
+      "priceRank": 27,
+      "oiRank": 56,
+      "combinedRank": 83
+    },
+    {
+      "symbol": "BEL",
+      "pChange": 1.72,
+      "avgInOI": 3.34,
+      "priceRank": 28,
+      "oiRank": 60,
+      "combinedRank": 88
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "pChange": 0.57,
+      "avgInOI": 7.01,
+      "priceRank": 64,
+      "oiRank": 26,
+      "combinedRank": 90
+    },
+    {
+      "symbol": "HINDALCO",
+      "pChange": 0.82,
+      "avgInOI": 4.33,
+      "priceRank": 53,
+      "oiRank": 39,
+      "combinedRank": 92
+    },
+    {
+      "symbol": "TATAELXSI",
+      "pChange": 0.43,
+      "avgInOI": 8.23,
+      "priceRank": 69,
+      "oiRank": 24,
+      "combinedRank": 93
+    },
+    {
+      "symbol": "COROMANDEL",
+      "pChange": 0.9,
+      "avgInOI": 3.73,
+      "priceRank": 49,
+      "oiRank": 46,
+      "combinedRank": 95
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "pChange": 0.7,
+      "avgInOI": 3.99,
+      "priceRank": 58,
+      "oiRank": 42,
+      "combinedRank": 100
+    },
+    {
+      "symbol": "VEDL",
+      "pChange": 3.07,
+      "avgInOI": 2.35,
+      "priceRank": 14,
+      "oiRank": 92,
+      "combinedRank": 106
+    },
+    {
+      "symbol": "TIINDIA",
+      "pChange": 1.4,
+      "avgInOI": 3.11,
+      "priceRank": 40,
+      "oiRank": 67,
+      "combinedRank": 107
+    },
+    {
+      "symbol": "LUPIN",
+      "pChange": 0.55,
+      "avgInOI": 3.84,
+      "priceRank": 65,
+      "oiRank": 43,
+      "combinedRank": 108
+    },
+    {
+      "symbol": "POLICYBZR",
+      "pChange": 1.41,
+      "avgInOI": 2.87,
+      "priceRank": 38,
+      "oiRank": 75,
+      "combinedRank": 113
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "pChange": 1.4,
+      "avgInOI": 2.87,
+      "priceRank": 41,
+      "oiRank": 76,
+      "combinedRank": 117
+    }
+  ],
+  "sell": [
+    {
+      "symbol": "HYUNDAI",
+      "pChange": -4.67,
+      "avgInOI": 32.84,
+      "priceRank": 1,
+      "oiRank": 4,
+      "combinedRank": 5
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "pChange": -3.99,
+      "avgInOI": 41.88,
+      "priceRank": 2,
+      "oiRank": 3,
+      "combinedRank": 5
+    },
+    {
+      "symbol": "SBICARD",
+      "pChange": -3.46,
+      "avgInOI": 22.05,
+      "priceRank": 3,
+      "oiRank": 7,
+      "combinedRank": 10
+    },
+    {
+      "symbol": "MPHASIS",
+      "pChange": -2.74,
+      "avgInOI": 22.82,
+      "priceRank": 12,
+      "oiRank": 5,
+      "combinedRank": 17
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "pChange": -3.03,
+      "avgInOI": 15.06,
+      "priceRank": 9,
+      "oiRank": 12,
+      "combinedRank": 21
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "pChange": -3.36,
+      "avgInOI": 9.58,
+      "priceRank": 4,
+      "oiRank": 19,
+      "combinedRank": 23
+    },
+    {
+      "symbol": "HAVELLS",
+      "pChange": -3.27,
+      "avgInOI": 8.52,
+      "priceRank": 5,
+      "oiRank": 23,
+      "combinedRank": 28
+    },
+    {
+      "symbol": "CUB",
+      "pChange": -2.47,
+      "avgInOI": 13.73,
+      "priceRank": 18,
+      "oiRank": 13,
+      "combinedRank": 31
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "pChange": -3.12,
+      "avgInOI": 5.97,
+      "priceRank": 7,
+      "oiRank": 30,
+      "combinedRank": 37
+    },
+    {
+      "symbol": "LTF",
+      "pChange": -2.33,
+      "avgInOI": 9.19,
+      "priceRank": 20,
+      "oiRank": 21,
+      "combinedRank": 41
+    },
+    {
+      "symbol": "UNOMINDA",
+      "pChange": -2.59,
+      "avgInOI": 3.83,
+      "priceRank": 15,
+      "oiRank": 44,
+      "combinedRank": 59
+    },
+    {
+      "symbol": "LTM",
+      "pChange": -1.97,
+      "avgInOI": 5.87,
+      "priceRank": 29,
+      "oiRank": 31,
+      "combinedRank": 60
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "pChange": -2.68,
+      "avgInOI": 3.5,
+      "priceRank": 14,
+      "oiRank": 51,
+      "combinedRank": 65
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "pChange": -1.67,
+      "avgInOI": 4.38,
+      "priceRank": 40,
+      "oiRank": 38,
+      "combinedRank": 78
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "pChange": -1.64,
+      "avgInOI": 5,
+      "priceRank": 43,
+      "oiRank": 36,
+      "combinedRank": 79
+    },
+    {
+      "symbol": "BRITANNIA",
+      "pChange": -2.31,
+      "avgInOI": 3.3,
+      "priceRank": 21,
+      "oiRank": 63,
+      "combinedRank": 84
+    },
+    {
+      "symbol": "SBIN",
+      "pChange": -1.12,
+      "avgInOI": 5.56,
+      "priceRank": 59,
+      "oiRank": 33,
+      "combinedRank": 92
+    },
+    {
+      "symbol": "LICI",
+      "pChange": -1.12,
+      "avgInOI": 5.5,
+      "priceRank": 60,
+      "oiRank": 34,
+      "combinedRank": 94
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "pChange": -2.54,
+      "avgInOI": 2.76,
+      "priceRank": 17,
+      "oiRank": 80,
+      "combinedRank": 97
+    },
+    {
+      "symbol": "GODREJCP",
+      "pChange": -3.02,
+      "avgInOI": 2.54,
+      "priceRank": 11,
+      "oiRank": 88,
+      "combinedRank": 99
+    },
+    {
+      "symbol": "MOTHERSON",
+      "pChange": -1.89,
+      "avgInOI": 3.28,
+      "priceRank": 36,
+      "oiRank": 64,
+      "combinedRank": 100
+    },
+    {
+      "symbol": "TATAPOWER",
+      "pChange": -1.07,
+      "avgInOI": 4.86,
+      "priceRank": 63,
+      "oiRank": 37,
+      "combinedRank": 100
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "pChange": -1.92,
+      "avgInOI": 3.13,
+      "priceRank": 35,
+      "oiRank": 66,
+      "combinedRank": 101
+    },
+    {
+      "symbol": "GODREJPROP",
+      "pChange": -3.06,
+      "avgInOI": 2.28,
+      "priceRank": 8,
+      "oiRank": 94,
+      "combinedRank": 102
+    },
+    {
+      "symbol": "TCS",
+      "pChange": -2.57,
+      "avgInOI": 2.57,
+      "priceRank": 16,
+      "oiRank": 87,
+      "combinedRank": 103
+    },
+    {
+      "symbol": "HDFCAMC",
+      "pChange": -0.7,
+      "avgInOI": 12.57,
+      "priceRank": 89,
+      "oiRank": 15,
+      "combinedRank": 104
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "pChange": -2.22,
+      "avgInOI": 2.65,
+      "priceRank": 23,
+      "oiRank": 85,
+      "combinedRank": 108
+    },
+    {
+      "symbol": "VOLTAS",
+      "pChange": -2.36,
+      "avgInOI": 2.41,
+      "priceRank": 19,
+      "oiRank": 90,
+      "combinedRank": 109
+    },
+    {
+      "symbol": "BSE",
+      "pChange": -1.14,
+      "avgInOI": 3.39,
+      "priceRank": 58,
+      "oiRank": 55,
+      "combinedRank": 113
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "pChange": -1.57,
+      "avgInOI": 3.1,
+      "priceRank": 47,
+      "oiRank": 69,
+      "combinedRank": 116
+    }
+  ],
+  "summary": {
+    "oiRecords": 224,
+    "priceRecords": 218,
+    "matchedRecords": 218,
+    "buyCount": 30,
+    "sellCount": 30
+  }
+}
