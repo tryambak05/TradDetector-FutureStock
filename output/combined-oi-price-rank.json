@@ -1,5 +1,5 @@
 {
-  "generatedAt": "29/11/2026, 8:18:00 pm",
+  "generatedAt": "30/11/2026, 1:15:05 am",
   "buy": [
     {
       "symbol": "DATAPATTNS",
@@ -149,9 +149,9 @@
       "symbol": "NAVINFLUOR",
       "pChange": 1.82,
       "avgInOI": 3.38,
-      "priceRank": 27,
+      "priceRank": 26,
       "oiRank": 56,
-      "combinedRank": 83
+      "combinedRank": 82
     },
     {
       "symbol": "BEL",
@@ -210,14 +210,6 @@
       "combinedRank": 106
     },
     {
-      "symbol": "TIINDIA",
-      "pChange": 1.4,
-      "avgInOI": 3.11,
-      "priceRank": 40,
-      "oiRank": 67,
-      "combinedRank": 107
-    },
-    {
       "symbol": "LUPIN",
       "pChange": 0.55,
       "avgInOI": 3.84,
@@ -226,20 +218,28 @@
       "combinedRank": 108
     },
     {
+      "symbol": "TIINDIA",
+      "pChange": 1.4,
+      "avgInOI": 3.11,
+      "priceRank": 41,
+      "oiRank": 67,
+      "combinedRank": 108
+    },
+    {
       "symbol": "POLICYBZR",
       "pChange": 1.41,
       "avgInOI": 2.87,
-      "priceRank": 38,
+      "priceRank": 39,
       "oiRank": 75,
-      "combinedRank": 113
+      "combinedRank": 114
     },
     {
       "symbol": "JSWSTEEL",
       "pChange": 1.4,
       "avgInOI": 2.87,
-      "priceRank": 41,
+      "priceRank": 40,
       "oiRank": 76,
-      "combinedRank": 117
+      "combinedRank": 116
     }
   ],
   "sell": [
@@ -279,9 +279,9 @@
       "symbol": "ASHOKLEY",
       "pChange": -3.03,
       "avgInOI": 15.06,
-      "priceRank": 9,
+      "priceRank": 10,
       "oiRank": 12,
-      "combinedRank": 21
+      "combinedRank": 22
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -335,25 +335,25 @@
       "symbol": "LTM",
       "pChange": -1.97,
       "avgInOI": 5.87,
-      "priceRank": 29,
+      "priceRank": 30,
       "oiRank": 31,
-      "combinedRank": 60
+      "combinedRank": 61
     },
     {
       "symbol": "PHOENIXLTD",
       "pChange": -2.68,
       "avgInOI": 3.5,
-      "priceRank": 14,
+      "priceRank": 13,
       "oiRank": 51,
-      "combinedRank": 65
+      "combinedRank": 64
     },
     {
       "symbol": "BANDHANBNK",
       "pChange": -1.67,
       "avgInOI": 4.38,
-      "priceRank": 40,
+      "priceRank": 41,
       "oiRank": 38,
-      "combinedRank": 78
+      "combinedRank": 79
     },
     {
       "symbol": "ADANIPORTS",
@@ -375,17 +375,17 @@
       "symbol": "SBIN",
       "pChange": -1.12,
       "avgInOI": 5.56,
-      "priceRank": 59,
+      "priceRank": 60,
       "oiRank": 33,
-      "combinedRank": 92
+      "combinedRank": 93
     },
     {
       "symbol": "LICI",
       "pChange": -1.12,
       "avgInOI": 5.5,
-      "priceRank": 60,
+      "priceRank": 59,
       "oiRank": 34,
-      "combinedRank": 94
+      "combinedRank": 93
     },
     {
       "symbol": "BLUESTARCO",
@@ -447,9 +447,9 @@
       "symbol": "HDFCAMC",
       "pChange": -0.7,
       "avgInOI": 12.57,
-      "priceRank": 89,
+      "priceRank": 90,
       "oiRank": 15,
-      "combinedRank": 104
+      "combinedRank": 105
     },
     {
       "symbol": "CHOLAFIN",

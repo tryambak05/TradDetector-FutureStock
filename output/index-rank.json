@@ -1,0 +1,65 @@
+{
+  "generatedAt": "30/11/2026, 1:15:05 am",
+  "indexRank": [
+    {
+      "index": "NIFTY INDIA DEFENCE",
+      "indexSymbol": "NIFTY IND DEFENCE",
+      "percentChange": 3.33,
+      "variation": 298.35
+    },
+    {
+      "index": "NIFTY50 TR 2X LEVERAGE",
+      "indexSymbol": "NIFTY50 TR 2X LEV",
+      "percentChange": -2.16,
+      "variation": -444.5
+    },
+    {
+      "index": "NIFTY50 PR 2X LEVERAGE",
+      "indexSymbol": "NIFTY50 PR 2X LEV",
+      "percentChange": -2.16,
+      "variation": -291.1
+    },
+    {
+      "index": "NIFTY IT",
+      "indexSymbol": "NIFTY IT",
+      "percentChange": -1.88,
+      "variation": -628.85
+    },
+    {
+      "index": "NIFTY50 USD",
+      "indexSymbol": "NIFTY50 USD",
+      "percentChange": -1.64,
+      "variation": -159.46
+    },
+    {
+      "index": "NIFTY AUTO",
+      "indexSymbol": "NIFTY AUTO",
+      "percentChange": -1.48,
+      "variation": -423.55
+    },
+    {
+      "index": "NIFTY GROWTH SECTORS 15",
+      "indexSymbol": "NIFTY GROWSECT 15",
+      "percentChange": -1.45,
+      "variation": -176.45
+    },
+    {
+      "index": "NIFTY SERVICES SECTOR",
+      "indexSymbol": "NIFTY SERV SECTOR",
+      "percentChange": -1.45,
+      "variation": -486
+    },
+    {
+      "index": "NIFTY50 SHARIAH",
+      "indexSymbol": "NIFTY50 SHARIAH",
+      "percentChange": -1.44,
+      "variation": -64.65
+    },
+    {
+      "index": "NIFTY REALTY",
+      "indexSymbol": "NIFTY REALTY",
+      "percentChange": -1.43,
+      "variation": -13.9
+    }
+  ]
+}
