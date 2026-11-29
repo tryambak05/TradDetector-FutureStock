@@ -7,6 +7,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "nodemon index.ts",
     "start:nse": "nodemon nse.ts",
+    "start:playground": "nodemon playground.ts",
+    "start:report":"nodemon generate-stock-performance.ts",
     "build": "tsc",
     "winsrv": "node traddetector.js",
     "bat": "call ./dist/run_expiry_dump.bat",

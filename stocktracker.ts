@@ -6,14 +6,17 @@ export interface StockDataWithChange extends StockData {
   baseRank: number;
   latestRank: number;
   rankChangePct: number;
+  baseAvgInOI: number;
+  latestAvgInOI: number;
   rankAvgInOI: number;
 }
 
 export interface StockReport {
   id: number;
   symbol: string;
+  baseAvgInOI: number;
   avgInOI: number;
-  latestAvgInOI: number;
+  rankAvgInOI: number;
   changeInOI: number;
   latestOI: number;
   latestRank: number;
@@ -100,6 +103,8 @@ export class StockTracker {
         baseRank,
         latestRank,
         rankChangePct,
+        baseAvgInOI,
+        latestAvgInOI,
         rankAvgInOI
       };
     });

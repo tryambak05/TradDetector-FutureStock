@@ -32,44 +32,75 @@ export function getScoredStocks(stocks: StockItem[]): StockItem[] {
 
 export type StockItemWithScore = StockItem & { score: number };
 
-export function getWithScoredStocks(stocks: StockItem[]): StockItemWithScore[] {
 
-  // ✅ only rank + latest
-  const rankList = stocks.map(s => Number(s.rankChangePct));
-  const changeList = stocks.map(s => Number(s.latest));
 
-  const mean_rank = calculateMean(rankList);
-  const mean_change = calculateMean(changeList);
+export function normalize(value: number, min: number, max: number): number {
+  if (max === min) return 1;
+  return (value - min) / (max - min);
+}
 
-  const std_rank = calculateStdDev(rankList, mean_rank);
-  const std_change = calculateStdDev(changeList, mean_change);
+export function logNormalize(value: number, min: number, max: number): number {
+  const logMin = Math.log(min + 1);
+  const logMax = Math.log(max + 1);
+  const logValue = Math.log(value + 1);
 
-  return stocks
-    .map((s): StockItemWithScore => {
+  if (logMax === logMin) return 1;
 
-      // ✅ lower rank is better → invert
-      const z_rank = -1 * calculateZScore(Number(s.rankChangePct), mean_rank, std_rank);
+  return (logValue - logMin) / (logMax - logMin);
+}
 
-      // ✅ higher latest is better
-      const z_change = calculateZScore(Number(s.changePct), mean_change, std_change);
+export function getWithScoredStocks(
+  stocks: StockItem[]
+): StockItemWithScore[] {
 
-      // ✅ rank priority 60%
-      const score = (0.6 * z_rank) + (0.4 * z_change);
+  if (stocks.length === 0) return [];
 
-      return { ...s, score: Number(score.toFixed(2)) };
-    })
-    .sort((a, b) => {
-      // 🔥 STRICT RULE (this is key)
+  const minAvgOI = Math.min(...stocks.map(s => Number(s.avgInOI)));
+  const maxAvgOI = Math.max(...stocks.map(s => Number(s.avgInOI)));
 
-      // 1. lowest rankChangePct first
-      const rankDiff = Number(a.rankChangePct) - Number(b.rankChangePct);
-      if (rankDiff !== 0) return rankDiff;
+  const minLatest = Math.min(...stocks.map(s => Number(s.latest)));
+  const maxLatest = Math.max(...stocks.map(s => Number(s.latest)));
 
-      // 2. highest latest (changePct)
-      const changeDiff = Number(b.latest) - Number(a.latest);
-      if (changeDiff !== 0) return changeDiff;
+  const normalize = (value: number, min: number, max: number) => {
+      if (max === min) return 1;
+      return (value - min) / (max - min);
+  };
 
-      // 3. fallback → score
-      return b.score - a.score;
-    });
+  const logNormalize = (value: number, min: number, max: number) => {
+      const logMin = Math.log(min + 1);
+      const logMax = Math.log(max + 1);
+      const logValue = Math.log(value + 1);
+
+      if (logMax === logMin) return 1;
+
+      return (logValue - logMin) / (logMax - logMin);
+  };
+
+  const scoredStocks = stocks.map(stock => {
+
+      // Make avgInOI more dominant
+      const avgScore = Math.pow(
+          normalize(Number(stock.avgInOI), minAvgOI, maxAvgOI),
+          2
+      );
+
+      const latestScore = logNormalize(
+        Number(stock.latest),
+          minLatest,
+          maxLatest
+      );
+
+      const score =
+          (
+              avgScore * 0.60 +
+              latestScore * 0.40
+          ) * 100;
+
+      return {
+          ...stock,
+          score: Number(score.toFixed(2))
+      };
+  });
+
+  return scoredStocks.sort((a, b) => b.score - a.score);
 }

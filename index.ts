@@ -1,855 +1,560 @@
-import * as fs from "fs";
-import * as path from "path";
-import WebSocket from "ws";
-import { exec } from "node:child_process";
 
-import { AngleOne } from "./angleone";
-import { StockReport, StockTracker } from "./stocktracker";
-import { OptionChain } from "./models/optionchain.model";
-import { GetCandleDataRequest } from "./models/getCandleData.request.model";
-import { GetLTPDataRequest } from "./models/getLtpData.request.model";
-import { TradBook } from "./models/tradbook.model";
-import { CandleTimeFrame } from "./models/candleTimeFrame.model";
-import { Candle, CandlestickAnatomy } from "./models/candle.model";
-import { TradConfig } from "./models/tradconfig.model";
-import { TOTP } from "totp-generator";
-import { json } from "node:stream/consumers";
-import { GainersLosersEnum } from "./models/gainersLosersEnum.model";
-import { GainersLosers, TradingSideEnum } from "./models/gainersLosers.model";
-import { Console } from "node:console";
-import { NseScraper } from "./nse";
-import { MarketStock } from "./models/market-data.model";
-import { StockData } from "./models/stock.model";
-import { updateFixedStockLogHTML } from "./htmllog";
-import { logDataToDailyFile } from "./logger";
-import { getScoredStocks, getWithScoredStocks } from "./services/score.service";
+import axios, { AxiosInstance } from "axios";
+import cron from "node-cron";
+import fs from "fs";
+import path from "path";
+import { generateStockPerformance } from "./generate-stock-performance";
 
-var cron = require("node-cron");
-// var EventLogger = require("node-windows").EventLogger;
-// var log = new EventLogger("Trad Detector");
+interface OIRecord {
+    symbol: string;
+    avgInOI: number;
+}
 
-// log.info('Basic information.');
-// log.warn('Watch out!');
-// log.error('Something went wrong.');
+interface PriceRecord {
+    symbol: string;
+    pChange: number;
+}
 
-var LocalStorage = require("node-localstorage").LocalStorage,
-  localStorage = new LocalStorage("./scratch");
-var angleOne = new AngleOne();
-var stockTracker = null;
+interface RankedStock {
+    symbol: string;
+    pChange: number;
+    avgInOI: number;
+    priceRank: number;
+    oiRank: number;
+    combinedRank: number;
+}
 
-var TOTPTOKEN = 0;
-const twoPm = new Date();
-twoPm.setHours(14, 0, 0, 0);
+interface ScannerResult {
+    generatedAt: string;
+    buy: RankedStock[];
+    sell: RankedStock[];
+    summary: {
+        oiRecords: number;
+        priceRecords: number;
+        matchedRecords: number;
+        buyCount: number;
+        sellCount: number;
+    };
+}
 
-let timeCount = 0;
+const OI_URL =
+    "https://www.nseindia.in/api/live-analysis-oi-spurts-underlyings";
 
-var openingCE = "";
-var openingPE = "";
+const PRICE_URL =
+    "https://www.nseindia.in/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=SECURITIES%20IN%20F%26O";
 
-var bigSpikeDobleStar = "";
-var prevMinTimeScan = "";
-
-var isRun = true;
-
-//================================================
-// ONLY CHANGE BELOW SETTING FOR TESTING
-//================================================
-
-var isTest = false;
-var strikeTest = 24000; // | 10500 | 47100
-var fromdate = "2025-09-05 10:35";
-var todate = "2025-09-05 10:50";
-var isBankex = false;
-
-//==================================================
-
-const wss = new WebSocket.Server({ port: isTest ? 226 : 503 });
-
-// create web socket server to send trad signal
-createWebSocketServer();
-
-var marketOpeningSignal = "09:01"; // Need to change 09:01
-var marketClosing = "15:59"; // Need to change 15:31
-
-var allTimeRunCronJob = "*/2 * * * *";
-var marketTimeRunCronJob = "*/5 9-15 * * 1-5";
-var diwaliTradingRunCronJob = "*/5 18-19 * * 1-5"; // Need to change
-
-cron.schedule(
-  isTest ? allTimeRunCronJob : marketTimeRunCronJob,
-  async () => {
-    // GENERATE TOKEN EVERY DAY AT ONCE
-    if (!localStorage.getItem("FirstRun")) {
-      angleOne.firstRun();
-      AngleOne.clearToken();
-      timeCount = 0;
-      // END
-    } else if (
-      angleOne.getDateFormat(new Date().toString()) !=
-      localStorage.getItem("FirstRun")
-    ) {
-      AngleOne.clearToken();
-      timeCount = 0;
-      localStorage.removeItem("FirstRun");
-      localStorage.removeItem("TradSignal");
-      angleOne.firstRun();
-    }
-
-    // END GENERATE TOKEN EVERY DAY AT ONCE
-
-    //run();
-    let isRunMarketTime = runMarketTime();
-
-    if (isRunMarketTime) {
-      await runUnderlyingOI();
-    }
-
-    // creates a server by passing the port number
-    console.log(
-      "Running trad bot " +
-        new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })
-    );
-  },
-  {
-    timezone: "Asia/Kolkata", // Set IST timezone
-  }
+const OUTPUT_DIR = path.join(process.cwd(), "output");
+const OUTPUT_FILE = path.join(
+    OUTPUT_DIR,
+    "combined-oi-price-rank.json"
 );
 
-//run();
+const TOP_COUNT = 30;
 
-function run() {
-  var candleTimeFrame: CandleTimeFrame = new CandleTimeFrame();
-  candleTimeFrame = AngleOne.customFormatDateIST(5, 15);
+// Change to false if you don't want an immediate scan on startup.
+const RUN_ON_START = false;
 
-  if (isTest) {
-    candleTimeFrame.fromdate = fromdate;
-    candleTimeFrame.todate = todate;
-  }
-
-  console.log(candleTimeFrame);
-
-  var setTimeoutTime = 0;
-
-  //================================= START FUTURE STOCK SCAN ALL INDICES =========================================================
-
-  if (isRun) {
-    setTimeoutTime = setTimeoutTime == 0 ? 1000 : setTimeoutTime + 1000;
-    setTimeout(() => {
-      // FutureStockNSEScan(candleTimeFrame).then(() => {});
-    }, setTimeoutTime);
-  }
-
-  //================================= END FUTURE STOCK SCAN ALL INDICES =========================================================
-}
-
-async function runUnderlyingOI() {
-  const scraper = new NseScraper();
-  let latestStock: StockData[] = await scraper.fetchUnderlyingsOI();
-
-  if (latestStock as StockData[]) {
-    if (
-      (!AngleOne.localStorageGet("StockOIData") && timeCount == 0) ||
-      timeCount == 1
-    ) {
-      AngleOne.localStorageClear("StockOIData");
-
-      let latestStockJson = JSON.stringify(latestStock);
-      AngleOne.localStorageSet("StockOIData", latestStockJson);
+// NSE request configuration
+const nseClient: AxiosInstance = axios.create({
+    timeout: 25000,
+    headers: {
+        "User-Agent":
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130.0.0.0 Safari/537.36",
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Referer": "https://www.nseindia.com/",
+        "Origin": "https://www.nseindia.com",
+        "Connection": "keep-alive"
     }
+});
 
-    timeCount = timeCount + 1;
+let nseCookies = "";
 
-    let baseStockData = JSON.parse(
-      AngleOne.localStorageGet("StockOIData")
-    ) as StockData[];
-
-    const outputDir = "/var/www/html/tradingviewui/assets/";
-    const stockTracker = new StockTracker(baseStockData);
-
-    const sorted = await stockTracker.compareWithBaseline(latestStock);
-
-    const mappedData: StockReport[] = sorted.map((s) => ({
-      id: s.baseRank,
-      symbol: s.symbol,
-      avgInOI: parseFloat(s.avgInOI.toFixed(2)),
-      latestAvgInOI: parseFloat(s.latestOI.toFixed(2)),
-      rankAvgInOI: parseFloat(s.rankAvgInOI.toFixed(2)),
-      changeInOI: parseFloat(s.changeInOI.toFixed(2)),
-      latestOI: parseFloat(s.latestOI.toFixed(2)),
-      latestRank: parseFloat(s.latestRank.toFixed(2)),
-      rankChangePct: parseFloat(s.rankChangePct.toFixed(2)),
-      baseline: baseStockData.find((b) => b.symbol === s.symbol)?.volume || 0,
-      latest: s.volume,
-      changePct: parseFloat(s.volumeChangePct.toFixed(2)),
-      score: s.rankChangePct * 1 + s.volumeChangePct * 0.01, // initial placeholder
-      baselineVolume: baseStockData.find((b) => b.symbol === s.symbol)?.volume,
-      volume: s.volume,
-      volumeChangePct: s.volumeChangePct,
-    }));
-
-    const scoredStocks = stockTracker.calculateTopStocks(mappedData);
-
-    console.table(scoredStocks); // top 20
-
-    let stockItems = sorted
-      .map((s) => ({
-        id: s.baseRank,
-        symbol: s.symbol,
-        avgInOI: s.avgInOI,
-        latestAvgInOI: parseFloat(s.latestOI.toFixed(2)),
-        rankAvgInOI: parseFloat(s.rankAvgInOI.toFixed(2)),
-        changeInOI: s.changeInOI,
-        latestOI: s.latestOI,
-        latestRank: s.latestRank,
-        rankChangePct: parseFloat(s.rankChangePct.toFixed(2)),
-        baseline: baseStockData.find((b) => b.symbol === s.symbol)?.volume || 0,
-        latest: s.volume,
-        changePct: parseFloat(s.volumeChangePct.toFixed(2)),
-        score: parseFloat(
-          (s.rankChangePct * 1 + s.volumeChangePct * 0.01).toFixed(2)
-        ),
-      }))
-      .sort((a: any, b: any) => a.rankAvgInOI - b.rankAvgInOI);
-
-    const standardScoreStockItems = getWithScoredStocks(stockItems);
-
-    if (stockItems.length > 0) {
-      await updateFixedStockLogHTML(
-        standardScoreStockItems,
-        scoredStocks,
-        outputDir
-      );
-
-      try {
-        logDataToDailyFile(stockItems);
-      } catch (error) {
-        console.log("error in log file");
-      }
-    }
-  }
-}
-
-// function FutureStockNSEScan(candleTimeFrame: CandleTimeFrame): Promise<string> {
-//   return new Promise(async function (resolve, reject) {
-//     //
-//     // AngleOne.clearToken();
-//     if (!localStorage.getItem("TradToken")) {
-//       const { otp } = TOTP.generate("TMH5PBEMKAVXEH7RJZPR6GE36A", {
-//         digits: 6,
-//       });
-//       TOTPTOKEN = parseInt(otp);
-//       console.log(`TOTP ${TOTPTOKEN}`);
-//     }
-
-//     var tradConfig = AngleOne.getTradConfig(TOTPTOKEN);
-//     angleOne.generateToken(tradConfig);
-//     angleOne.getSymbolByStocks();
-
-//     let allSymbol = JSON.parse(localStorage.getItem("AllSymbol")) as TradBook[];
-
-//     const scraper = new NseScraper();
-//     let latestStock: StockData[] = await scraper.fetchUnderlyingsOI();
-
-//     if (latestStock as StockData[]) {
-//       if (!AngleOne.localStorageGet("StockOIData")) {
-//         AngleOne.localStorageClear("StockOIData");
-//         AngleOne.localStorageSet("StockOIData", latestStock);
-//       }
-
-//       let baseStockData = JSON.parse(
-//         AngleOne.localStorageGet("StockOIData")
-//       ) as StockData[];
-//       const sorted = new StockTracker(baseStockData).compareWithBaseline(
-//         latestStock
-//       );
-
-//       console.table(
-//         sorted.map((s) => ({
-//           symbol: s.symbol,
-//           baseline: baseStockData.find((b) => b.symbol === s.symbol)?.volume,
-//           latest: s.volume,
-//           changePct: s.volumeChangePct.toFixed(2) + "%",
-//         }))
-//       );
-
-//       const outputDir = "/var/www/html/tradingviewui/assets/";
-
-//       await updateFixedStockLogHTML(
-//         sorted.map((s) => ({
-//           symbol: s.symbol,
-//           baseline: baseStockData.find((b) => b.symbol === s.symbol)?.volume,
-//           latest: s.volume,
-//           changePct: s.volumeChangePct.toFixed(2) + "%",
-//         })),
-//         outputDir
-//       );
-
-//       // TODO - Trupti factor calculation
-//       // await processMarketStocks(
-//       //   tradConfig,
-//       //   candleTimeFrame,
-//       //   allSymbol,
-//       //   latestStock
-//       // );
-//     } else {
-//       console.log("Nse data not found.");
-//     }
-//   });
-// }
-
-function FutureStockNSEScanByGainerAndLosser(
-  candleTimeFrame: CandleTimeFrame
-): Promise<string> {
-  return new Promise(async function (resolve, reject) {
-    //
-    // AngleOne.clearToken();
-    if (!localStorage.getItem("TradToken")) {
-      const { otp } = TOTP.generate("TMH5PBEMKAVXEH7RJZPR6GE36A", {
-        digits: 6,
-      });
-      TOTPTOKEN = parseInt(otp);
-      console.log(`TOTP ${TOTPTOKEN}`);
-    }
-
-    var tradConfig = AngleOne.getTradConfig(TOTPTOKEN);
-    angleOne.generateToken(tradConfig);
-    angleOne.getSymbolByStocks();
-
-    let percPriceGainers = await angleOne.gainersLosers(
-      localStorage.getItem("TradToken"),
-      tradConfig,
-      GainersLosersEnum.PercPriceGainers
+function log(message: string): void {
+    console.log(
+        `[${new Date().toLocaleString("en-IN", {
+            timeZone: "Asia/Kolkata"
+        })}] ${message}`
     );
-
-    let percPriceLosers = await angleOne.gainersLosers(
-      localStorage.getItem("TradToken"),
-      tradConfig,
-      GainersLosersEnum.PercPriceLosers
-    );
-
-    angleOne.getFutureStocks().then((tradBooks: any) => {
-      if (tradBooks as TradBook[]) {
-        var tradBookCollection = tradBooks as TradBook[];
-
-        var value = 500;
-        var count = 0;
-        while (value <= tradBookCollection.length * 500) {
-          loopCashTrad(
-            value,
-            count,
-            tradConfig,
-            candleTimeFrame,
-            tradBookCollection,
-            percPriceGainers,
-            percPriceLosers
-          );
-          value = value + 500;
-          count = count + 1;
-        }
-      }
-    });
-  });
 }
 
-function loopCashTrad(
-  value: number,
-  count: number,
-  tradConfig: TradConfig,
-  candleTimeFrame: CandleTimeFrame,
-  tradBook: TradBook[],
-  percPriceGainers: any,
-  percPriceLosers: any
-) {
-  setTimeout(() => {
-    // Declare
-    var selectedTreadBookStrik: TradBook = new TradBook();
-
-    // Select Strick Price From Option Chain
-    selectedTreadBookStrik.symbol = tradBook[count].symbol;
-    selectedTreadBookStrik.token = tradBook[count].token;
-    var exch_seg = tradBook[count].exch_seg;
-    var stockName = tradBook[count].name;
-
-    console.log(count + " " + selectedTreadBookStrik.symbol);
-
-    var getCandleDataStrikeRequest = new GetCandleDataRequest();
-    getCandleDataStrikeRequest.exchange = exch_seg;
-    getCandleDataStrikeRequest.symboltoken = selectedTreadBookStrik.token;
-    getCandleDataStrikeRequest.interval = "FIVE_MINUTE";
-    getCandleDataStrikeRequest.fromdate = candleTimeFrame.fromdate;
-    getCandleDataStrikeRequest.todate = candleTimeFrame.todate;
-
-    angleOne
-      .readCandleData(
-        localStorage.getItem("TradToken"),
-        tradConfig,
-        getCandleDataStrikeRequest
-      )
-      .then((candleData: any) => {
-        try {
-          if (candleData[0] != undefined) {
-            const nineFifteenCandles = candleData.filter((candle) =>
-              candle[0].endsWith("T09:15:00+05:30")
-            );
-
-            if (nineFifteenCandles.length > 0) {
-              var candleDayFirst5min = new Candle();
-              candleDayFirst5min.date = nineFifteenCandles[0][0];
-              candleDayFirst5min.open = nineFifteenCandles[0][1];
-              candleDayFirst5min.high = nineFifteenCandles[0][2];
-              candleDayFirst5min.low = nineFifteenCandles[0][3];
-              candleDayFirst5min.close = nineFifteenCandles[0][4];
-              candleDayFirst5min.volume = nineFifteenCandles[0][5];
-              candleDayFirst5min.candlestickAnatomy = Candle.setCandleAnatomy(
-                candleDayFirst5min.open,
-                candleDayFirst5min.close
-              );
-            }
-
-            var candleFirst = new Candle();
-            candleFirst.date = candleData[candleData.length - 4][0];
-            candleFirst.open = candleData[candleData.length - 4][1];
-            candleFirst.high = candleData[candleData.length - 4][2];
-            candleFirst.low = candleData[candleData.length - 4][3];
-            candleFirst.close = candleData[candleData.length - 4][4];
-            candleFirst.volume = candleData[candleData.length - 4][5];
-            candleFirst.candlestickAnatomy = Candle.setCandleAnatomy(
-              candleFirst.open,
-              candleFirst.close
-            );
-
-            var candleSecond = new Candle();
-            candleSecond.date = candleData[candleData.length - 3][0];
-            candleSecond.open = candleData[candleData.length - 3][1];
-            candleSecond.high = candleData[candleData.length - 3][2];
-            candleSecond.low = candleData[candleData.length - 3][3];
-            candleSecond.close = candleData[candleData.length - 3][4];
-            candleSecond.volume = candleData[candleData.length - 3][5];
-            candleSecond.candlestickAnatomy = Candle.setCandleAnatomy(
-              candleSecond.open,
-              candleSecond.close
-            );
-
-            var candleThird = new Candle();
-            candleThird.date = candleData[candleData.length - 2][0];
-            candleThird.open = candleData[candleData.length - 2][1];
-            candleThird.high = candleData[candleData.length - 2][2];
-            candleThird.low = candleData[candleData.length - 2][3];
-            candleThird.close = candleData[candleData.length - 2][4];
-            candleThird.volume = candleData[candleData.length - 2][5];
-            candleThird.candlestickAnatomy = Candle.setCandleAnatomy(
-              candleThird.open,
-              candleThird.close
-            );
-
-            var candleFourth = new Candle();
-            candleFourth.date = candleData[candleData.length - 1][0];
-            candleFourth.open = candleData[candleData.length - 1][1];
-            candleFourth.high = candleData[candleData.length - 1][2];
-            candleFourth.low = candleData[candleData.length - 1][3];
-            candleFourth.close = candleData[candleData.length - 1][4];
-            candleFourth.volume = candleData[candleData.length - 1][5];
-            candleFourth.candlestickAnatomy = Candle.setCandleAnatomy(
-              candleFourth.open,
-              candleFourth.close
-            );
-
-            // Strategy 1 :
-            if (
-              candleFourth.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-              candleThird.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-              candleSecond.candlestickAnatomy == CandlestickAnatomy.Bullish
-            ) {
-              if (
-                candleSecond.volume < candleThird.volume &&
-                candleThird.volume < candleFourth.volume &&
-                (candleThird.close == candleThird.high ||
-                  candleThird.open == candleThird.low)
-              ) {
-                sendCustomMessage(
-                  `104  ↥ Buy | *** | ${stockName} | [${candleTimeFrame.todate}]`
-                );
-              }
-            }
-
-            if (
-              candleFourth.candlestickAnatomy == CandlestickAnatomy.Bearish &&
-              candleThird.candlestickAnatomy == CandlestickAnatomy.Bearish &&
-              candleSecond.candlestickAnatomy == CandlestickAnatomy.Bearish
-            ) {
-              if (
-                candleSecond.volume < candleThird.volume &&
-                candleThird.volume < candleFourth.volume &&
-                (candleThird.close == candleThird.low ||
-                  candleThird.open == candleThird.high)
-              ) {
-                sendCustomMessage(
-                  `104  ↧ Sell | *** | ${stockName} | [${candleTimeFrame.todate}]`
-                );
-              }
-            }
-
-            // Strategy 2:
-            // if (
-            //   ((candleThird.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-            //     candleThird.close == candleThird.high) ||
-            //     (candleThird.candlestickAnatomy == CandlestickAnatomy.Bearish &&
-            //       candleThird.open == candleThird.high)) &&
-            //   candleFourth.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-            //   candleFourth.close + candleFourth.open / 2 >= candleThird.high
-            // ) {
-            //   sendCustomMessage(
-            //     `2     ↥ Buy | ${stockName} | [${candleTimeFrame.todate}]`
-            //   );
-            // } else if (
-            //   ((candleThird.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-            //     candleThird.open == candleThird.low) ||
-            //     (candleThird.candlestickAnatomy == CandlestickAnatomy.Bearish &&
-            //       candleThird.close == candleThird.low)) &&
-            //   candleFourth.candlestickAnatomy == CandlestickAnatomy.Bearish &&
-            //   candleFourth.open + candleFourth.close / 2 <= candleThird.low
-            // ) {
-            //   sendCustomMessage(
-            //     `2     ↧ Sell | ${stockName} | [${candleTimeFrame.todate}]`
-            //   );
-            // }
-
-            // Strategy 3:
-            // Buy 50 % candleFourth.close + candleFourth.open / 2 >= candleThird.high
-
-            var bullishThreShold =
-              candleFourth.close +
-              0.786 * (candleFourth.open - candleFourth.close);
-
-            var bearishThreShold =
-              candleFourth.close +
-              (candleFourth.open - candleFourth.close) * 0.786;
-
-            if (
-              candleFourth.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-              candleThird.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-              candleSecond.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-              bullishThreShold >= candleThird.close &&
-              candleFourth.volume > candleThird.volume &&
-              candleThird.volume > candleSecond.volume
-            ) {
-              console.log(`Signal:43 Buy Stock name : ${stockName}`);
-              console.log(JSON.stringify(percPriceGainers));
-
-              const isStockExists = includesAny(stockName, percPriceGainers);
-
-              if (isStockExists) {
-                sendCustomMessage(
-                  `43    ↥ Buy | ${stockName} | ${isStockExists}| [${candleTimeFrame.todate}]`
-                );
-              }
-            } else if (
-              ((candleThird.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-                bearishThreShold <= candleThird.open) ||
-                (candleThird.candlestickAnatomy == CandlestickAnatomy.Bearish &&
-                  bearishThreShold <= candleThird.close)) &&
-              candleFourth.candlestickAnatomy == CandlestickAnatomy.Bearish &&
-              candleFourth.volume > candleThird.volume &&
-              candleThird.volume > candleSecond.volume
-            ) {
-              console.log(`Signal:43 Sell Stock name : ${stockName}`);
-              console.log(JSON.stringify(percPriceGainers));
-              const isStockExists = includesAny(stockName, percPriceLosers);
-              if (isStockExists) {
-                sendCustomMessage(
-                  `43    ↧ Sell | ${stockName} | ${isStockExists}| [${candleTimeFrame.todate}]`
-                );
-              }
-            }
-          } else {
-            console.log("Candle data not found.");
-          }
-        } catch (e) {
-          console.log(e);
-        }
-
-        // END
-      })
-      .catch((reason: any) => {
-        console.log("ERROR FOUND: loop() method");
-        //console.log(reason);
-      });
-  }, value);
-}
-
-async function loopStockScanner(
-  count: number,
-  tradConfig: TradConfig,
-  candleTimeFrame: CandleTimeFrame,
-  tradBook: TradBook[],
-  gainersLosersCollection: StockData[]
-): Promise<void> {
-  // Selected book
-  let selectedTreadBookStrik = new TradBook();
-
-  const stockName = gainersLosersCollection[count].symbol;
-  const tradingSide =
-    gainersLosersCollection[count].volume > 0
-      ? TradingSideEnum.Buy
-      : TradingSideEnum.Sell;
-
-  console.log(
-    `${
-      tradingSide === TradingSideEnum.Buy ? "BUY" : "SELL"
-    } | ${count} ${stockName}`
-  );
-
-  // prepare candle data request
-  const getCandleDataStrikeRequest = new GetCandleDataRequest();
-
-  // try match TradBook
-  const tradBookMatch = tradBook.find(
-    (item) => item.symbol === `${stockName}-EQ`
-  );
-
-  if (tradBookMatch) {
-    selectedTreadBookStrik.token = tradBookMatch.token;
-    selectedTreadBookStrik.exch_seg = tradBookMatch.exch_seg;
-  } else {
-    console.log("No match found.");
-  }
-
-  getCandleDataStrikeRequest.exchange = selectedTreadBookStrik.exch_seg;
-  getCandleDataStrikeRequest.symboltoken = selectedTreadBookStrik.token;
-  getCandleDataStrikeRequest.interval = "FIVE_MINUTE";
-  getCandleDataStrikeRequest.fromdate = candleTimeFrame.fromdate;
-  getCandleDataStrikeRequest.todate = candleTimeFrame.todate;
-
-  try {
-    const candleData: any = await angleOne.readCandleData(
-      localStorage.getItem("TradToken"),
-      tradConfig,
-      getCandleDataStrikeRequest
-    );
-
-    if (!candleData || candleData.length < 4) {
-      console.log("Candle data not found.");
-      return;
-    }
-
-    // helper to convert array → Candle
-    const makeCandle = (data: any[]): Candle => {
-      const candle = new Candle();
-      candle.date = data[0];
-      candle.open = data[1];
-      candle.high = data[2];
-      candle.low = data[3];
-      candle.close = data[4];
-      candle.volume = data[5];
-      candle.candlestickAnatomy = Candle.setCandleAnatomy(
-        candle.open,
-        candle.close
-      );
-      return candle;
-    };
-
-    const candleFirst = makeCandle(candleData[candleData.length - 4]);
-    const candleSecond = makeCandle(candleData[candleData.length - 3]);
-    const candleThird = makeCandle(candleData[candleData.length - 2]);
-    const candleFourth = makeCandle(candleData[candleData.length - 1]);
-
-    // ✅ here put all your trading logic checks exactly as before
-    // Example:
-    if (
-      tradingSide === TradingSideEnum.Buy &&
-      candleThird.candlestickAnatomy === CandlestickAnatomy.Bullish &&
-      candleFourth.candlestickAnatomy === CandlestickAnatomy.Bullish &&
-      candleFourth.close >= candleThird.high
-    ) {
-      console.log(`Signal:102 Buy Stock name : ${stockName}`);
-      sendCustomMessage(
-        `102 ↥ Buy | ${stockName} | [${candleTimeFrame.todate}]`
-      );
-    }
-
-    // 👉 repeat/optimize other conditions similarly
-  } catch (err) {
-    console.error("ERROR FOUND: loop() method", err);
-  }
-}
-
-async function processMarketStocks(
-  tradConfig: TradConfig,
-  candleTimeFrame: CandleTimeFrame,
-  allSymbol: TradBook[],
-  marcketStock: StockData[]
-): Promise<void> {
-  const delay = 500; // 500ms between calls
-
-  for (let count = 0; count < marcketStock.length; count++) {
-    await loopStockScanner(
-      count,
-      tradConfig,
-      candleTimeFrame,
-      allSymbol,
-      marcketStock
-    );
-
-    // wait 500ms before next iteration
-    if (count < marcketStock.length - 1) {
-      await new Promise((resolve) => setTimeout(resolve, delay));
-    }
-  }
-}
-
-const fetchAllGainersLosers = async (
-  token: string,
-  tradConfig: TradConfig,
-  types: GainersLosersEnum[]
-): Promise<GainersLosers[]> => {
-  const finalList: GainersLosers[] = [];
-
-  for (let type of types) {
+// Initialize NSE session and collect cookies.
+async function initializeSession(): Promise<void> {
     try {
-      const result = await angleOne.gainersLosers(token, tradConfig, type);
+        const response = await nseClient.get(
+            "https://www.nseindia.com/"
+        );
 
-      // Set tradingSide based on type
-      const updated = result.map((item) => {
-        if (type === GainersLosersEnum.PercPriceGainers) {
-          item.tradingSide = TradingSideEnum.Buy;
-        } else if (type === GainersLosersEnum.PercPriceLosers) {
-          item.tradingSide = TradingSideEnum.Sell;
+        const cookies = response.headers["set-cookie"];
+
+        if (cookies) {
+            nseCookies = cookies
+                .map((cookie: string) => cookie.split(";")[0])
+                .join("; ");
         }
-        return item;
-      });
 
-      finalList.push(...updated);
-      console.log(
-        `Fetched ${GainersLosersEnum[type]}: ${updated.length} entries`
-      );
-    } catch (err) {
-      console.error(`Failed for ${GainersLosersEnum[type]}:`, err);
+        log("NSE session initialized");
+    } catch (error: any) {
+        log(`NSE session initialization warning: ${error.message}`);
     }
-
-    await wait(1000); // Respect API threshold
-  }
-
-  return finalList;
-};
-
-// Websocket methods
-function sendCustomMessage(message) {
-  if (message) {
-    var currentTradSignal = localStorage.getItem("TradSignal");
-    angleOne.setTradSignal(message + "\n" + currentTradSignal);
-  } else {
-    message = localStorage.getItem("TradSignal");
-  }
-
-  wss.clients.forEach(function each(client) {
-    if (client.readyState === WebSocket.OPEN) {
-      client.send(message);
-    }
-  });
 }
 
-function createWebSocketServer() {
-  wss.on("connection", (ws: WebSocket) => {
-    console.log("New client connected");
-
-    sendCustomMessage("");
-
-    ws.on("message", (message: string) => {
-      console.log(`Received message: ${message}`);
-      ws.send(`Server received your message: ${message}`);
+// Request NSE API
+async function fetchNSE(url: string): Promise<any> {
+    const response = await nseClient.get(url, {
+        headers: {
+            Cookie: nseCookies
+        }
     });
 
-    ws.on("close", () => {
-      console.log("Client disconnected");
-    });
-  });
-}
+    const cookies = response.headers["set-cookie"];
 
-function CandleBelow9EMA(candleData: any, candleIndex: any) {
-  var close = 0;
-  var tillScan = 9 + candleIndex;
-  for (var i = candleIndex; i < tillScan; i++) {
-    close = close + candleData[candleData.length - i][4];
-  }
+    if (cookies) {
+        const newCookies = cookies
+            .map((cookie: string) => cookie.split(";")[0]);
 
-  close = close / 9;
+        const existing = new Map<string, string>();
 
-  return close;
-}
+        for (const cookie of nseCookies.split("; ")) {
+            if (cookie) {
+                const [key] = cookie.split("=");
+                existing.set(key, cookie);
+            }
+        }
 
-const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+        for (const cookie of newCookies) {
+            const [key] = cookie.split("=");
+            existing.set(key, cookie);
+        }
 
-function includesAny(searchString: string, items: string[]): boolean {
-  for (const item of items) {
-    if (searchString.includes(item)) {
-      return true; // return early if a match is found
+        nseCookies = [...existing.values()].join("; ");
     }
-  }
-  return false; // no match found
+
+    return response.data;
 }
 
-function comment() {
-  // var bullishThreShold =
-  //   candleThird.close + 0.786 * (candleThird.open - candleThird.close);
-  // var bearishThreShold =
-  //   candleThird.close + (candleThird.open - candleThird.close) * 0.786;
-  // if (
-  //   candleFourth.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-  //   candleThird.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-  //   candleSecond.candlestickAnatomy == CandlestickAnatomy.Bullish &&
-  //   Number(bullishThreShold.toFixed(2)) >= candleSecond.high &&
-  //   candleThird.open >= candleSecond.high &&
-  //   candleFourth.volume > candleThird.volume &&
-  //   candleThird.volume > candleSecond.volume
-  // ) {
-  //   let isStrong =
-  //     candleSecond.high == candleSecond.close &&
-  //     candleThird.open >= candleSecond.close;
-  //   console.log(`Signal:43 Buy Stock name : ${stockName}`);
-  //   sendCustomMessage(
-  //     `${isStrong ? 104 : 43}    ↥ Buy | ${stockName} | [${
-  //       candleTimeFrame.todate
-  //     }]`
-  //   );
-  // } else if (
-  //   candleFourth.candlestickAnatomy == CandlestickAnatomy.Bearish &&
-  //   candleThird.candlestickAnatomy == CandlestickAnatomy.Bearish &&
-  //   candleSecond.candlestickAnatomy == CandlestickAnatomy.Bearish &&
-  //   Number(bearishThreShold.toFixed(2)) <= candleSecond.low &&
-  //   candleThird.open <= candleSecond.low &&
-  //   candleFourth.volume > candleThird.volume &&
-  //   candleThird.volume > candleSecond.volume
-  // ) {
-  //   let isStrong =
-  //     candleSecond.low == candleSecond.close &&
-  //     candleThird.open <= candleSecond.close;
-  //   console.log(`Signal:43 Sell Stock name : ${stockName}`);
-  //   sendCustomMessage(
-  //     `${isStrong ? 104 : 43}    ↧ Sell | ${stockName} | [${
-  //       candleTimeFrame.todate
-  //     }]`
-  //   );
-  // }
+// Find arrays containing objects in nested NSE responses.
+function findRecordArray(
+    data: any,
+    requiredFields: string[]
+): any[] {
+    if (Array.isArray(data)) {
+        const matching = data.filter(
+            item =>
+                item &&
+                typeof item === "object" &&
+                !Array.isArray(item) &&
+                requiredFields.some(field =>
+                    Object.keys(item).some(
+                        key => key.toLowerCase() === field.toLowerCase()
+                    )
+                )
+        );
+
+        if (matching.length > 0) {
+            return matching;
+        }
+
+        for (const item of data) {
+            const result = findRecordArray(item, requiredFields);
+            if (result.length > 0) return result;
+        }
+    }
+
+    if (data && typeof data === "object") {
+        for (const value of Object.values(data)) {
+            const result = findRecordArray(value, requiredFields);
+            if (result.length > 0) return result;
+        }
+    }
+
+    return [];
 }
-// End Websocket methods
-function runMarketTime(): boolean {
-  const now = new Date();
 
-  // Convert to IST manually
-  const istTime = new Date(
-    now.toLocaleString("en-US", { timeZone: "Asia/Kolkata" })
-  );
+// Read a field without depending on its letter case.
+function getField(
+    record: any,
+    aliases: string[]
+): any {
+    if (!record || typeof record !== "object") return undefined;
 
-  const currentMinutes = istTime.getHours() * 60 + istTime.getMinutes();
+    for (const alias of aliases) {
+        const key = Object.keys(record).find(
+            k => k.toLowerCase() === alias.toLowerCase()
+        );
 
-  const startMinutes = 9 * 60 + 15; // 09:15
-  const endMinutes = 15 * 60 + 30; // 15:30
+        if (key !== undefined && record[key] !== null) {
+            return record[key];
+        }
+    }
 
-  if (currentMinutes >= startMinutes && currentMinutes <= endMinutes) {
-    console.log("✅ Running function:", istTime);
-    return true;
-  } else {
-    console.log("⛔ Outside allowed time:", istTime);
-    return false;
-  }
+    return undefined;
 }
+
+function toNumber(value: any): number {
+    if (typeof value === "number") {
+        return Number.isFinite(value) ? value : NaN;
+    }
+
+    if (value === null || value === undefined) {
+        return NaN;
+    }
+
+    const cleaned = String(value)
+        .replace(/,/g, "")
+        .replace(/%/g, "")
+        .trim();
+
+    const parsed = Number(cleaned);
+
+    return Number.isFinite(parsed) ? parsed : NaN;
+}
+
+function normalizeSymbol(value: any): string {
+    return String(value ?? "")
+        .trim()
+        .toUpperCase()
+        .replace(/\s+/g, "");
+}
+
+// Extract OI data
+function extractOIRecords(response: any): OIRecord[] {
+    const rows = findRecordArray(response, [
+        "symbol",
+        "avgInOI"
+    ]);
+
+    const result: OIRecord[] = [];
+
+    for (const row of rows) {
+        const symbol = normalizeSymbol(
+            getField(row, ["symbol", "underlying"])
+        );
+
+        const avgInOI = toNumber(
+            getField(row, [
+                "avgInOI",
+                "avgOi",
+                "averageOI",
+                "averageInOI"
+            ])
+        );
+
+        if (!symbol || !Number.isFinite(avgInOI)) continue;
+
+        result.push({
+            symbol,
+            avgInOI
+        });
+    }
+
+    return result;
+}
+
+// Extract price change data
+function extractPriceRecords(response: any): PriceRecord[] {
+    const rows = findRecordArray(response, [
+        "symbol",
+        "pChange"
+    ]);
+
+    const result: PriceRecord[] = [];
+
+    for (const row of rows) {
+        const symbol = normalizeSymbol(
+            getField(row, ["symbol", "underlying"])
+        );
+
+        const pChange = toNumber(
+            getField(row, [
+                "pChange",
+                "changePercentage",
+                "percentChange"
+            ])
+        );
+
+        if (!symbol || !Number.isFinite(pChange)) continue;
+
+        result.push({
+            symbol,
+            pChange
+        });
+    }
+
+    return result;
+}
+
+// Rank calculation for matched records.
+function calculateRankings(
+    oiRecords: OIRecord[],
+    priceRecords: PriceRecord[]
+): {
+    buy: RankedStock[];
+    sell: RankedStock[];
+    matchedRecords: number;
+} {
+    // Create OI lookup by symbol.
+    const oiMap = new Map<string, number>();
+
+    for (const item of oiRecords) {
+        oiMap.set(item.symbol, item.avgInOI);
+    }
+
+    // Match symbols between both APIs.
+    const matched: Array<{
+        symbol: string;
+        avgInOI: number;
+        pChange: number;
+    }> = [];
+
+    const usedSymbols = new Set<string>();
+
+    for (const price of priceRecords) {
+        if (
+            !oiMap.has(price.symbol) ||
+            usedSymbols.has(price.symbol)
+        ) {
+            continue;
+        }
+
+        usedSymbols.add(price.symbol);
+
+        matched.push({
+            symbol: price.symbol,
+            pChange: price.pChange,
+            avgInOI: oiMap.get(price.symbol)!
+        });
+    }
+
+    // BUY: highest positive pChange gets rank 1.
+    const buyPriceSorted = [...matched].sort(
+        (a, b) => b.pChange - a.pChange
+    );
+
+    // SELL: lowest / most negative pChange gets rank 1.
+    const sellPriceSorted = [...matched].sort(
+        (a, b) => a.pChange - b.pChange
+    );
+
+    // Higher avgInOI gets rank 1.
+    const oiSorted = [...matched].sort(
+        (a, b) => b.avgInOI - a.avgInOI
+    );
+
+    const oiRankMap = new Map<string, number>();
+
+    oiSorted.forEach((item, index) => {
+        oiRankMap.set(item.symbol, index + 1);
+    });
+
+    function createRankedList(
+        priceSorted: typeof matched
+    ): RankedStock[] {
+        return priceSorted
+            .map((item, index) => {
+                const priceRank = index + 1;
+                const oiRank = oiRankMap.get(item.symbol)!;
+
+                return {
+                    symbol: item.symbol,
+                    pChange: item.pChange,
+                    avgInOI: item.avgInOI,
+                    priceRank,
+                    oiRank,
+                    combinedRank: priceRank + oiRank
+                };
+            })
+            .sort((a, b) =>
+                a.combinedRank - b.combinedRank ||
+                (
+                    priceSorted === buyPriceSorted
+                        ? b.pChange - a.pChange
+                        : a.pChange - b.pChange
+                ) ||
+                b.avgInOI - a.avgInOI
+            )
+            .slice(0, TOP_COUNT);
+    }
+
+    // BUY candidates must have positive price change.
+    const buyCandidates = matched.filter(
+        item => item.pChange > 0
+    );
+
+    // SELL candidates must have negative price change.
+    const sellCandidates = matched.filter(
+        item => item.pChange < 0
+    );
+
+    const buy = createRankedList(
+        [...buyCandidates].sort(
+            (a, b) => b.pChange - a.pChange
+        )
+    );
+
+    const sell = createRankedList(
+        [...sellCandidates].sort(
+            (a, b) => a.pChange - b.pChange
+        )
+    );
+
+    return {
+        buy,
+        sell,
+        matchedRecords: matched.length
+    };
+}
+
+// Save JSON output
+async function saveResult(result: ScannerResult): Promise<void> {
+    fs.mkdirSync(OUTPUT_DIR, { recursive: true });
+
+    const tempFile = `${OUTPUT_FILE}.tmp`;
+
+    fs.writeFileSync(
+        tempFile,
+        JSON.stringify(result, null, 2),
+        "utf-8"
+    );
+
+    fs.renameSync(tempFile, OUTPUT_FILE);
+
+    log(`Saved output: ${OUTPUT_FILE}`);
+
+
+    try {
+     
+        // Generate stock performance HTML
+        await generateStockPerformance();
+
+        console.log("[SUCCESS] Complete stock report generated");
+
+    } catch (error) {
+        console.error("[ERROR]", error);
+    }
+}
+
+// Main scanner
+async function runScanner(): Promise<void> {
+    log("========================================");
+    log("Starting NSE Combined OI + Price Scanner");
+
+    try {
+        await initializeSession();
+
+        // Hit both APIs together.
+        const [oiResponse, priceResponse] = await Promise.all([
+            fetchNSE(OI_URL),
+            fetchNSE(PRICE_URL)
+        ]);
+
+        log("Both NSE APIs fetched successfully");
+
+        const oiRecords = extractOIRecords(oiResponse);
+        const priceRecords = extractPriceRecords(priceResponse);
+
+        log(`OI records: ${oiRecords.length}`);
+        log(`Price records: ${priceRecords.length}`);
+
+        if (oiRecords.length === 0 || priceRecords.length === 0) {
+            fs.writeFileSync(
+                path.join(OUTPUT_DIR, "debug-response.json"),
+                JSON.stringify(
+                    { oiResponse, priceResponse },
+                    null,
+                    2
+                )
+            );
+
+            throw new Error(
+                "No valid records extracted. Check debug-response.json and update field extraction."
+            );
+        }
+
+        const rankings = calculateRankings(
+            oiRecords,
+            priceRecords
+        );
+
+        const result: ScannerResult = {
+            generatedAt: new Date().toLocaleString("en-IN", {
+                timeZone: "Asia/Kolkata"
+            }),
+            buy: rankings.buy,
+            sell: rankings.sell,
+            summary: {
+                oiRecords: oiRecords.length,
+                priceRecords: priceRecords.length,
+                matchedRecords: rankings.matchedRecords,
+                buyCount: rankings.buy.length,
+                sellCount: rankings.sell.length
+            }
+        };
+
+        await saveResult(result);
+
+        log(
+            `Matched: ${rankings.matchedRecords} | BUY: ${rankings.buy.length} | SELL: ${rankings.sell.length}`
+        );
+
+        console.log("\n========== TOP BUY STOCKS ==========");
+        console.table(result.buy);
+
+        console.log("\n========== TOP SELL STOCKS ==========");
+        console.table(result.sell);
+
+        log("Scanner completed successfully");
+    } catch (error: any) {
+        log(`Scanner error: ${error.message}`);
+
+        if (error.response) {
+            log(`HTTP status: ${error.response.status}`);
+            log(
+                `Response: ${JSON.stringify(error.response.data).slice(0, 1000)}`
+            );
+        }
+    }
+}
+
+// Prevent overlapping runs.
+let isRunning = false;
+
+async function safeRun(): Promise<void> {
+    if (isRunning) {
+        log("Previous scan still running. Skipping this cycle.");
+        return;
+    }
+
+    isRunning = true;
+
+    try {
+        await runScanner();
+    } finally {
+        isRunning = false;
+    }
+}
+
+// Start scanner
+async function start(): Promise<void> {
+    log("NSE Combined Scanner started");
+
+    if (RUN_ON_START) {
+        await safeRun();
+    }
+
+    // Every 5 minutes, IST.
+    cron.schedule(
+        "*/5 9-10 * * 1-5",
+        () => {
+            console.log("Scanner is running ", new Date().toLocaleTimeString())
+            void safeRun();
+        },
+        {
+            timezone: "Asia/Kolkata"
+        }
+    );
+
+    log("Cron scheduled: Every 5 minutes (Asia/Kolkata)");
+}
+
+start();
