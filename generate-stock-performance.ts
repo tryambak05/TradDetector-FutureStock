@@ -117,7 +117,7 @@ function generateHTML(data: any): string {
 
     // BUY: Price change > 1% and Average OI > 5%
 const filteredBuy = buy
-.filter(a => Number(a.pChange) >= 1.5 && Number(a.avgInOI) >= 5)
+.filter(a => Number(a.pChange) >= 2 && Number(a.avgInOI) >= 5)
 .sort((a, b) => Number(a.combinedRank) - Number(b.combinedRank));
 
 // SELL: Price change < -1% and Average OI > 5%
@@ -139,17 +139,6 @@ const filteredSell = sell
 
             <div class="card">
                 <h3>Market Summary</h3>
-
-                <p>OI Records: <strong>${Number(summary.oiRecords) || 0}</strong></p>
-
-                <p>Price Records: <strong>${Number(summary.priceRecords) || 0}</strong></p>
-
-                <p>Matched Records: <strong>${Number(summary.matchedRecords) || 0}</strong></p>
-
-                <p>BUY Stocks: <strong class="positive">${filteredBuy.length}</strong></p>
-
-                <p>SELL Stocks: <strong class="negative">${sell.length}</strong></p>
-
                 <p>Generated: ${generatedAt}</p>
             </div>
 <br/>

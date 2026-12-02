@@ -29,6 +29,7 @@ interface RankedIndex {
   indexSymbol: string;
   percentChange: number;
   variation: number;
+  last: number;
 }
 
 interface ScannerResult {
@@ -61,11 +62,26 @@ const OUTPUT_DIR = path.join(process.cwd(), "output");
 const OUTPUT_FILE = path.join(OUTPUT_DIR, "combined-oi-price-rank.json");
 
 const INDEX_OUTPUT_FILE = path.join(OUTPUT_DIR, "index-rank.json");
+const INDEX_OUTPUT_FILE_DATA_FOLDER =
+  "/var/www/html/tradingcopilot/assets/data/index-rank.json";
 
 const TOP_COUNT = 30;
 
 // Change to false if you don't want an immediate scan on startup.
-const RUN_ON_START = false;
+let RUN_ON_START = false;
+
+const value: boolean = process.argv[2] === "true";
+
+console.log("Value:", value);
+
+// Your application logic
+if (value) {
+  RUN_ON_START = true;
+  console.log("Running RUN_ON_START in TRUE mode");
+} else {
+  RUN_ON_START = false;
+  console.log("Running RUN_ON_START in DEFAULT mode");
+}
 
 // NSE request configuration
 const nseClient: AxiosInstance = axios.create({
@@ -375,6 +391,7 @@ function calculateIndexRankings(indexRecords: RankedIndex[]): RankedIndex[] {
       indexSymbol: item.indexSymbol,
       percentChange: item.percentChange,
       variation: item.variation,
+      last: item.last,
     }));
 
   return sortedIndexes;
@@ -410,6 +427,13 @@ async function saveIndexResult(result: ScannerIndexResult): Promise<void> {
   fs.writeFileSync(tempFile, JSON.stringify(result, null, 2), "utf-8");
 
   fs.renameSync(tempFile, INDEX_OUTPUT_FILE);
+
+  // data file
+  // Copy to website public folder
+  fs.copyFileSync(
+    INDEX_OUTPUT_FILE,
+    "/var/www/html/tradingcopilot/assets/data/index-rank.json"
+  );
 
   //log(`Saved output: ${INDEX_OUTPUT_FILE}`);
 
