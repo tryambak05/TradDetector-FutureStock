@@ -93,7 +93,17 @@ async function generateTable(indexs: any[]): Promise<string> {
 
 async function generateHTML(data: any): Promise<string> {
 
-    const indexData = data.indexRank;
+    const excludedIndexes: string[] = [
+        "Nifty Vix",
+        "NIFTY50 TR 2X LEVERAGE",
+        "NIFTY50 PR 2X LEVERAGE"
+    ];
+    
+    data.indexRank = data.indexRank.filter(
+        (item: any) => !excludedIndexes.includes(item.index)
+    );
+
+    const indexData = data.indexRank.slice(0, 18);
 
     const generatedAt = escapeHtml(data.generatedAt || "Unknown");
 

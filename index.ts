@@ -370,7 +370,6 @@ function calculateRankings(
 function calculateIndexRankings(indexRecords: RankedIndex[]): RankedIndex[] {
   const sortedIndexes: RankedIndex[] = indexRecords
     .sort((a, b) => Math.abs(b.percentChange) - Math.abs(a.percentChange))
-    .slice(0, 10)
     .map((item) => ({
       index: item.index,
       indexSymbol: item.indexSymbol,
@@ -580,7 +579,7 @@ async function start(): Promise<void> {
 
   // Every 5 minutes, IST.
   cron.schedule(
-    "*/5 9-10 * * 1-5",
+    "*/5 9-14 * * 1-5",
     () => {
       console.log("Scanner is running ", new Date().toLocaleTimeString());
       void safeRun();

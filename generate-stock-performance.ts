@@ -68,12 +68,6 @@ function generateTable(stocks: any[], type: string): string {
 
             <td>${formatNumber(stock.avgInOI)}</td>
 
-            <td>${escapeHtml(stock.priceRank)}</td>
-
-            <td>${escapeHtml(stock.oiRank)}</td>
-
-            <td>${escapeHtml(stock.combinedRank)}</td>
-
             <td>
                 <span class="badge ${isBuy ? "badge-green" : "badge-red"}">
                     ${type}
@@ -92,11 +86,8 @@ function generateTable(stocks: any[], type: string): string {
                     <tr>
                         <th>#</th>
                         <th>SYMBOL</th>
-                        <th>PRICE CHANGE</th>
-                        <th>AVG OI</th>
-                        <th>PRICE RANK</th>
-                        <th>OI RANK</th>
-                        <th>COMBINED RANK</th>
+                        <th>PRICE %CHANGE</th>
+                        <th>OPEN INTEREST</th>
                         <th>STATUS</th>
                     </tr>
                 </thead>
@@ -104,7 +95,7 @@ function generateTable(stocks: any[], type: string): string {
                 <tbody>
                     ${rows || `
                         <tr>
-                            <td colspan="8">No records found</td>
+                            <td colspan="5">No records found</td>
                         </tr>
                     `}
                 </tbody>
@@ -121,8 +112,18 @@ function generateHTML(data: any): string {
     const buy = Array.isArray(data.buy) ? [...data.buy] : [];
     const sell = Array.isArray(data.sell) ? [...data.sell] : [];
 
-    buy.sort((a, b) => Number(a.combinedRank) - Number(b.combinedRank));
-    sell.sort((a, b) => Number(a.combinedRank) - Number(b.combinedRank));
+    // buy.sort((a, b) => Number(a.combinedRank) - Number(b.combinedRank));
+    // sell.sort((a, b) => Number(a.combinedRank) - Number(b.combinedRank));
+
+    // BUY: Price change > 1% and Average OI > 5%
+const filteredBuy = buy
+.filter(a => Number(a.pChange) >= 1.5 && Number(a.avgInOI) >= 5)
+.sort((a, b) => Number(a.combinedRank) - Number(b.combinedRank));
+
+// SELL: Price change < -1% and Average OI > 5%
+const filteredSell = sell
+.filter(a => Number(a.pChange) <= -1.5 && Number(a.avgInOI) >= 5)
+.sort((a, b) => Number(a.combinedRank) - Number(b.combinedRank));
 
     const generatedAt = escapeHtml(data.generatedAt || "Unknown");
 
@@ -132,7 +133,7 @@ function generateHTML(data: any): string {
             <div class="page-heading">
                 <div>
                     <h1>Stock Performance</h1>
-                    <p>Combined Price and Open Interest Analysis</p>
+                    <p>Price and Open Interest Analysis</p>
                 </div>
             </div>
 
@@ -145,7 +146,7 @@ function generateHTML(data: any): string {
 
                 <p>Matched Records: <strong>${Number(summary.matchedRecords) || 0}</strong></p>
 
-                <p>BUY Stocks: <strong class="positive">${buy.length}</strong></p>
+                <p>BUY Stocks: <strong class="positive">${filteredBuy.length}</strong></p>
 
                 <p>SELL Stocks: <strong class="negative">${sell.length}</strong></p>
 
@@ -154,9 +155,9 @@ function generateHTML(data: any): string {
 <br/>
             <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start;">
 
-                ${generateTable(buy, "BUY")}
+                ${generateTable(filteredBuy, "BUY")}
 
-                ${generateTable(sell, "SELL")}
+                ${generateTable(filteredSell, "SELL")}
 
             </div>
 
