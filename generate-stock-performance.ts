@@ -117,12 +117,12 @@ function generateHTML(data: any): string {
 
     // BUY: Price change > 1% and Average OI > 5%
 const filteredBuy = buy
-.filter(a => Number(a.pChange) >= 2 && Number(a.avgInOI) >= 5)
+.filter(a => Number(a.pChange) >= 2 && Number(a.avgInOI) >= 4)
 .sort((a, b) => Number(a.combinedRank) - Number(b.combinedRank));
 
 // SELL: Price change < -1% and Average OI > 5%
 const filteredSell = sell
-.filter(a => Number(a.pChange) <= -1.5 && Number(a.avgInOI) >= 5)
+.filter(a => Number(a.pChange) <= -1.5 && Number(a.avgInOI) >= 4)
 .sort((a, b) => Number(a.combinedRank) - Number(b.combinedRank));
 
     const generatedAt = escapeHtml(data.generatedAt || "Unknown");

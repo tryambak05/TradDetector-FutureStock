@@ -96,7 +96,7 @@ export class NseScraper {
 
   async fetchUnderlyingsOI(): Promise<StockData[]> {
     const browser = await puppeteer.launch({
-      headless: true,
+      headless: false,
       args: ["--no-sandbox", "--disable-setuid-sandbox"],
     });
 
@@ -151,6 +151,57 @@ export class NseScraper {
     } catch (err) {
       console.error("❌ Error fetching market data:", err);
       return [];
+    } finally {
+      await browser.close();
+    }
+  }
+
+  async fetchNSEApi<T = any>(
+    apiUrl: string,
+    timeoutMs: number = 25000
+  ): Promise<T> {
+    const browser = await puppeteer.launch({
+      headless: true,
+      args: ["--no-sandbox", "--disable-setuid-sandbox"],
+    });
+  
+    try {
+      const page = await browser.newPage();
+  
+      await page.setUserAgent(
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
+          "(KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36"
+      );
+  
+      const responsePromise = new Promise<T>((resolve, reject) => {
+        const timeout = setTimeout(() => {
+          reject(
+            new Error(`Timeout: API response not captured: ${apiUrl}`)
+          );
+        }, timeoutMs);
+  
+        page.on("response", async (response) => {
+          if (response.url().includes(apiUrl)) {
+            try {
+              const json = await response.json();
+  
+              clearTimeout(timeout);
+              resolve(json as T);
+            } catch (error) {
+              clearTimeout(timeout);
+              reject(error);
+            }
+          }
+        });
+      });
+  
+      // this is page url
+      await page.goto(apiUrl, {
+        waitUntil: "domcontentloaded",
+        timeout: 60000,
+      });
+  
+      return await responsePromise;
     } finally {
       await browser.close();
     }

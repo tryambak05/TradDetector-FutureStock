@@ -1,9 +1,15 @@
 import axios, { AxiosInstance } from "axios";
+import { wrapper } from "axios-cookiejar-support";
+import { CookieJar } from "tough-cookie";
+
 import cron from "node-cron";
-import fs from "fs";
-import path from "path";
+import * as fs from "fs";
+import * as path from "path";
+
 import { generateStockPerformance } from "./generate-stock-performance";
 import { generateIndexPerformance } from "./generate-index-performance";
+import { stockPCRScanner } from "./stock-pcr-ratio";
+import { NseScraper } from "./nse";
 
 interface OIRecord {
   symbol: string;
@@ -83,80 +89,12 @@ if (value) {
   console.log("Running RUN_ON_START in DEFAULT mode");
 }
 
-// NSE request configuration
-const nseClient: AxiosInstance = axios.create({
-  timeout: 25000,
-  headers: {
-    "User-Agent":
-      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130.0.0.0 Safari/537.36",
-    Accept: "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    Referer: "https://www.nseindia.com/",
-    Origin: "https://www.nseindia.com",
-    Connection: "keep-alive",
-  },
-});
-
-let nseCookies = "";
-
 function log(message: string): void {
   console.log(
     `[${new Date().toLocaleString("en-IN", {
       timeZone: "Asia/Kolkata",
     })}] ${message}`
   );
-}
-
-// Initialize NSE session and collect cookies.
-async function initializeSession(): Promise<void> {
-  try {
-    const response = await nseClient.get("https://www.nseindia.com/");
-
-    const cookies = response.headers["set-cookie"];
-
-    if (cookies) {
-      nseCookies = cookies
-        .map((cookie: string) => cookie.split(";")[0])
-        .join("; ");
-    }
-
-    log("NSE session initialized");
-  } catch (error: any) {
-    log(`NSE session initialization warning: ${error.message}`);
-  }
-}
-
-// Request NSE API
-async function fetchNSE(url: string): Promise<any> {
-  const response = await nseClient.get(url, {
-    headers: {
-      Cookie: nseCookies,
-    },
-  });
-
-  const cookies = response.headers["set-cookie"];
-
-  if (cookies) {
-    const newCookies = cookies.map((cookie: string) => cookie.split(";")[0]);
-
-    const existing = new Map<string, string>();
-
-    for (const cookie of nseCookies.split("; ")) {
-      if (cookie) {
-        const [key] = cookie.split("=");
-        existing.set(key, cookie);
-      }
-    }
-
-    for (const cookie of newCookies) {
-      const [key] = cookie.split("=");
-      existing.set(key, cookie);
-    }
-
-    nseCookies = [...existing.values()].join("; ");
-  }
-
-  return response.data;
 }
 
 // Find arrays containing objects in nested NSE responses.
@@ -407,6 +345,11 @@ async function saveResult(result: ScannerResult): Promise<void> {
 
   fs.renameSync(tempFile, OUTPUT_FILE);
 
+  fs.copyFileSync(
+    OUTPUT_FILE,
+    "/root/KingdomServices/Projects/TradingCopilotApi/data/combined-oi-price-rank.json"
+  );
+
   log(`Saved output: ${OUTPUT_FILE}`);
 
   try {
@@ -435,6 +378,11 @@ async function saveIndexResult(result: ScannerIndexResult): Promise<void> {
     "/var/www/html/tradingcopilot/assets/data/index-rank.json"
   );
 
+  fs.copyFileSync(
+    INDEX_OUTPUT_FILE,
+    "/root/KingdomServices/Projects/TradingCopilotApi/data/index-rank.json"
+  );
+
   //log(`Saved output: ${INDEX_OUTPUT_FILE}`);
 
   try {
@@ -453,18 +401,19 @@ async function runStockPerformanceScanner(): Promise<void> {
   log("Starting NSE Combined OI + Price Scanner");
 
   try {
-    await initializeSession();
-
+    //await initializeSession();
+    const scraper = new NseScraper();
+    
     // Hit both APIs together.
     const [oiResponse, priceResponse] = await Promise.all([
-      fetchNSE(OI_URL),
-      fetchNSE(PRICE_URL),
+      scraper.fetchNSEApi(OI_URL),
+      scraper.fetchNSEApi(PRICE_URL),
     ]);
 
     log("Both NSE APIs fetched successfully");
 
-    const oiRecords = extractOIRecords(oiResponse);
-    const priceRecords = extractPriceRecords(priceResponse);
+    const oiRecords = extractOIRecords(oiResponse.data);
+    const priceRecords = extractPriceRecords(priceResponse.data);
 
     log(`OI records: ${oiRecords.length}`);
     log(`Price records: ${priceRecords.length}`);
@@ -528,7 +477,8 @@ async function runIndexPerformanceScanner(): Promise<void> {
     // await initializeSession();
 
     // Hit both APIs together.
-    const [indexResponse] = await Promise.all([fetchNSE(INDEX_URL)]);
+    const scraper = new NseScraper();
+    const [indexResponse] = await Promise.all([scraper.fetchNSEApi(INDEX_URL)]);
 
     log("NSE Index APIs fetched successfully");
 
@@ -599,6 +549,7 @@ async function start(): Promise<void> {
 
   if (RUN_ON_START) {
     await safeRun();
+    await stockPCRScanner();
   }
 
   // Every 5 minutes, IST.
@@ -614,6 +565,50 @@ async function start(): Promise<void> {
   );
 
   log("Cron scheduled: Every 5 minutes (Asia/Kolkata)");
+
+  try {
+
+    // 09:47 AM Monday to Friday
+    cron.schedule(
+      "47 9 * * 1-5",
+      async () => {
+        await stockPCRScanner();
+        log("Cron scheduled: Every 09:47 minutes (Asia/Kolkata)");
+        console.log("Stock PCR scanner completed successfully");
+      },
+      {
+        timezone: "Asia/Kolkata",
+      }
+    );
+
+    // 10:02 AM Monday to Friday
+    cron.schedule(
+      "2 10 * * 1-5",
+      async () => {
+        await stockPCRScanner();
+        log("Cron scheduled: Every 10:02 minutes (Asia/Kolkata)");
+        console.log("Stock PCR scanner completed successfully");
+      },
+      {
+        timezone: "Asia/Kolkata",
+      }
+    );
+
+    // 10:17 AM Monday to Friday
+    cron.schedule(
+      "17 10 * * 1-5",
+      async () => {
+        await stockPCRScanner();
+        log("Cron scheduled: Every 10:17 minutes (Asia/Kolkata)");
+        console.log("Stock PCR scanner completed successfully");
+      },
+      {
+        timezone: "Asia/Kolkata",
+      }
+    );
+  } catch (error) {
+    console.error("Stock PCR scanner failed:", error);
+  }
 }
 
 start();
