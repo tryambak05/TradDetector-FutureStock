@@ -1,487 +1,1207 @@
 {
-  "generatedAt": "30/11/2026, 1:15:05 am",
+  "generatedAt": "17/12/2026, 2:55:06 pm",
   "buy": [
     {
-      "symbol": "DATAPATTNS",
-      "pChange": 4.39,
-      "avgInOI": 61.2,
-      "priceRank": 3,
-      "oiRank": 1,
-      "combinedRank": 4
-    },
-    {
-      "symbol": "MAZDOCK",
-      "pChange": 4.02,
-      "avgInOI": 15.87,
-      "priceRank": 5,
-      "oiRank": 10,
-      "combinedRank": 15
-    },
-    {
-      "symbol": "SOLARINDS",
-      "pChange": 6.58,
-      "avgInOI": 11.06,
-      "priceRank": 1,
-      "oiRank": 16,
-      "combinedRank": 17
-    },
-    {
-      "symbol": "HAL",
-      "pChange": 3.35,
-      "avgInOI": 19.02,
-      "priceRank": 9,
-      "oiRank": 9,
-      "combinedRank": 18
-    },
-    {
-      "symbol": "ANGELONE",
-      "pChange": 5.03,
-      "avgInOI": 9.17,
-      "priceRank": 2,
-      "oiRank": 22,
-      "combinedRank": 24
-    },
-    {
-      "symbol": "BDL",
-      "pChange": 4.13,
-      "avgInOI": 7.71,
-      "priceRank": 4,
-      "oiRank": 25,
-      "combinedRank": 29
-    },
-    {
-      "symbol": "COCHINSHIP",
-      "pChange": 2.09,
-      "avgInOI": 13.19,
-      "priceRank": 20,
-      "oiRank": 14,
-      "combinedRank": 34
-    },
-    {
-      "symbol": "GVT&D",
-      "pChange": 2.48,
-      "avgInOI": 9.83,
+      "symbol": "TRENT",
+      "pChange": 2.44,
+      "avgInOI": 0.84,
       "priceRank": 18,
-      "oiRank": 18,
-      "combinedRank": 36
+      "oiRank": 134,
+      "combinedRank": 152,
+      "momentum": {
+        "direction": "BUY",
+        "score": 73,
+        "alignmentScore": 22,
+        "consistencyScore": 23,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 78,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "360ONE",
-      "pChange": 1.65,
-      "avgInOI": 22.23,
-      "priceRank": 31,
-      "oiRank": 6,
-      "combinedRank": 37
+      "symbol": "KOTAKBANK",
+      "pChange": 0.44,
+      "avgInOI": 0.74,
+      "priceRank": 84,
+      "oiRank": 144,
+      "combinedRank": 228,
+      "momentum": {
+        "direction": "BUY",
+        "score": 73,
+        "alignmentScore": 27,
+        "consistencyScore": 20,
+        "smoothnessScore": 16,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "GLENMARK",
-      "pChange": 3.46,
-      "avgInOI": 5.58,
-      "priceRank": 8,
-      "oiRank": 32,
-      "combinedRank": 40
-    },
-    {
-      "symbol": "KALYANKJIL",
-      "pChange": 3.08,
-      "avgInOI": 6.21,
-      "priceRank": 13,
-      "oiRank": 29,
-      "combinedRank": 42
-    },
-    {
-      "symbol": "MUTHOOTFIN",
-      "pChange": 2.01,
-      "avgInOI": 6.66,
-      "priceRank": 21,
-      "oiRank": 28,
-      "combinedRank": 49
-    },
-    {
-      "symbol": "BANKINDIA",
-      "pChange": 1.38,
-      "avgInOI": 10.56,
-      "priceRank": 42,
-      "oiRank": 17,
-      "combinedRank": 59
-    },
-    {
-      "symbol": "CDSL",
-      "pChange": 0.83,
-      "avgInOI": 21.58,
-      "priceRank": 52,
-      "oiRank": 8,
-      "combinedRank": 60
-    },
-    {
-      "symbol": "TITAN",
-      "pChange": 0.95,
-      "avgInOI": 9.43,
-      "priceRank": 47,
-      "oiRank": 20,
-      "combinedRank": 67
-    },
-    {
-      "symbol": "OIL",
-      "pChange": 1.49,
-      "avgInOI": 3.76,
-      "priceRank": 35,
-      "oiRank": 45,
-      "combinedRank": 80
-    },
-    {
-      "symbol": "MAHABANK",
-      "pChange": 1.62,
-      "avgInOI": 3.69,
-      "priceRank": 32,
-      "oiRank": 48,
-      "combinedRank": 80
+      "symbol": "ETERNAL",
+      "pChange": 0.86,
+      "avgInOI": -1.41,
+      "priceRank": 61,
+      "oiRank": 206,
+      "combinedRank": 267,
+      "momentum": {
+        "direction": "BUY",
+        "score": 71,
+        "alignmentScore": 22,
+        "consistencyScore": 20,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
     },
     {
       "symbol": "SRF",
-      "pChange": 1.71,
-      "avgInOI": 3.45,
-      "priceRank": 29,
-      "oiRank": 53,
-      "combinedRank": 82
+      "pChange": 1.28,
+      "avgInOI": 1.02,
+      "priceRank": 50,
+      "oiRank": 120,
+      "combinedRank": 170,
+      "momentum": {
+        "direction": "BUY",
+        "score": 69,
+        "alignmentScore": 22,
+        "consistencyScore": 23,
+        "smoothnessScore": 14,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 78,
+        "spikeRisk": "MEDIUM",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "NAVINFLUOR",
-      "pChange": 1.82,
-      "avgInOI": 3.38,
-      "priceRank": 26,
-      "oiRank": 56,
-      "combinedRank": 82
+      "symbol": "TORNTPHARM",
+      "pChange": 0.12,
+      "avgInOI": 0.56,
+      "priceRank": 103,
+      "oiRank": 156,
+      "combinedRank": 259,
+      "momentum": {
+        "direction": "BUY",
+        "score": 67,
+        "alignmentScore": 18,
+        "consistencyScore": 22,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 72,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "BEL",
-      "pChange": 1.72,
-      "avgInOI": 3.34,
-      "priceRank": 28,
-      "oiRank": 60,
-      "combinedRank": 88
+      "symbol": "AUROPHARMA",
+      "pChange": 2.02,
+      "avgInOI": 1.79,
+      "priceRank": 25,
+      "oiRank": 86,
+      "combinedRank": 111,
+      "momentum": {
+        "direction": "BUY",
+        "score": 66,
+        "alignmentScore": 18,
+        "consistencyScore": 22,
+        "smoothnessScore": 16,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 72,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "MOTILALOFS",
-      "pChange": 0.57,
-      "avgInOI": 7.01,
-      "priceRank": 64,
-      "oiRank": 26,
-      "combinedRank": 90
+      "symbol": "DRREDDY",
+      "pChange": 1.54,
+      "avgInOI": 2.62,
+      "priceRank": 36,
+      "oiRank": 58,
+      "combinedRank": 94,
+      "momentum": {
+        "direction": "BUY",
+        "score": 63,
+        "alignmentScore": 18,
+        "consistencyScore": 22,
+        "smoothnessScore": 14,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 72,
+        "spikeRisk": "MEDIUM",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "HINDALCO",
-      "pChange": 0.82,
-      "avgInOI": 4.33,
-      "priceRank": 53,
-      "oiRank": 39,
-      "combinedRank": 92
+      "symbol": "UJJIVANSFB",
+      "pChange": 1.51,
+      "avgInOI": 3.24,
+      "priceRank": 37,
+      "oiRank": 48,
+      "combinedRank": 85,
+      "momentum": {
+        "direction": "BUY",
+        "score": 62,
+        "alignmentScore": 18,
+        "consistencyScore": 20,
+        "smoothnessScore": 14,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "MEDIUM",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "TATAELXSI",
-      "pChange": 0.43,
-      "avgInOI": 8.23,
-      "priceRank": 69,
-      "oiRank": 24,
-      "combinedRank": 93
+      "symbol": "BIOCON",
+      "pChange": 1.76,
+      "avgInOI": 10.17,
+      "priceRank": 30,
+      "oiRank": 8,
+      "combinedRank": 38,
+      "momentum": {
+        "direction": "BUY",
+        "score": 61,
+        "alignmentScore": 13,
+        "consistencyScore": 20,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "ATHERENERG",
+      "pChange": 5.76,
+      "avgInOI": 4.89,
+      "priceRank": 2,
+      "oiRank": 25,
+      "combinedRank": 27,
+      "momentum": {
+        "direction": "BUY",
+        "score": 60,
+        "alignmentScore": 22,
+        "consistencyScore": 20,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "pChange": 6.71,
+      "avgInOI": 30.11,
+      "priceRank": 1,
+      "oiRank": 2,
+      "combinedRank": 3,
+      "momentum": {
+        "direction": "BUY",
+        "score": 58,
+        "alignmentScore": 18,
+        "consistencyScore": 22,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 3,
+        "trendConsistency": 72,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
       "symbol": "COROMANDEL",
-      "pChange": 0.9,
-      "avgInOI": 3.73,
-      "priceRank": 49,
-      "oiRank": 46,
-      "combinedRank": 95
+      "pChange": 2.27,
+      "avgInOI": 0.14,
+      "priceRank": 19,
+      "oiRank": 172,
+      "combinedRank": 191,
+      "momentum": {
+        "direction": "BUY",
+        "score": 58,
+        "alignmentScore": 13,
+        "consistencyScore": 18,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "BOSCHLTD",
+      "symbol": "CIPLA",
+      "pChange": 1.21,
+      "avgInOI": 1.25,
+      "priceRank": 51,
+      "oiRank": 109,
+      "combinedRank": 160,
+      "momentum": {
+        "direction": "BUY",
+        "score": 57,
+        "alignmentScore": 13,
+        "consistencyScore": 18,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "CAMS",
       "pChange": 0.7,
-      "avgInOI": 3.99,
+      "avgInOI": -0.28,
+      "priceRank": 69,
+      "oiRank": 187,
+      "combinedRank": 256,
+      "momentum": {
+        "direction": "BUY",
+        "score": 57,
+        "alignmentScore": 13,
+        "consistencyScore": 17,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 56,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "ALKEM",
+      "pChange": 0.27,
+      "avgInOI": 4.21,
+      "priceRank": 91,
+      "oiRank": 34,
+      "combinedRank": 125,
+      "momentum": {
+        "direction": "BUY",
+        "score": 57,
+        "alignmentScore": 13,
+        "consistencyScore": 18,
+        "smoothnessScore": 16,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "pChange": 0.24,
+      "avgInOI": 2,
+      "priceRank": 93,
+      "oiRank": 81,
+      "combinedRank": 174,
+      "momentum": {
+        "direction": "BUY",
+        "score": 57,
+        "alignmentScore": 13,
+        "consistencyScore": 18,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "NYKAA",
+      "pChange": 1.02,
+      "avgInOI": -2.26,
       "priceRank": 58,
-      "oiRank": 42,
-      "combinedRank": 100
+      "oiRank": 213,
+      "combinedRank": 271,
+      "momentum": {
+        "direction": "BUY",
+        "score": 56,
+        "alignmentScore": 9,
+        "consistencyScore": 18,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "VEDL",
-      "pChange": 3.07,
-      "avgInOI": 2.35,
-      "priceRank": 14,
-      "oiRank": 92,
-      "combinedRank": 106
+      "symbol": "KPITTECH",
+      "pChange": 3.28,
+      "avgInOI": 1.5,
+      "priceRank": 11,
+      "oiRank": 97,
+      "combinedRank": 108,
+      "momentum": {
+        "direction": "BUY",
+        "score": 55,
+        "alignmentScore": 18,
+        "consistencyScore": 20,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "LUPIN",
-      "pChange": 0.55,
-      "avgInOI": 3.84,
-      "priceRank": 65,
-      "oiRank": 43,
-      "combinedRank": 108
+      "symbol": "JUBLFOOD",
+      "pChange": 0.81,
+      "avgInOI": 0.72,
+      "priceRank": 64,
+      "oiRank": 146,
+      "combinedRank": 210,
+      "momentum": {
+        "direction": "BUY",
+        "score": 55,
+        "alignmentScore": 13,
+        "consistencyScore": 15,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 50,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "TIINDIA",
-      "pChange": 1.4,
-      "avgInOI": 3.11,
-      "priceRank": 41,
-      "oiRank": 67,
-      "combinedRank": 108
+      "symbol": "VBL",
+      "pChange": 3.49,
+      "avgInOI": 1.53,
+      "priceRank": 10,
+      "oiRank": 94,
+      "combinedRank": 104,
+      "momentum": {
+        "direction": "BUY",
+        "score": 54,
+        "alignmentScore": 18,
+        "consistencyScore": 18,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "POLICYBZR",
-      "pChange": 1.41,
-      "avgInOI": 2.87,
-      "priceRank": 39,
-      "oiRank": 75,
-      "combinedRank": 114
+      "symbol": "LAURUSLABS",
+      "pChange": 2.85,
+      "avgInOI": 2.46,
+      "priceRank": 13,
+      "oiRank": 64,
+      "combinedRank": 77,
+      "momentum": {
+        "direction": "BUY",
+        "score": 53,
+        "alignmentScore": 13,
+        "consistencyScore": 20,
+        "smoothnessScore": 16,
+        "latestConfirmationScore": 3,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "JSWSTEEL",
-      "pChange": 1.4,
-      "avgInOI": 2.87,
+      "symbol": "ANGELONE",
+      "pChange": 1.3,
+      "avgInOI": 0.84,
+      "priceRank": 49,
+      "oiRank": 135,
+      "combinedRank": 184,
+      "momentum": {
+        "direction": "BUY",
+        "score": 52,
+        "alignmentScore": 9,
+        "consistencyScore": 15,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 50,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "INOXWIND",
+      "pChange": 0.14,
+      "avgInOI": 2.54,
+      "priceRank": 101,
+      "oiRank": 63,
+      "combinedRank": 164,
+      "momentum": {
+        "direction": "BUY",
+        "score": 52,
+        "alignmentScore": 13,
+        "consistencyScore": 20,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "DLF",
+      "pChange": 1.31,
+      "avgInOI": 2.13,
+      "priceRank": 47,
+      "oiRank": 73,
+      "combinedRank": 120,
+      "momentum": {
+        "direction": "BUY",
+        "score": 51,
+        "alignmentScore": 13,
+        "consistencyScore": 20,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "RADICO",
+      "pChange": 0.24,
+      "avgInOI": 1.33,
+      "priceRank": 94,
+      "oiRank": 102,
+      "combinedRank": 196,
+      "momentum": {
+        "direction": "BUY",
+        "score": 51,
+        "alignmentScore": 18,
+        "consistencyScore": 18,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "PAGEIND",
+      "pChange": 0.11,
+      "avgInOI": 6.69,
+      "priceRank": 107,
+      "oiRank": 14,
+      "combinedRank": 121,
+      "momentum": {
+        "direction": "BUY",
+        "score": 51,
+        "alignmentScore": 18,
+        "consistencyScore": 18,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "HINDZINC",
+      "pChange": 1.54,
+      "avgInOI": 2.12,
+      "priceRank": 35,
+      "oiRank": 74,
+      "combinedRank": 109,
+      "momentum": {
+        "direction": "BUY",
+        "score": 50,
+        "alignmentScore": 13,
+        "consistencyScore": 18,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "GVT&D",
+      "pChange": 1.48,
+      "avgInOI": 3.78,
+      "priceRank": 38,
+      "oiRank": 40,
+      "combinedRank": 78,
+      "momentum": {
+        "direction": "BUY",
+        "score": 50,
+        "alignmentScore": 13,
+        "consistencyScore": 18,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 3,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "ITC",
+      "pChange": 1.46,
+      "avgInOI": 1.27,
       "priceRank": 40,
-      "oiRank": 76,
-      "combinedRank": 116
+      "oiRank": 108,
+      "combinedRank": 148,
+      "momentum": {
+        "direction": "BUY",
+        "score": 49,
+        "alignmentScore": 9,
+        "consistencyScore": 17,
+        "smoothnessScore": 14,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 56,
+        "spikeRisk": "MEDIUM",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "pChange": 1.3,
+      "avgInOI": 1.07,
+      "priceRank": 48,
+      "oiRank": 118,
+      "combinedRank": 166,
+      "momentum": {
+        "direction": "BUY",
+        "score": 49,
+        "alignmentScore": 13,
+        "consistencyScore": 18,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 3,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     }
   ],
   "sell": [
     {
-      "symbol": "HYUNDAI",
-      "pChange": -4.67,
-      "avgInOI": 32.84,
-      "priceRank": 1,
-      "oiRank": 4,
-      "combinedRank": 5
-    },
-    {
-      "symbol": "SHRIRAMFIN",
-      "pChange": -3.99,
-      "avgInOI": 41.88,
-      "priceRank": 2,
-      "oiRank": 3,
-      "combinedRank": 5
-    },
-    {
-      "symbol": "SBICARD",
-      "pChange": -3.46,
-      "avgInOI": 22.05,
-      "priceRank": 3,
-      "oiRank": 7,
-      "combinedRank": 10
-    },
-    {
-      "symbol": "MPHASIS",
-      "pChange": -2.74,
-      "avgInOI": 22.82,
-      "priceRank": 12,
-      "oiRank": 5,
-      "combinedRank": 17
-    },
-    {
-      "symbol": "ASHOKLEY",
-      "pChange": -3.03,
-      "avgInOI": 15.06,
-      "priceRank": 10,
-      "oiRank": 12,
-      "combinedRank": 22
-    },
-    {
-      "symbol": "BAJAJ-AUTO",
-      "pChange": -3.36,
-      "avgInOI": 9.58,
-      "priceRank": 4,
-      "oiRank": 19,
-      "combinedRank": 23
-    },
-    {
-      "symbol": "HAVELLS",
-      "pChange": -3.27,
-      "avgInOI": 8.52,
-      "priceRank": 5,
-      "oiRank": 23,
-      "combinedRank": 28
-    },
-    {
-      "symbol": "CUB",
-      "pChange": -2.47,
-      "avgInOI": 13.73,
-      "priceRank": 18,
-      "oiRank": 13,
-      "combinedRank": 31
-    },
-    {
-      "symbol": "ZYDUSLIFE",
-      "pChange": -3.12,
-      "avgInOI": 5.97,
-      "priceRank": 7,
-      "oiRank": 30,
-      "combinedRank": 37
-    },
-    {
-      "symbol": "LTF",
-      "pChange": -2.33,
-      "avgInOI": 9.19,
-      "priceRank": 20,
-      "oiRank": 21,
-      "combinedRank": 41
-    },
-    {
-      "symbol": "UNOMINDA",
-      "pChange": -2.59,
-      "avgInOI": 3.83,
-      "priceRank": 15,
-      "oiRank": 44,
-      "combinedRank": 59
-    },
-    {
-      "symbol": "LTM",
-      "pChange": -1.97,
-      "avgInOI": 5.87,
-      "priceRank": 30,
+      "symbol": "WAAREEENER",
+      "pChange": -0.02,
+      "avgInOI": 4.36,
+      "priceRank": 109,
       "oiRank": 31,
-      "combinedRank": 61
-    },
-    {
-      "symbol": "PHOENIXLTD",
-      "pChange": -2.68,
-      "avgInOI": 3.5,
-      "priceRank": 13,
-      "oiRank": 51,
-      "combinedRank": 64
-    },
-    {
-      "symbol": "BANDHANBNK",
-      "pChange": -1.67,
-      "avgInOI": 4.38,
-      "priceRank": 41,
-      "oiRank": 38,
-      "combinedRank": 79
-    },
-    {
-      "symbol": "ADANIPORTS",
-      "pChange": -1.64,
-      "avgInOI": 5,
-      "priceRank": 43,
-      "oiRank": 36,
-      "combinedRank": 79
-    },
-    {
-      "symbol": "BRITANNIA",
-      "pChange": -2.31,
-      "avgInOI": 3.3,
-      "priceRank": 21,
-      "oiRank": 63,
-      "combinedRank": 84
-    },
-    {
-      "symbol": "SBIN",
-      "pChange": -1.12,
-      "avgInOI": 5.56,
-      "priceRank": 60,
-      "oiRank": 33,
-      "combinedRank": 93
-    },
-    {
-      "symbol": "LICI",
-      "pChange": -1.12,
-      "avgInOI": 5.5,
-      "priceRank": 59,
-      "oiRank": 34,
-      "combinedRank": 93
-    },
-    {
-      "symbol": "BLUESTARCO",
-      "pChange": -2.54,
-      "avgInOI": 2.76,
-      "priceRank": 17,
-      "oiRank": 80,
-      "combinedRank": 97
-    },
-    {
-      "symbol": "GODREJCP",
-      "pChange": -3.02,
-      "avgInOI": 2.54,
-      "priceRank": 11,
-      "oiRank": 88,
-      "combinedRank": 99
-    },
-    {
-      "symbol": "MOTHERSON",
-      "pChange": -1.89,
-      "avgInOI": 3.28,
-      "priceRank": 36,
-      "oiRank": 64,
-      "combinedRank": 100
-    },
-    {
-      "symbol": "TATAPOWER",
-      "pChange": -1.07,
-      "avgInOI": 4.86,
-      "priceRank": 63,
-      "oiRank": 37,
-      "combinedRank": 100
-    },
-    {
-      "symbol": "GMRAIRPORT",
-      "pChange": -1.92,
-      "avgInOI": 3.13,
-      "priceRank": 35,
-      "oiRank": 66,
-      "combinedRank": 101
-    },
-    {
-      "symbol": "GODREJPROP",
-      "pChange": -3.06,
-      "avgInOI": 2.28,
-      "priceRank": 8,
-      "oiRank": 94,
-      "combinedRank": 102
+      "combinedRank": 140,
+      "momentum": {
+        "direction": "SELL",
+        "score": 81,
+        "alignmentScore": 31,
+        "consistencyScore": 27,
+        "smoothnessScore": 13,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 89,
+        "spikeRisk": "MEDIUM",
+        "status": "STRONG",
+        "sampleCount": 10
+      }
     },
     {
       "symbol": "TCS",
-      "pChange": -2.57,
-      "avgInOI": 2.57,
-      "priceRank": 16,
-      "oiRank": 87,
-      "combinedRank": 103
+      "pChange": -2.83,
+      "avgInOI": 5.62,
+      "priceRank": 3,
+      "oiRank": 22,
+      "combinedRank": 25,
+      "momentum": {
+        "direction": "SELL",
+        "score": 79,
+        "alignmentScore": 27,
+        "consistencyScore": 25,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 83,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "HDFCAMC",
-      "pChange": -0.7,
-      "avgInOI": 12.57,
-      "priceRank": 90,
-      "oiRank": 15,
-      "combinedRank": 105
+      "symbol": "PNBHOUSING",
+      "pChange": -0.57,
+      "avgInOI": 4.43,
+      "priceRank": 63,
+      "oiRank": 29,
+      "combinedRank": 92,
+      "momentum": {
+        "direction": "SELL",
+        "score": 78,
+        "alignmentScore": 27,
+        "consistencyScore": 23,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 78,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "pChange": -0.06,
+      "avgInOI": 0.62,
+      "priceRank": 104,
+      "oiRank": 153,
+      "combinedRank": 257,
+      "momentum": {
+        "direction": "SELL",
+        "score": 77,
+        "alignmentScore": 27,
+        "consistencyScore": 23,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 78,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "LTM",
+      "pChange": -2.22,
+      "avgInOI": 1.78,
+      "priceRank": 7,
+      "oiRank": 87,
+      "combinedRank": 94,
+      "momentum": {
+        "direction": "SELL",
+        "score": 74,
+        "alignmentScore": 27,
+        "consistencyScore": 23,
+        "smoothnessScore": 14,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 78,
+        "spikeRisk": "MEDIUM",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "OFSS",
+      "pChange": -1.44,
+      "avgInOI": 2.69,
+      "priceRank": 26,
+      "oiRank": 55,
+      "combinedRank": 81,
+      "momentum": {
+        "direction": "SELL",
+        "score": 73,
+        "alignmentScore": 22,
+        "consistencyScore": 23,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 78,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
     },
     {
       "symbol": "CHOLAFIN",
-      "pChange": -2.22,
+      "pChange": -0.51,
+      "avgInOI": 1.23,
+      "priceRank": 66,
+      "oiRank": 110,
+      "combinedRank": 176,
+      "momentum": {
+        "direction": "SELL",
+        "score": 73,
+        "alignmentScore": 22,
+        "consistencyScore": 23,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 78,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "PIDILITIND",
+      "pChange": -1.22,
+      "avgInOI": -1.55,
+      "priceRank": 33,
+      "oiRank": 208,
+      "combinedRank": 241,
+      "momentum": {
+        "direction": "SELL",
+        "score": 72,
+        "alignmentScore": 27,
+        "consistencyScore": 25,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 3,
+        "trendConsistency": 83,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "CUB",
+      "pChange": -0.33,
+      "avgInOI": 2.61,
+      "priceRank": 83,
+      "oiRank": 59,
+      "combinedRank": 142,
+      "momentum": {
+        "direction": "SELL",
+        "score": 72,
+        "alignmentScore": 22,
+        "consistencyScore": 22,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 72,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "GODREJPROP",
+      "pChange": -2.08,
+      "avgInOI": 1.92,
+      "priceRank": 10,
+      "oiRank": 83,
+      "combinedRank": 93,
+      "momentum": {
+        "direction": "SELL",
+        "score": 71,
+        "alignmentScore": 22,
+        "consistencyScore": 23,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 78,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "pChange": -0.54,
+      "avgInOI": 0.73,
+      "priceRank": 64,
+      "oiRank": 145,
+      "combinedRank": 209,
+      "momentum": {
+        "direction": "SELL",
+        "score": 71,
+        "alignmentScore": 22,
+        "consistencyScore": 22,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 72,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "pChange": -0.2,
+      "avgInOI": -0.12,
+      "priceRank": 93,
+      "oiRank": 180,
+      "combinedRank": 273,
+      "momentum": {
+        "direction": "SELL",
+        "score": 70,
+        "alignmentScore": 22,
+        "consistencyScore": 20,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "M&M",
+      "pChange": -0.7,
+      "avgInOI": 2.8,
+      "priceRank": 56,
+      "oiRank": 53,
+      "combinedRank": 109,
+      "momentum": {
+        "direction": "SELL",
+        "score": 69,
+        "alignmentScore": 22,
+        "consistencyScore": 20,
+        "smoothnessScore": 16,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "KEI",
+      "pChange": -0.31,
+      "avgInOI": 6.33,
+      "priceRank": 84,
+      "oiRank": 20,
+      "combinedRank": 104,
+      "momentum": {
+        "direction": "SELL",
+        "score": 69,
+        "alignmentScore": 22,
+        "consistencyScore": 22,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 72,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "HCLTECH",
+      "pChange": -1.44,
+      "avgInOI": 9.59,
+      "priceRank": 25,
+      "oiRank": 9,
+      "combinedRank": 34,
+      "momentum": {
+        "direction": "SELL",
+        "score": 66,
+        "alignmentScore": 18,
+        "consistencyScore": 22,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 72,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "SAGILITY",
+      "pChange": -1.57,
+      "avgInOI": 4.17,
+      "priceRank": 20,
+      "oiRank": 35,
+      "combinedRank": 55,
+      "momentum": {
+        "direction": "SELL",
+        "score": 65,
+        "alignmentScore": 18,
+        "consistencyScore": 20,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "LTF",
+      "pChange": -0.87,
+      "avgInOI": 3.29,
+      "priceRank": 52,
+      "oiRank": 47,
+      "combinedRank": 99,
+      "momentum": {
+        "direction": "SELL",
+        "score": 65,
+        "alignmentScore": 18,
+        "consistencyScore": 18,
+        "smoothnessScore": 19,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "TATASTEEL",
+      "pChange": -0.22,
+      "avgInOI": -0.23,
+      "priceRank": 90,
+      "oiRank": 186,
+      "combinedRank": 276,
+      "momentum": {
+        "direction": "SELL",
+        "score": 65,
+        "alignmentScore": 18,
+        "consistencyScore": 18,
+        "smoothnessScore": 19,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "GOOD",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "TECHM",
+      "pChange": -0.84,
+      "avgInOI": 3.5,
+      "priceRank": 53,
+      "oiRank": 46,
+      "combinedRank": 99,
+      "momentum": {
+        "direction": "SELL",
+        "score": 64,
+        "alignmentScore": 18,
+        "consistencyScore": 20,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "pChange": -0.72,
+      "avgInOI": 1.44,
+      "priceRank": 55,
+      "oiRank": 100,
+      "combinedRank": 155,
+      "momentum": {
+        "direction": "SELL",
+        "score": 64,
+        "alignmentScore": 22,
+        "consistencyScore": 20,
+        "smoothnessScore": 12,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "MEDIUM",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "CANBK",
+      "pChange": -0.08,
+      "avgInOI": 1.11,
+      "priceRank": 103,
+      "oiRank": 115,
+      "combinedRank": 218,
+      "momentum": {
+        "direction": "SELL",
+        "score": 64,
+        "alignmentScore": 18,
+        "consistencyScore": 18,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 61,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "pChange": -1.77,
       "avgInOI": 2.65,
-      "priceRank": 23,
-      "oiRank": 85,
-      "combinedRank": 108
+      "priceRank": 15,
+      "oiRank": 57,
+      "combinedRank": 72,
+      "momentum": {
+        "direction": "SELL",
+        "score": 63,
+        "alignmentScore": 18,
+        "consistencyScore": 20,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "INFY",
+      "pChange": -2.4,
+      "avgInOI": 6.44,
+      "priceRank": 5,
+      "oiRank": 19,
+      "combinedRank": 24,
+      "momentum": {
+        "direction": "SELL",
+        "score": 62,
+        "alignmentScore": 22,
+        "consistencyScore": 23,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 78,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "AXISBANK",
+      "pChange": -0.67,
+      "avgInOI": 0.84,
+      "priceRank": 58,
+      "oiRank": 136,
+      "combinedRank": 194,
+      "momentum": {
+        "direction": "SELL",
+        "score": 61,
+        "alignmentScore": 22,
+        "consistencyScore": 22,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 72,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "INDHOTEL",
+      "pChange": -1.74,
+      "avgInOI": 8.63,
+      "priceRank": 16,
+      "oiRank": 11,
+      "combinedRank": 27,
+      "momentum": {
+        "direction": "SELL",
+        "score": 60,
+        "alignmentScore": 18,
+        "consistencyScore": 18,
+        "smoothnessScore": 14,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 61,
+        "spikeRisk": "MEDIUM",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "HINDALCO",
+      "pChange": -1,
+      "avgInOI": 1.17,
+      "priceRank": 42,
+      "oiRank": 114,
+      "combinedRank": 156,
+      "momentum": {
+        "direction": "SELL",
+        "score": 60,
+        "alignmentScore": 13,
+        "consistencyScore": 20,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "pChange": -0.72,
+      "avgInOI": 0.86,
+      "priceRank": 54,
+      "oiRank": 130,
+      "combinedRank": 184,
+      "momentum": {
+        "direction": "SELL",
+        "score": 60,
+        "alignmentScore": 22,
+        "consistencyScore": 20,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 3,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "pChange": -1.04,
+      "avgInOI": 0.86,
+      "priceRank": 39,
+      "oiRank": 131,
+      "combinedRank": 170,
+      "momentum": {
+        "direction": "SELL",
+        "score": 59,
+        "alignmentScore": 13,
+        "consistencyScore": 20,
+        "smoothnessScore": 15,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 67,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
       "symbol": "VOLTAS",
-      "pChange": -2.36,
-      "avgInOI": 2.41,
-      "priceRank": 19,
-      "oiRank": 90,
-      "combinedRank": 109
+      "pChange": -1.56,
+      "avgInOI": 4.34,
+      "priceRank": 21,
+      "oiRank": 32,
+      "combinedRank": 53,
+      "momentum": {
+        "direction": "SELL",
+        "score": 57,
+        "alignmentScore": 13,
+        "consistencyScore": 17,
+        "smoothnessScore": 17,
+        "latestConfirmationScore": 10,
+        "trendConsistency": 56,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     },
     {
-      "symbol": "BSE",
-      "pChange": -1.14,
-      "avgInOI": 3.39,
-      "priceRank": 58,
-      "oiRank": 55,
-      "combinedRank": 113
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "pChange": -1.57,
-      "avgInOI": 3.1,
-      "priceRank": 47,
-      "oiRank": 69,
-      "combinedRank": 116
+      "symbol": "LICI",
+      "pChange": -0.01,
+      "avgInOI": 1.52,
+      "priceRank": 110,
+      "oiRank": 96,
+      "combinedRank": 206,
+      "momentum": {
+        "direction": "SELL",
+        "score": 57,
+        "alignmentScore": 18,
+        "consistencyScore": 22,
+        "smoothnessScore": 18,
+        "latestConfirmationScore": 0,
+        "trendConsistency": 72,
+        "spikeRisk": "LOW",
+        "status": "MODERATE",
+        "sampleCount": 10
+      }
     }
   ],
   "summary": {

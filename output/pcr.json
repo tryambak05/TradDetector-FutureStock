@@ -1,0 +1,902 @@
+[
+  {
+    "symbol": "ZYDUSLIFE",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 12638,
+      "totVol": 100098
+    },
+    "PE": {
+      "totOI": 12414,
+      "totVol": 59407
+    },
+    "oiPCR": 0.982,
+    "volumePCR": 0.593
+  },
+  {
+    "symbol": "LAURUSLABS",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 21623,
+      "totVol": 52638
+    },
+    "PE": {
+      "totOI": 19666,
+      "totVol": 30600
+    },
+    "oiPCR": 0.909,
+    "volumePCR": 0.581
+  },
+  {
+    "symbol": "ICICILIFE",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 6556,
+      "totVol": 6985
+    },
+    "PE": {
+      "totOI": 5180,
+      "totVol": 3571
+    },
+    "oiPCR": 0.79,
+    "volumePCR": 0.511
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 28910,
+      "totVol": 57202
+    },
+    "PE": {
+      "totOI": 22486,
+      "totVol": 32694
+    },
+    "oiPCR": 0.778,
+    "volumePCR": 0.572
+  },
+  {
+    "symbol": "CHOLAFIN",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 4688,
+      "totVol": 4064
+    },
+    "PE": {
+      "totOI": 3632,
+      "totVol": 2477
+    },
+    "oiPCR": 0.775,
+    "volumePCR": 0.609
+  },
+  {
+    "symbol": "BHEL",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 15164,
+      "totVol": 43637
+    },
+    "PE": {
+      "totOI": 11661,
+      "totVol": 22345
+    },
+    "oiPCR": 0.769,
+    "volumePCR": 0.512
+  },
+  {
+    "symbol": "ETERNAL",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 27005,
+      "totVol": 29251
+    },
+    "PE": {
+      "totOI": 20242,
+      "totVol": 19464
+    },
+    "oiPCR": 0.75,
+    "volumePCR": 0.665
+  },
+  {
+    "symbol": "ATHERENERG",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 8170,
+      "totVol": 48114
+    },
+    "PE": {
+      "totOI": 6060,
+      "totVol": 15471
+    },
+    "oiPCR": 0.742,
+    "volumePCR": 0.322
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 21823,
+      "totVol": 15987
+    },
+    "PE": {
+      "totOI": 15626,
+      "totVol": 10533
+    },
+    "oiPCR": 0.716,
+    "volumePCR": 0.659
+  },
+  {
+    "symbol": "HINDZINC",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 12673,
+      "totVol": 10847
+    },
+    "PE": {
+      "totOI": 8630,
+      "totVol": 4431
+    },
+    "oiPCR": 0.681,
+    "volumePCR": 0.409
+  },
+  {
+    "symbol": "AXISBANK",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 36267,
+      "totVol": 34844
+    },
+    "PE": {
+      "totOI": 24241,
+      "totVol": 20490
+    },
+    "oiPCR": 0.668,
+    "volumePCR": 0.588
+  },
+  {
+    "symbol": "TECHM",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 12965,
+      "totVol": 11814
+    },
+    "PE": {
+      "totOI": 8602,
+      "totVol": 7939
+    },
+    "oiPCR": 0.663,
+    "volumePCR": 0.672
+  },
+  {
+    "symbol": "NATIONALUM",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 11219,
+      "totVol": 6516
+    },
+    "PE": {
+      "totOI": 7301,
+      "totVol": 3416
+    },
+    "oiPCR": 0.651,
+    "volumePCR": 0.524
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 19279,
+      "totVol": 10690
+    },
+    "PE": {
+      "totOI": 12479,
+      "totVol": 9113
+    },
+    "oiPCR": 0.647,
+    "volumePCR": 0.852
+  },
+  {
+    "symbol": "GRASIM",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 7616,
+      "totVol": 9012
+    },
+    "PE": {
+      "totOI": 4839,
+      "totVol": 6099
+    },
+    "oiPCR": 0.635,
+    "volumePCR": 0.677
+  },
+  {
+    "symbol": "SRF",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 7307,
+      "totVol": 6967
+    },
+    "PE": {
+      "totOI": 4610,
+      "totVol": 2257
+    },
+    "oiPCR": 0.631,
+    "volumePCR": 0.324
+  },
+  {
+    "symbol": "CIPLA",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 12141,
+      "totVol": 11084
+    },
+    "PE": {
+      "totOI": 7415,
+      "totVol": 4738
+    },
+    "oiPCR": 0.611,
+    "volumePCR": 0.427
+  },
+  {
+    "symbol": "AUROPHARMA",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 7838,
+      "totVol": 16098
+    },
+    "PE": {
+      "totOI": 4752,
+      "totVol": 5884
+    },
+    "oiPCR": 0.606,
+    "volumePCR": 0.366
+  },
+  {
+    "symbol": "MAXHEALTH",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 9629,
+      "totVol": 23427
+    },
+    "PE": {
+      "totOI": 5807,
+      "totVol": 8400
+    },
+    "oiPCR": 0.603,
+    "volumePCR": 0.359
+  },
+  {
+    "symbol": "TCS",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 64383,
+      "totVol": 82574
+    },
+    "PE": {
+      "totOI": 38846,
+      "totVol": 60680
+    },
+    "oiPCR": 0.603,
+    "volumePCR": 0.735
+  },
+  {
+    "symbol": "LTM",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 7579,
+      "totVol": 11672
+    },
+    "PE": {
+      "totOI": 4423,
+      "totVol": 7558
+    },
+    "oiPCR": 0.584,
+    "volumePCR": 0.648
+  },
+  {
+    "symbol": "MUTHOOTFIN",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 17779,
+      "totVol": 12028
+    },
+    "PE": {
+      "totOI": 10365,
+      "totVol": 6526
+    },
+    "oiPCR": 0.583,
+    "volumePCR": 0.543
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 18077,
+      "totVol": 11816
+    },
+    "PE": {
+      "totOI": 10483,
+      "totVol": 4759
+    },
+    "oiPCR": 0.58,
+    "volumePCR": 0.403
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 21799,
+      "totVol": 17701
+    },
+    "PE": {
+      "totOI": 12616,
+      "totVol": 11393
+    },
+    "oiPCR": 0.579,
+    "volumePCR": 0.644
+  },
+  {
+    "symbol": "TVSMOTOR",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 12992,
+      "totVol": 14450
+    },
+    "PE": {
+      "totOI": 7472,
+      "totVol": 8066
+    },
+    "oiPCR": 0.575,
+    "volumePCR": 0.558
+  },
+  {
+    "symbol": "OFSS",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 11317,
+      "totVol": 7802
+    },
+    "PE": {
+      "totOI": 6499,
+      "totVol": 5895
+    },
+    "oiPCR": 0.574,
+    "volumePCR": 0.756
+  },
+  {
+    "symbol": "NAM-INDIA",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 3000,
+      "totVol": 2386
+    },
+    "PE": {
+      "totOI": 1723,
+      "totVol": 900
+    },
+    "oiPCR": 0.574,
+    "volumePCR": 0.377
+  },
+  {
+    "symbol": "ABCAPITAL",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 7351,
+      "totVol": 3494
+    },
+    "PE": {
+      "totOI": 4089,
+      "totVol": 1816
+    },
+    "oiPCR": 0.556,
+    "volumePCR": 0.52
+  },
+  {
+    "symbol": "DLF",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 12544,
+      "totVol": 10667
+    },
+    "PE": {
+      "totOI": 6956,
+      "totVol": 6234
+    },
+    "oiPCR": 0.555,
+    "volumePCR": 0.584
+  },
+  {
+    "symbol": "GODREJPROP",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 8983,
+      "totVol": 12588
+    },
+    "PE": {
+      "totOI": 4930,
+      "totVol": 7935
+    },
+    "oiPCR": 0.549,
+    "volumePCR": 0.63
+  },
+  {
+    "symbol": "CANBK",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 18415,
+      "totVol": 13366
+    },
+    "PE": {
+      "totOI": 10085,
+      "totVol": 5942
+    },
+    "oiPCR": 0.548,
+    "volumePCR": 0.445
+  },
+  {
+    "symbol": "HDFCAMC",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 6273,
+      "totVol": 6445
+    },
+    "PE": {
+      "totOI": 3433,
+      "totVol": 2784
+    },
+    "oiPCR": 0.547,
+    "volumePCR": 0.432
+  },
+  {
+    "symbol": "KFINTECH",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 5798,
+      "totVol": 6844
+    },
+    "PE": {
+      "totOI": 3126,
+      "totVol": 2114
+    },
+    "oiPCR": 0.539,
+    "volumePCR": 0.309
+  },
+  {
+    "symbol": "M&M",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 28377,
+      "totVol": 35244
+    },
+    "PE": {
+      "totOI": 15166,
+      "totVol": 24782
+    },
+    "oiPCR": 0.534,
+    "volumePCR": 0.703
+  },
+  {
+    "symbol": "TORNTPHARM",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 5993,
+      "totVol": 6767
+    },
+    "PE": {
+      "totOI": 3188,
+      "totVol": 2774
+    },
+    "oiPCR": 0.532,
+    "volumePCR": 0.41
+  },
+  {
+    "symbol": "TRENT",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 15932,
+      "totVol": 40997
+    },
+    "PE": {
+      "totOI": 8410,
+      "totVol": 17409
+    },
+    "oiPCR": 0.528,
+    "volumePCR": 0.425
+  },
+  {
+    "symbol": "COROMANDEL",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 2008,
+      "totVol": 2824
+    },
+    "PE": {
+      "totOI": 1042,
+      "totVol": 835
+    },
+    "oiPCR": 0.519,
+    "volumePCR": 0.296
+  },
+  {
+    "symbol": "360ONE",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 4913,
+      "totVol": 4381
+    },
+    "PE": {
+      "totOI": 2507,
+      "totVol": 1594
+    },
+    "oiPCR": 0.51,
+    "volumePCR": 0.364
+  },
+  {
+    "symbol": "KPITTECH",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 9164,
+      "totVol": 19400
+    },
+    "PE": {
+      "totOI": 4667,
+      "totVol": 7871
+    },
+    "oiPCR": 0.509,
+    "volumePCR": 0.406
+  },
+  {
+    "symbol": "DRREDDY",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 19240,
+      "totVol": 24230
+    },
+    "PE": {
+      "totOI": 9760,
+      "totVol": 12085
+    },
+    "oiPCR": 0.507,
+    "volumePCR": 0.499
+  },
+  {
+    "symbol": "HCLTECH",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 27398,
+      "totVol": 42759
+    },
+    "PE": {
+      "totOI": 13850,
+      "totVol": 21889
+    },
+    "oiPCR": 0.506,
+    "volumePCR": 0.512
+  },
+  {
+    "symbol": "INFY",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 112926,
+      "totVol": 103238
+    },
+    "PE": {
+      "totOI": 54074,
+      "totVol": 55000
+    },
+    "oiPCR": 0.479,
+    "volumePCR": 0.533
+  },
+  {
+    "symbol": "PNBHOUSING",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 4318,
+      "totVol": 5386
+    },
+    "PE": {
+      "totOI": 2065,
+      "totVol": 1801
+    },
+    "oiPCR": 0.478,
+    "volumePCR": 0.334
+  },
+  {
+    "symbol": "UPL",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 17310,
+      "totVol": 5555
+    },
+    "PE": {
+      "totOI": 8249,
+      "totVol": 1006
+    },
+    "oiPCR": 0.477,
+    "volumePCR": 0.181
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 24944,
+      "totVol": 9269
+    },
+    "PE": {
+      "totOI": 11890,
+      "totVol": 4677
+    },
+    "oiPCR": 0.477,
+    "volumePCR": 0.505
+  },
+  {
+    "symbol": "LICI",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 14050,
+      "totVol": 5166
+    },
+    "PE": {
+      "totOI": 6334,
+      "totVol": 1635
+    },
+    "oiPCR": 0.451,
+    "volumePCR": 0.316
+  },
+  {
+    "symbol": "PGEL",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 4167,
+      "totVol": 4700
+    },
+    "PE": {
+      "totOI": 1804,
+      "totVol": 1565
+    },
+    "oiPCR": 0.433,
+    "volumePCR": 0.333
+  },
+  {
+    "symbol": "TMPV",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 53302,
+      "totVol": 45136
+    },
+    "PE": {
+      "totOI": 23029,
+      "totVol": 12048
+    },
+    "oiPCR": 0.432,
+    "volumePCR": 0.267
+  },
+  {
+    "symbol": "LICHSGFIN",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 10040,
+      "totVol": 3758
+    },
+    "PE": {
+      "totOI": 4310,
+      "totVol": 1602
+    },
+    "oiPCR": 0.429,
+    "volumePCR": 0.426
+  },
+  {
+    "symbol": "APARINDS",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 3563,
+      "totVol": 22422
+    },
+    "PE": {
+      "totOI": 1513,
+      "totVol": 6558
+    },
+    "oiPCR": 0.425,
+    "volumePCR": 0.292
+  },
+  {
+    "symbol": "HYUNDAI",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 11825,
+      "totVol": 7486
+    },
+    "PE": {
+      "totOI": 4957,
+      "totVol": 2872
+    },
+    "oiPCR": 0.419,
+    "volumePCR": 0.384
+  },
+  {
+    "symbol": "INOXWIND",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 8706,
+      "totVol": 5327
+    },
+    "PE": {
+      "totOI": 3601,
+      "totVol": 953
+    },
+    "oiPCR": 0.414,
+    "volumePCR": 0.179
+  },
+  {
+    "symbol": "PIDILITIND",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 4063,
+      "totVol": 5309
+    },
+    "PE": {
+      "totOI": 1597,
+      "totVol": 3092
+    },
+    "oiPCR": 0.393,
+    "volumePCR": 0.582
+  },
+  {
+    "symbol": "SUZLON",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 16581,
+      "totVol": 8540
+    },
+    "PE": {
+      "totOI": 6250,
+      "totVol": 2432
+    },
+    "oiPCR": 0.377,
+    "volumePCR": 0.285
+  },
+  {
+    "symbol": "VBL",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 13781,
+      "totVol": 40691
+    },
+    "PE": {
+      "totOI": 5141,
+      "totVol": 24441
+    },
+    "oiPCR": 0.373,
+    "volumePCR": 0.601
+  },
+  {
+    "symbol": "GAIL",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 12784,
+      "totVol": 10334
+    },
+    "PE": {
+      "totOI": 4769,
+      "totVol": 4406
+    },
+    "oiPCR": 0.373,
+    "volumePCR": 0.426
+  },
+  {
+    "symbol": "RADICO",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 10719,
+      "totVol": 7585
+    },
+    "PE": {
+      "totOI": 3646,
+      "totVol": 4255
+    },
+    "oiPCR": 0.34,
+    "volumePCR": 0.561
+  },
+  {
+    "symbol": "ALKEM",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 5483,
+      "totVol": 8552
+    },
+    "PE": {
+      "totOI": 1837,
+      "totVol": 3046
+    },
+    "oiPCR": 0.335,
+    "volumePCR": 0.356
+  },
+  {
+    "symbol": "CUB",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "CE": {
+      "totOI": 7481,
+      "totVol": 2359
+    },
+    "PE": {
+      "totOI": 2490,
+      "totVol": 775
+    },
+    "oiPCR": 0.333,
+    "volumePCR": 0.329
+  },
+  {
+    "symbol": "PAGEIND",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "CE": {
+      "totOI": 12774,
+      "totVol": 10334
+    },
+    "PE": {
+      "totOI": 4027,
+      "totVol": 5749
+    },
+    "oiPCR": 0.315,
+    "volumePCR": 0.556
+  }
+]
