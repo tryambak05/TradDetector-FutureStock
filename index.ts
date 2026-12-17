@@ -21,6 +21,29 @@ interface PriceRecord {
   pChange: number;
 }
 
+interface MomentumSnapshot {
+  timestamp: string;
+  pChange: number;
+  avgInOI: number;
+}
+
+interface MomentumDetails {
+  direction: "BUY" | "SELL";
+  score: number;
+  alignmentScore: number;
+  consistencyScore: number;
+  smoothnessScore: number;
+  latestConfirmationScore: number;
+  trendConsistency: number;
+  spikeRisk: "LOW" | "MEDIUM" | "HIGH";
+  status: "WARMING_UP" | "STRONG" | "GOOD" | "MODERATE" | "WEAK";
+  sampleCount: number;
+}
+
+interface MomentumHistory {
+  [symbol: string]: MomentumSnapshot[];
+}
+
 interface RankedStock {
   symbol: string;
   pChange: number;
@@ -28,6 +51,7 @@ interface RankedStock {
   priceRank: number;
   oiRank: number;
   combinedRank: number;
+  momentum: MomentumDetails;
 }
 
 interface RankedIndex {
@@ -70,6 +94,11 @@ const OUTPUT_FILE = path.join(OUTPUT_DIR, "combined-oi-price-rank.json");
 const INDEX_OUTPUT_FILE = path.join(OUTPUT_DIR, "index-rank.json");
 const INDEX_OUTPUT_FILE_DATA_FOLDER =
   "/var/www/html/tradingcopilot/assets/data/index-rank.json";
+
+const HISTORY_FILE = path.join(OUTPUT_DIR, "combined-oi-price-history.json");
+
+const HISTORY_LIMIT = 10;
+const MIN_MOMENTUM_SNAPSHOTS = 3;
 
 const TOP_COUNT = 30;
 
@@ -229,14 +258,14 @@ function calculateRankings(
   sell: RankedStock[];
   matchedRecords: number;
 } {
-  // Create OI lookup by symbol.
+  // 1. Create OI lookup.
   const oiMap = new Map<string, number>();
 
   for (const item of oiRecords) {
     oiMap.set(item.symbol, item.avgInOI);
   }
 
-  // Match symbols between both APIs.
+  // 2. Match symbols.
   const matched: Array<{
     symbol: string;
     avgInOI: number;
@@ -259,13 +288,12 @@ function calculateRankings(
     });
   }
 
-  // BUY: highest positive pChange gets rank 1.
-  const buyPriceSorted = [...matched].sort((a, b) => b.pChange - a.pChange);
+  // 3. Save historical snapshots for ALL matched stocks.
+  const timestamp = new Date().toISOString();
 
-  // SELL: lowest / most negative pChange gets rank 1.
-  const sellPriceSorted = [...matched].sort((a, b) => a.pChange - b.pChange);
+  const history = updateMomentumHistory(matched, timestamp);
 
-  // Higher avgInOI gets rank 1.
+  // 4. Calculate OI ranking.
   const oiSorted = [...matched].sort((a, b) => b.avgInOI - a.avgInOI);
 
   const oiRankMap = new Map<string, number>();
@@ -274,11 +302,24 @@ function calculateRankings(
     oiRankMap.set(item.symbol, index + 1);
   });
 
-  function createRankedList(priceSorted: typeof matched): RankedStock[] {
+  // 5. Create ranked BUY / SELL lists.
+  function createRankedList(
+    candidates: typeof matched,
+    direction: "BUY" | "SELL"
+  ): RankedStock[] {
+    const priceSorted = [...candidates].sort((a, b) =>
+      direction === "BUY" ? b.pChange - a.pChange : a.pChange - b.pChange
+    );
+
     return priceSorted
       .map((item, index) => {
         const priceRank = index + 1;
         const oiRank = oiRankMap.get(item.symbol)!;
+
+        const momentum = calculateMomentumScore(
+          history[item.symbol] || [],
+          direction
+        );
 
         return {
           symbol: item.symbol,
@@ -287,32 +328,26 @@ function calculateRankings(
           priceRank,
           oiRank,
           combinedRank: priceRank + oiRank,
+          momentum,
         };
       })
       .sort(
         (a, b) =>
-          a.combinedRank - b.combinedRank ||
-          (priceSorted === buyPriceSorted
-            ? b.pChange - a.pChange
-            : a.pChange - b.pChange) ||
-          b.avgInOI - a.avgInOI
+          b.momentum.score - a.momentum.score ||
+          Math.abs(b.pChange) - Math.abs(a.pChange)
       )
       .slice(0, TOP_COUNT);
   }
 
-  // BUY candidates must have positive price change.
+  // 6. BUY candidates.
   const buyCandidates = matched.filter((item) => item.pChange > 0);
 
-  // SELL candidates must have negative price change.
+  // 7. SELL candidates.
   const sellCandidates = matched.filter((item) => item.pChange < 0);
 
-  const buy = createRankedList(
-    [...buyCandidates].sort((a, b) => b.pChange - a.pChange)
-  );
+  const buy = createRankedList(buyCandidates, "BUY");
 
-  const sell = createRankedList(
-    [...sellCandidates].sort((a, b) => a.pChange - b.pChange)
-  );
+  const sell = createRankedList(sellCandidates, "SELL");
 
   return {
     buy,
@@ -333,6 +368,216 @@ function calculateIndexRankings(indexRecords: RankedIndex[]): RankedIndex[] {
     }));
 
   return sortedIndexes;
+}
+
+//Update Momentum History
+function updateMomentumHistory(
+  matched: Array<{
+    symbol: string;
+    pChange: number;
+    avgInOI: number;
+  }>,
+  timestamp: string
+): MomentumHistory {
+  if (!fs.existsSync(OUTPUT_DIR)) {
+    fs.mkdirSync(OUTPUT_DIR, { recursive: true });
+  }
+
+  let history: MomentumHistory = {};
+
+  if (fs.existsSync(HISTORY_FILE)) {
+    try {
+      history = JSON.parse(fs.readFileSync(HISTORY_FILE, "utf8"));
+    } catch (error) {
+      console.error("Unable to read momentum history:", error);
+    }
+  }
+
+  for (const stock of matched) {
+    if (!history[stock.symbol]) {
+      history[stock.symbol] = [];
+    }
+
+    const snapshots = history[stock.symbol];
+
+    // Avoid duplicate snapshots for the same timestamp.
+    if (
+      snapshots.length > 0 &&
+      snapshots[snapshots.length - 1].timestamp === timestamp
+    ) {
+      snapshots[snapshots.length - 1] = {
+        timestamp,
+        pChange: stock.pChange,
+        avgInOI: stock.avgInOI,
+      };
+    } else {
+      snapshots.push({
+        timestamp,
+        pChange: stock.pChange,
+        avgInOI: stock.avgInOI,
+      });
+    }
+
+    // Retain only the latest 10 snapshots.
+    history[stock.symbol] = snapshots.slice(-HISTORY_LIMIT);
+  }
+
+  // Persist history.
+  const tempFile = HISTORY_FILE + ".tmp";
+
+  fs.writeFileSync(tempFile, JSON.stringify(history, null, 2));
+
+  fs.renameSync(tempFile, HISTORY_FILE);
+
+  return history;
+}
+
+function calculateMomentumScore(
+  snapshots: MomentumSnapshot[],
+  direction: "BUY" | "SELL"
+): MomentumDetails {
+  const emptyResult: MomentumDetails = {
+    direction,
+    score: 0,
+    alignmentScore: 0,
+    consistencyScore: 0,
+    smoothnessScore: 0,
+    latestConfirmationScore: 0,
+    trendConsistency: 0,
+    spikeRisk: "LOW",
+    status: "WARMING_UP",
+    sampleCount: snapshots.length,
+  };
+
+  if (snapshots.length < MIN_MOMENTUM_SNAPSHOTS) {
+    return emptyResult;
+  }
+
+  const intervals = [];
+
+  for (let i = 1; i < snapshots.length; i++) {
+    const previous = snapshots[i - 1];
+    const current = snapshots[i];
+
+    intervals.push({
+      priceChange: current.pChange - previous.pChange,
+      oiChange: current.avgInOI - previous.avgInOI,
+    });
+  }
+
+  const totalIntervals = intervals.length;
+
+  const isPriceAligned = (value: number) =>
+    direction === "BUY" ? value > 0 : value < 0;
+
+  // 1. Price and OI alignment (40 points).
+  const alignedIntervals = intervals.filter(
+    (item) => isPriceAligned(item.priceChange) && item.oiChange > 0
+  ).length;
+
+  const alignmentRatio = alignedIntervals / totalIntervals;
+
+  const alignmentScore = alignmentRatio * 40;
+
+  // 2. Price and OI consistency (30 points).
+  const priceConsistent = intervals.filter((item) =>
+    isPriceAligned(item.priceChange)
+  ).length;
+
+  const oiConsistent = intervals.filter((item) => item.oiChange > 0).length;
+
+  const priceConsistency = priceConsistent / totalIntervals;
+
+  const oiConsistency = oiConsistent / totalIntervals;
+
+  const consistencyScore = priceConsistency * 15 + oiConsistency * 15;
+
+  // 3. Smoothness (20 points).
+  const absolutePriceMoves = intervals.map((item) =>
+    Math.abs(item.priceChange)
+  );
+
+  const totalMovement = absolutePriceMoves.reduce(
+    (sum, value) => sum + value,
+    0
+  );
+
+  const largestMove = Math.max(...absolutePriceMoves);
+
+  const spikeRatio = totalMovement > 0 ? largestMove / totalMovement : 0;
+
+  const smoothnessScore =
+    totalMovement > 0 && totalIntervals > 1
+      ? Math.max(
+          0,
+          Math.min(100, ((1 - spikeRatio) / (1 - 1 / totalIntervals)) * 100)
+        ) * 0.2
+      : 0;
+
+  // 4. Latest interval confirmation (10 points).
+  const latest = intervals[intervals.length - 1];
+
+  let latestConfirmationScore = 0;
+
+  if (isPriceAligned(latest.priceChange) && latest.oiChange > 0) {
+    latestConfirmationScore = 10;
+  } else if (isPriceAligned(latest.priceChange)) {
+    latestConfirmationScore = 3;
+  }
+
+  // Final score.
+  const score = Math.round(
+    alignmentScore +
+      consistencyScore +
+      smoothnessScore +
+      latestConfirmationScore
+  );
+
+  // Spike risk classification.
+  let spikeRisk: "LOW" | "MEDIUM" | "HIGH";
+
+  if (totalMovement === 0) {
+    spikeRisk = "LOW";
+  } else if (spikeRatio > 0.5) {
+    spikeRisk = "HIGH";
+  } else if (spikeRatio > 0.35) {
+    spikeRisk = "MEDIUM";
+  } else {
+    spikeRisk = "LOW";
+  }
+
+  // Trend consistency: price direction + OI consistency.
+  const trendConsistency = Math.round(
+    ((priceConsistency + oiConsistency) / 2) * 100
+  );
+
+  // Final status.
+  let status: MomentumDetails["status"];
+
+  if (spikeRisk === "HIGH") {
+    status = "WEAK";
+  } else if (score >= 80) {
+    status = "STRONG";
+  } else if (score >= 65) {
+    status = "GOOD";
+  } else if (score >= 45) {
+    status = "MODERATE";
+  } else {
+    status = "WEAK";
+  }
+
+  return {
+    direction,
+    score,
+    alignmentScore: Math.round(alignmentScore),
+    consistencyScore: Math.round(consistencyScore),
+    smoothnessScore: Math.round(smoothnessScore),
+    latestConfirmationScore,
+    trendConsistency,
+    spikeRisk,
+    status,
+    sampleCount: snapshots.length,
+  };
 }
 
 // Save JSON output
@@ -403,7 +648,7 @@ async function runStockPerformanceScanner(): Promise<void> {
   try {
     //await initializeSession();
     const scraper = new NseScraper();
-    
+
     // Hit both APIs together.
     const [oiResponse, priceResponse] = await Promise.all([
       scraper.fetchNSEApi(OI_URL),
@@ -552,9 +797,9 @@ async function start(): Promise<void> {
     await stockPCRScanner();
   }
 
-  // Every 5 minutes, IST.
+  // Every 3 minutes, IST.
   cron.schedule(
-    "*/5 9-14 * * 1-5",
+    "*/3 9-14 * * 1-5",
     () => {
       console.log("Scanner is running ", new Date().toLocaleTimeString());
       void safeRun();
@@ -564,42 +809,15 @@ async function start(): Promise<void> {
     }
   );
 
-  log("Cron scheduled: Every 5 minutes (Asia/Kolkata)");
+  log("Cron scheduled: Every 3 minutes (Asia/Kolkata)");
 
   try {
-
-    // 09:47 AM Monday to Friday
+    // 11:17 AM Monday to Friday
     cron.schedule(
-      "47 9 * * 1-5",
+      "*/17 9-14 * * 1-5",
       async () => {
         await stockPCRScanner();
-        log("Cron scheduled: Every 09:47 minutes (Asia/Kolkata)");
-        console.log("Stock PCR scanner completed successfully");
-      },
-      {
-        timezone: "Asia/Kolkata",
-      }
-    );
-
-    // 10:02 AM Monday to Friday
-    cron.schedule(
-      "2 10 * * 1-5",
-      async () => {
-        await stockPCRScanner();
-        log("Cron scheduled: Every 10:02 minutes (Asia/Kolkata)");
-        console.log("Stock PCR scanner completed successfully");
-      },
-      {
-        timezone: "Asia/Kolkata",
-      }
-    );
-
-    // 10:17 AM Monday to Friday
-    cron.schedule(
-      "17 10 * * 1-5",
-      async () => {
-        await stockPCRScanner();
-        log("Cron scheduled: Every 10:17 minutes (Asia/Kolkata)");
+        log("Cron scheduled: Every 11:17 minutes (Asia/Kolkata)");
         console.log("Stock PCR scanner completed successfully");
       },
       {
