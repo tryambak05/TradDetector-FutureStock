@@ -52,9 +52,12 @@ interface PCRRecord {
   volumePCR: number;
 }
 
+const HIGH_VOLUME_THRESHOLD = 90000;
+
 interface PCRDivergenceRecord extends PCRRecord {
   rank: number;
   higherRatio: number;
+  highVolume: boolean;
 }
 
 const NSE_OPTION_CHAIN_URL =
@@ -219,31 +222,37 @@ async function generatePCRDivergence(
   minRatio = 1.5
 ): Promise<PCRDivergenceRecord[]> {
   return records
-    .map(item => ({
+    .filter((item) => item && item.symbol)
+    .map((item) => {
+      const ceOI = (item.CE && item.CE.totOI) || 0;
+      const peOI = (item.PE && item.PE.totOI) || 0;
+      const ceVol = (item.CE && item.CE.totVol) || 0;
+      const peVol = (item.PE && item.PE.totVol) || 0;
+
+      return {
+        symbol: item.symbol,
+        expiry: item.expiry,
+        type: item.type,
+        oiPCR: ceOI > 0 ? peOI / ceOI : item.oiPCR || 0,
+        volumePCR: ceVol > 0 ? peVol / ceVol : item.volumePCR || 0,
+        highVolume:
+          ceVol > HIGH_VOLUME_THRESHOLD || peVol > HIGH_VOLUME_THRESHOLD,
+      };
+    })
+    .filter((item) => item.oiPCR > 0 && item.volumePCR > 0)
+    .map((item) => ({
       ...item,
-      oiPCR: item.CE.totOI > 0 ? item.PE.totOI / item.CE.totOI : 0,
-      volumePCR: item.CE.totVol > 0 ? item.PE.totVol / item.CE.totVol : 0
-    }))
-    .filter(item => item.oiPCR > 0 && item.volumePCR > 0)
-    .map(item => ({
-      symbol: item.symbol,
-      expiry: item.expiry,
-      type: item.type,
-      oiPCR: item.oiPCR,
-      volumePCR: item.volumePCR,
       higherRatio: Math.max(
         item.oiPCR / item.volumePCR,
         item.volumePCR / item.oiPCR
-      )
+      ),
     }))
-    .filter(item => item.higherRatio >= minRatio)
+    .filter((item) => item.higherRatio >= minRatio)
     .sort((a, b) => b.higherRatio - a.higherRatio)
     .map((item, index) => ({
       ...item,
-      oiPCR: Number(item.oiPCR.toFixed(3)),
-      volumePCR: Number(item.volumePCR.toFixed(3)),
       rank: index + 1,
-      higherRatio: Number(item.higherRatio.toFixed(3))
+      higherRatio: Number(item.higherRatio.toFixed(3)),
     }));
 }
 

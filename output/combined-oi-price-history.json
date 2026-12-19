@@ -1,11 +1,6 @@
 {
   "DATAPATTNS": [
     {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.22,
-      "avgInOI": -0.49
-    },
-    {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.2,
       "avgInOI": -0.4
@@ -49,14 +44,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.53,
       "avgInOI": -2.91
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.53,
+      "avgInOI": -2.91
     }
   ],
   "BHEL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.35,
-      "avgInOI": 1.88
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.39,
@@ -101,14 +96,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.21,
       "avgInOI": 0.43
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.21,
+      "avgInOI": 0.43
     }
   ],
   "MFSL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.16,
-      "avgInOI": 2.56
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.22,
@@ -153,14 +148,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.42,
       "avgInOI": 2.72
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.42,
+      "avgInOI": 2.72
     }
   ],
   "LUPIN": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 2.23,
-      "avgInOI": 11.2
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 2.24,
@@ -205,14 +200,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.76,
       "avgInOI": 4.81
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.76,
+      "avgInOI": 4.81
     }
   ],
   "POLICYBZR": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.58,
-      "avgInOI": 4.37
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.99,
@@ -257,14 +252,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.49,
       "avgInOI": -0.98
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.49,
+      "avgInOI": -0.98
     }
   ],
   "SUNPHARMA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 4.23,
-      "avgInOI": 19.79
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 4.19,
@@ -309,14 +304,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 4.62,
       "avgInOI": 14.74
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 4.62,
+      "avgInOI": 14.74
     }
   ],
   "NESTLEIND": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.86,
-      "avgInOI": 3.35
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.87,
@@ -361,14 +356,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.24,
       "avgInOI": -1.56
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.24,
+      "avgInOI": -1.56
     }
   ],
   "INDUSINDBK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.36,
-      "avgInOI": 1.59
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.46,
@@ -413,14 +408,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.02,
       "avgInOI": 0
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.02,
+      "avgInOI": 0
     }
   ],
   "DMART": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.01,
-      "avgInOI": 0.52
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.07,
@@ -465,14 +460,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.94,
       "avgInOI": -0.7
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.94,
+      "avgInOI": -0.7
     }
   ],
   "SIEMENS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.66,
-      "avgInOI": -1.94
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.69,
@@ -517,14 +512,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.31,
       "avgInOI": -2.83
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.31,
+      "avgInOI": -2.83
     }
   ],
   "BRITANNIA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.44,
-      "avgInOI": 2.09
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.46,
@@ -569,14 +564,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.37,
       "avgInOI": 1.59
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.37,
+      "avgInOI": 1.59
     }
   ],
   "GVT&D": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.25,
-      "avgInOI": -0.83
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.17,
@@ -621,14 +616,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.7,
       "avgInOI": -1.33
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.7,
+      "avgInOI": -1.33
     }
   ],
   "TORNTPHARM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.33,
-      "avgInOI": 1.54
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.32,
@@ -673,14 +668,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.69,
       "avgInOI": 2.13
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.69,
+      "avgInOI": 2.13
     }
   ],
   "SWIGGY": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.74,
-      "avgInOI": 1.19
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 2.21,
@@ -725,14 +720,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.89,
       "avgInOI": -1.57
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.89,
+      "avgInOI": -1.57
     }
   ],
   "TATASTEEL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.01,
-      "avgInOI": 0.33
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.04,
@@ -777,14 +772,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.57,
       "avgInOI": -1.34
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.57,
+      "avgInOI": -1.34
     }
   ],
   "DABUR": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.45,
-      "avgInOI": 5.95
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.45,
@@ -829,14 +824,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.08,
       "avgInOI": 4.64
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.08,
+      "avgInOI": 4.64
     }
   ],
   "GLENMARK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.36,
-      "avgInOI": 0.07
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.37,
@@ -881,14 +876,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.35,
       "avgInOI": -0.69
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.35,
+      "avgInOI": -0.69
     }
   ],
   "POWERINDIA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.58,
-      "avgInOI": 0.95
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.48,
@@ -933,14 +928,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.06,
       "avgInOI": 0.36
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.06,
+      "avgInOI": 0.36
     }
   ],
   "JINDALSTEL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.53,
-      "avgInOI": 1.68
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.41,
@@ -985,14 +980,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.43,
       "avgInOI": 1.32
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.43,
+      "avgInOI": 1.32
     }
   ],
   "CONCOR": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.96,
-      "avgInOI": 0.98
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.92,
@@ -1037,14 +1032,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.14,
       "avgInOI": 0.74
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.14,
+      "avgInOI": 0.74
     }
   ],
   "MAXHEALTH": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.93,
-      "avgInOI": 5.13
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.91,
@@ -1089,14 +1084,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.41,
       "avgInOI": 2.33
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.41,
+      "avgInOI": 2.33
     }
   ],
   "ICICILIFE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.53,
-      "avgInOI": 4.45
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.58,
@@ -1141,14 +1136,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.72,
       "avgInOI": 4.66
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.72,
+      "avgInOI": 4.66
     }
   ],
   "ALKEM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 3.05,
-      "avgInOI": 9.76
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 3.08,
@@ -1193,14 +1188,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.31,
       "avgInOI": 5.76
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.31,
+      "avgInOI": 5.76
     }
   ],
   "JSWSTEEL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.14,
-      "avgInOI": 0.44
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.18,
@@ -1245,14 +1240,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.99,
       "avgInOI": -0.09
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.99,
+      "avgInOI": -0.09
     }
   ],
   "VBL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.57,
-      "avgInOI": 0.37
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.65,
@@ -1297,14 +1292,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.69,
       "avgInOI": -0.14
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.69,
+      "avgInOI": -0.14
     }
   ],
   "TATACONSUM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.64,
-      "avgInOI": 2.76
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.6,
@@ -1349,14 +1344,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.5,
       "avgInOI": 2.45
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.5,
+      "avgInOI": 2.45
     }
   ],
   "FORTIS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.09,
-      "avgInOI": -0.18
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.09,
@@ -1401,14 +1396,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.66,
       "avgInOI": -2.1
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.66,
+      "avgInOI": -2.1
     }
   ],
   "MANAPPURAM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.01,
-      "avgInOI": -0.25
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.99,
@@ -1453,14 +1448,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.99,
       "avgInOI": -1.35
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.99,
+      "avgInOI": -1.35
     }
   ],
   "LT": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.14,
-      "avgInOI": 5.58
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.16,
@@ -1505,14 +1500,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.81,
       "avgInOI": 3.09
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.81,
+      "avgInOI": 3.09
     }
   ],
   "PNBHOUSING": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -2.27,
-      "avgInOI": 2.24
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -2.2,
@@ -1557,14 +1552,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -2.2,
       "avgInOI": 1.65
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -2.2,
+      "avgInOI": 1.65
     }
   ],
   "HDFCLIFE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.64,
-      "avgInOI": -0.67
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.6,
@@ -1609,14 +1604,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.21,
       "avgInOI": -1.27
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.21,
+      "avgInOI": -1.27
     }
   ],
   "HDFCBANK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.4,
-      "avgInOI": 2.28
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.46,
@@ -1661,14 +1656,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.12,
       "avgInOI": -0.04
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.12,
+      "avgInOI": -0.04
     }
   ],
   "KFINTECH": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.76,
-      "avgInOI": 1.6
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.76,
@@ -1713,14 +1708,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.96,
       "avgInOI": 0.76
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.96,
+      "avgInOI": 0.76
     }
   ],
   "COLPAL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.06,
-      "avgInOI": 2.89
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.04,
@@ -1765,14 +1760,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1,
       "avgInOI": 3.24
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1,
+      "avgInOI": 3.24
     }
   ],
   "GODREJCP": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -2.6,
-      "avgInOI": 5.55
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -2.49,
@@ -1817,14 +1812,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.7,
       "avgInOI": 3.71
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.7,
+      "avgInOI": 3.71
     }
   ],
   "ACUTAAS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.14,
-      "avgInOI": 28.79
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.3,
@@ -1869,14 +1864,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.08,
       "avgInOI": 30.56
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.08,
+      "avgInOI": 30.56
     }
   ],
   "KARURVYSYA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.76,
-      "avgInOI": 0.43
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.99,
@@ -1921,14 +1916,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.3,
       "avgInOI": 1.07
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.3,
+      "avgInOI": 1.07
     }
   ],
   "GAIL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.09,
-      "avgInOI": -2.12
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.07,
@@ -1973,14 +1968,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.35,
       "avgInOI": -6.05
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.35,
+      "avgInOI": -6.05
     }
   ],
   "BIOCON": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.55,
-      "avgInOI": 3.41
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.63,
@@ -2025,14 +2020,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.16,
       "avgInOI": 0.36
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.16,
+      "avgInOI": 0.36
     }
   ],
   "POWERGRID": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.45,
-      "avgInOI": 1.15
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.47,
@@ -2077,14 +2072,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.24,
       "avgInOI": 0.88
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.24,
+      "avgInOI": 0.88
     }
   ],
   "CGPOWER": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.66,
-      "avgInOI": -0.64
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.65,
@@ -2129,14 +2124,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.47,
       "avgInOI": -2.34
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.47,
+      "avgInOI": -2.34
     }
   ],
   "MUTHOOTFIN": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.5,
-      "avgInOI": 0.73
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.56,
@@ -2181,14 +2176,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.02,
       "avgInOI": 0.12
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.02,
+      "avgInOI": 0.12
     }
   ],
   "ABB": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.33,
-      "avgInOI": 3.38
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.33,
@@ -2233,14 +2228,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.43,
       "avgInOI": 1.77
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.43,
+      "avgInOI": 1.77
     }
   ],
   "BOSCHLTD": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.48,
-      "avgInOI": 0.62
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.7,
@@ -2285,14 +2280,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.98,
       "avgInOI": 0.85
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.98,
+      "avgInOI": 0.85
     }
   ],
   "GODREJPROP": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.41,
-      "avgInOI": 3.58
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.4,
@@ -2337,14 +2332,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.82,
       "avgInOI": -1.53
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.82,
+      "avgInOI": -1.53
     }
   ],
   "PATANJALI": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.88,
-      "avgInOI": 3.42
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.73,
@@ -2389,14 +2384,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.51,
       "avgInOI": 4.06
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.51,
+      "avgInOI": 4.06
     }
   ],
   "KOTAKBANK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.17,
-      "avgInOI": 0.8
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.23,
@@ -2441,14 +2436,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.38,
       "avgInOI": 0.27
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.38,
+      "avgInOI": 0.27
     }
   ],
   "INDIGO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -2.11,
-      "avgInOI": 11.63
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -2.14,
@@ -2493,14 +2488,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -2.24,
       "avgInOI": 8.77
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -2.24,
+      "avgInOI": 8.77
     }
   ],
   "HINDALCO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 2.57,
-      "avgInOI": 1.52
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 2.55,
@@ -2545,14 +2540,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.25,
       "avgInOI": 0.74
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.25,
+      "avgInOI": 0.74
     }
   ],
   "NHPC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.77,
-      "avgInOI": 0.16
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.64,
@@ -2597,14 +2592,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.21,
       "avgInOI": -0.94
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.21,
+      "avgInOI": -0.94
     }
   ],
   "LODHA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.02,
-      "avgInOI": 4.21
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0,
@@ -2649,14 +2644,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.4,
       "avgInOI": 2.94
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.4,
+      "avgInOI": 2.94
     }
   ],
   "TATAPOWER": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.9,
-      "avgInOI": -0.37
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.89,
@@ -2701,14 +2696,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.24,
       "avgInOI": -1.29
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.24,
+      "avgInOI": -1.29
     }
   ],
   "PAYTM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.36,
-      "avgInOI": 7.13
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.43,
@@ -2753,14 +2748,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.16,
       "avgInOI": -0.45
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.16,
+      "avgInOI": -0.45
     }
   ],
   "ICICIGI": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.32,
-      "avgInOI": 1.17
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.29,
@@ -2805,14 +2800,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.35,
       "avgInOI": 1.33
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.35,
+      "avgInOI": 1.33
     }
   ],
   "BHARTIARTL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.44,
-      "avgInOI": 3.48
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.41,
@@ -2857,14 +2852,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.75,
       "avgInOI": 2.43
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.75,
+      "avgInOI": 2.43
     }
   ],
   "AUBANK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.24,
-      "avgInOI": 5.85
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.25,
@@ -2909,14 +2904,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.14,
       "avgInOI": 4.39
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.14,
+      "avgInOI": 4.39
     }
   ],
   "ADANIPORTS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.58,
-      "avgInOI": 0.33
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.56,
@@ -2961,14 +2956,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.37,
       "avgInOI": -0.77
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.37,
+      "avgInOI": -0.77
     }
   ],
   "APLAPOLLO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.26,
-      "avgInOI": 2.01
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.41,
@@ -3013,14 +3008,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.16,
       "avgInOI": 0.69
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.16,
+      "avgInOI": 0.69
     }
   ],
   "APOLLOHOSP": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.04,
-      "avgInOI": 2.3
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.07,
@@ -3065,14 +3060,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.55,
       "avgInOI": 1.9
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.55,
+      "avgInOI": 1.9
     }
   ],
   "RADICO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -4.32,
-      "avgInOI": 12.48
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -4.23,
@@ -3117,14 +3112,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -3.45,
       "avgInOI": 12.76
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -3.45,
+      "avgInOI": 12.76
     }
   ],
   "NTPC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.61,
-      "avgInOI": 0.99
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.61,
@@ -3169,14 +3164,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.43,
       "avgInOI": -0.09
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.43,
+      "avgInOI": -0.09
     }
   ],
   "ITC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.31,
-      "avgInOI": 0.7
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.44,
@@ -3221,14 +3216,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.2,
       "avgInOI": -2
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.2,
+      "avgInOI": -2
     }
   ],
   "ENRIN": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.35,
-      "avgInOI": 3.03
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.39,
@@ -3273,14 +3268,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.44,
       "avgInOI": 3.1
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.44,
+      "avgInOI": 3.1
     }
   ],
   "PRESTIGE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -2.28,
-      "avgInOI": 4.34
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -2.28,
@@ -3325,14 +3320,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -2.31,
       "avgInOI": 17.99
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -2.31,
+      "avgInOI": 17.99
     }
   ],
   "NYKAA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.41,
-      "avgInOI": 5.74
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.57,
@@ -3377,14 +3372,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.56,
       "avgInOI": 0.2
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.56,
+      "avgInOI": 0.2
     }
   ],
   "MCX": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.46,
-      "avgInOI": 1.2
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.59,
@@ -3429,14 +3424,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.16,
       "avgInOI": -1.08
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.16,
+      "avgInOI": -1.08
     }
   ],
   "HINDUNILVR": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.21,
-      "avgInOI": 1.47
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.12,
@@ -3481,14 +3476,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.49,
       "avgInOI": 0.14
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.49,
+      "avgInOI": 0.14
     }
   ],
   "GRASIM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.53,
-      "avgInOI": 2.9
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.48,
@@ -3533,14 +3528,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.93,
       "avgInOI": 3.26
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.93,
+      "avgInOI": 3.26
     }
   ],
   "GMRAIRPORT": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.2,
-      "avgInOI": 0.67
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.17,
@@ -3585,14 +3580,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.08,
       "avgInOI": -1.07
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.08,
+      "avgInOI": -1.07
     }
   ],
   "ANANDRATHI": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.4,
-      "avgInOI": 7.23
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.38,
@@ -3637,14 +3632,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.4,
       "avgInOI": 7.75
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.4,
+      "avgInOI": 7.75
     }
   ],
   "CUMMINSIND": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.98,
-      "avgInOI": -1.34
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1,
@@ -3689,14 +3684,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.55,
       "avgInOI": -1.97
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.55,
+      "avgInOI": -1.97
     }
   ],
   "NMDC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.88,
-      "avgInOI": 2.03
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.9,
@@ -3741,14 +3736,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.73,
       "avgInOI": -0.54
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.73,
+      "avgInOI": -0.54
     }
   ],
   "VOLTAS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.25,
-      "avgInOI": 3.69
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.24,
@@ -3793,14 +3788,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.85,
       "avgInOI": 3.58
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.85,
+      "avgInOI": 3.58
     }
   ],
   "UNITDSPR": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.47,
-      "avgInOI": 6.57
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.49,
@@ -3845,14 +3840,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.13,
       "avgInOI": 4.79
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.13,
+      "avgInOI": 4.79
     }
   ],
   "EICHERMOT": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.01,
-      "avgInOI": -1.77
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.01,
@@ -3897,14 +3892,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.66,
       "avgInOI": -3.5
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.66,
+      "avgInOI": -3.5
     }
   ],
   "ASTRAL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.86,
-      "avgInOI": 1.18
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.92,
@@ -3949,14 +3944,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.95,
       "avgInOI": 0.76
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.95,
+      "avgInOI": 0.76
     }
   ],
   "MOTHERSON": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.2,
-      "avgInOI": 3.7
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.17,
@@ -4001,14 +3996,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.67,
       "avgInOI": 3.55
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.67,
+      "avgInOI": 3.55
     }
   ],
   "MARUTI": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.21,
-      "avgInOI": 1.64
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.19,
@@ -4053,14 +4048,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.51,
       "avgInOI": 0.55
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.51,
+      "avgInOI": 0.55
     }
   ],
   "ETERNAL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.21,
-      "avgInOI": 0.71
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.24,
@@ -4105,14 +4100,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.51,
       "avgInOI": -2.04
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.51,
+      "avgInOI": -2.04
     }
   ],
   "FORCEMOT": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.46,
-      "avgInOI": 4.01
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.54,
@@ -4157,14 +4152,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.46,
       "avgInOI": 3.33
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.46,
+      "avgInOI": 3.33
     }
   ],
   "ADANIPOWER": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.28,
-      "avgInOI": -1.18
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.25,
@@ -4209,14 +4204,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.73,
       "avgInOI": -1.66
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.73,
+      "avgInOI": -1.66
     }
   ],
   "SUZLON": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.47,
-      "avgInOI": 2.91
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.5,
@@ -4261,14 +4256,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.36,
       "avgInOI": 2.8
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.36,
+      "avgInOI": 2.8
     }
   ],
   "HAL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.55,
-      "avgInOI": -0.06
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.57,
@@ -4313,14 +4308,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.5,
       "avgInOI": -2.39
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.5,
+      "avgInOI": -2.39
     }
   ],
   "INDHOTEL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.55,
-      "avgInOI": 2.17
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.58,
@@ -4365,14 +4360,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.39,
       "avgInOI": 0.18
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.39,
+      "avgInOI": 0.18
     }
   ],
   "PIDILITIND": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.35,
-      "avgInOI": 1.39
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.37,
@@ -4417,14 +4412,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.1,
       "avgInOI": 2.1
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.1,
+      "avgInOI": 2.1
     }
   ],
   "JSWENERGY": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.44,
-      "avgInOI": 0.22
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.49,
@@ -4469,14 +4464,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.04,
       "avgInOI": -0.81
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.04,
+      "avgInOI": -0.81
     }
   ],
   "SBILIFE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.07,
-      "avgInOI": 1.2
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.08,
@@ -4521,14 +4516,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.15,
       "avgInOI": 0.14
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.15,
+      "avgInOI": 0.14
     }
   ],
   "MARICO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.2,
-      "avgInOI": 3.51
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.22,
@@ -4573,14 +4568,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.53,
       "avgInOI": 3.59
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.53,
+      "avgInOI": 3.59
     }
   ],
   "PHOENIXLTD": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.75,
-      "avgInOI": 1.22
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.78,
@@ -4625,14 +4620,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -4.54,
       "avgInOI": 0.92
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -4.54,
+      "avgInOI": 0.92
     }
   ],
   "KALYANKJIL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 3.29,
-      "avgInOI": 5.49
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 3.18,
@@ -4677,14 +4672,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.66,
       "avgInOI": 4.69
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.66,
+      "avgInOI": 4.69
     }
   ],
   "OBEROIRLTY": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.09,
-      "avgInOI": 1.43
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.17,
@@ -4729,14 +4724,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.63,
       "avgInOI": -2.23
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.63,
+      "avgInOI": -2.23
     }
   ],
   "ATHERENERG": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.32,
-      "avgInOI": 7.78
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.33,
@@ -4781,14 +4776,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.15,
       "avgInOI": 4.97
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.15,
+      "avgInOI": 4.97
     }
   ],
   "BSE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 8.52,
-      "avgInOI": 26.73
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 8.6,
@@ -4833,14 +4828,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 9.21,
       "avgInOI": 22.16
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 9.21,
+      "avgInOI": 22.16
     }
   ],
   "SUPREMEIND": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.26,
-      "avgInOI": 1
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.24,
@@ -4885,14 +4880,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.27,
       "avgInOI": -0.92
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.27,
+      "avgInOI": -0.92
     }
   ],
   "LICI": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.82,
-      "avgInOI": 1.23
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.94,
@@ -4937,14 +4932,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.17,
       "avgInOI": 1.46
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.17,
+      "avgInOI": 1.46
     }
   ],
   "ABCAPITAL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1,
-      "avgInOI": 0.23
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.03,
@@ -4989,14 +4984,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.65,
       "avgInOI": 0.8
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.65,
+      "avgInOI": 0.8
     }
   ],
   "SOLARINDS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.65,
-      "avgInOI": 1.8
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.65,
@@ -5041,14 +5036,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.45,
       "avgInOI": 1.55
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.45,
+      "avgInOI": 1.55
     }
   ],
   "MANKIND": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.31,
-      "avgInOI": 7.81
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.29,
@@ -5093,14 +5088,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.78,
       "avgInOI": 6.88
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.78,
+      "avgInOI": 6.88
     }
   ],
   "LTF": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.71,
-      "avgInOI": 2
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.77,
@@ -5145,14 +5140,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.46,
       "avgInOI": 1.08
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.46,
+      "avgInOI": 1.08
     }
   ],
   "BDL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.67,
-      "avgInOI": 1.31
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.72,
@@ -5197,14 +5192,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.99,
       "avgInOI": -0.55
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.99,
+      "avgInOI": -0.55
     }
   ],
   "CHOLAFIN": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.97,
-      "avgInOI": 1.9
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.08,
@@ -5249,14 +5244,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.07,
       "avgInOI": 3.96
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.07,
+      "avgInOI": 3.96
     }
   ],
   "KAYNES": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.19,
-      "avgInOI": -1.24
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.04,
@@ -5301,14 +5296,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.12,
       "avgInOI": -2.43
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.12,
+      "avgInOI": -2.43
     }
   ],
   "POLYCAB": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.6,
-      "avgInOI": 0.49
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.63,
@@ -5353,14 +5348,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.27,
       "avgInOI": -0.22
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.27,
+      "avgInOI": -0.22
     }
   ],
   "KEI": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.63,
-      "avgInOI": -0.88
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.66,
@@ -5405,14 +5400,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.66,
       "avgInOI": -0.73
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.66,
+      "avgInOI": -0.73
     }
   ],
   "COALINDIA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.67,
-      "avgInOI": -0.49
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.63,
@@ -5457,14 +5452,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.22,
       "avgInOI": -1.67
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.22,
+      "avgInOI": -1.67
     }
   ],
   "UNOMINDA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -2.92,
-      "avgInOI": 2.7
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -2.79,
@@ -5509,14 +5504,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -2.65,
       "avgInOI": 1.92
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -2.65,
+      "avgInOI": 1.92
     }
   ],
   "LICHSGFIN": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 2.69,
-      "avgInOI": 0.99
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 2.94,
@@ -5561,14 +5556,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.27,
       "avgInOI": -0.78
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.27,
+      "avgInOI": -0.78
     }
   ],
   "NAVINFLUOR": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.23,
-      "avgInOI": 7.03
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.22,
@@ -5613,14 +5608,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.1,
       "avgInOI": 5.07
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.1,
+      "avgInOI": 5.07
     }
   ],
   "OIL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.23,
-      "avgInOI": 17.84
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.16,
@@ -5665,14 +5660,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.86,
       "avgInOI": 10.19
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.86,
+      "avgInOI": 10.19
     }
   ],
   "HINDZINC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.36,
-      "avgInOI": -0.86
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.36,
@@ -5717,14 +5712,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.67,
       "avgInOI": -2.38
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.67,
+      "avgInOI": -2.38
     }
   ],
   "DIXON": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.66,
-      "avgInOI": 1.79
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.65,
@@ -5769,14 +5764,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.07,
       "avgInOI": 1.86
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.07,
+      "avgInOI": 1.86
     }
   ],
   "HAVELLS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.81,
-      "avgInOI": 1.97
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.84,
@@ -5821,14 +5816,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.65,
       "avgInOI": 1.48
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.65,
+      "avgInOI": 1.48
     }
   ],
   "ADANIENT": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.32,
-      "avgInOI": 4.49
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.33,
@@ -5873,14 +5868,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.66,
       "avgInOI": 3.73
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.66,
+      "avgInOI": 3.73
     }
   ],
   "SYRMA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.67,
-      "avgInOI": 1.77
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.83,
@@ -5925,14 +5920,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.7,
       "avgInOI": 1.2
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.7,
+      "avgInOI": 1.2
     }
   ],
   "BEL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.04,
-      "avgInOI": 1.32
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.02,
@@ -5977,14 +5972,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.9,
       "avgInOI": 1.05
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.9,
+      "avgInOI": 1.05
     }
   ],
   "PFC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.26,
-      "avgInOI": 1.05
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.26,
@@ -6029,14 +6024,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.28,
       "avgInOI": 0.72
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.28,
+      "avgInOI": 0.72
     }
   ],
   "HDFCAMC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.36,
-      "avgInOI": 1.3
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.37,
@@ -6081,14 +6076,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.04,
       "avgInOI": 1.4
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.04,
+      "avgInOI": 1.4
     }
   ],
   "ZYDUSLIFE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.34,
-      "avgInOI": 0.04
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.28,
@@ -6133,14 +6128,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.43,
       "avgInOI": -2.46
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.43,
+      "avgInOI": -2.46
     }
   ],
   "JIOFIN": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.62,
-      "avgInOI": 1.42
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.57,
@@ -6185,14 +6180,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.51,
       "avgInOI": 0.99
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.51,
+      "avgInOI": 0.99
     }
   ],
   "DRREDDY": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.15,
-      "avgInOI": 11.68
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.24,
@@ -6237,14 +6232,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.67,
       "avgInOI": 13.13
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.67,
+      "avgInOI": 13.13
     }
   ],
   "VMM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.08,
-      "avgInOI": 8.75
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.02,
@@ -6289,14 +6284,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.84,
       "avgInOI": 1.72
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.84,
+      "avgInOI": 1.72
     }
   ],
   "SAIL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.4,
-      "avgInOI": -0.21
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.42,
@@ -6341,14 +6336,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.09,
       "avgInOI": -0.64
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.09,
+      "avgInOI": -0.64
     }
   ],
   "CIPLA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 3.91,
-      "avgInOI": 11.81
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 3.66,
@@ -6393,14 +6388,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 4.54,
       "avgInOI": 4.89
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 4.54,
+      "avgInOI": 4.89
     }
   ],
   "RECLTD": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.73,
-      "avgInOI": 0.74
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.75,
@@ -6445,14 +6440,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.99,
       "avgInOI": -0.24
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.99,
+      "avgInOI": -0.24
     }
   ],
   "M&M": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.86,
-      "avgInOI": 0.88
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.84,
@@ -6497,14 +6492,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.87,
       "avgInOI": -0.6
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.87,
+      "avgInOI": -0.6
     }
   ],
   "ADANIENSOL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.6,
-      "avgInOI": 1.5
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.58,
@@ -6549,14 +6544,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.15,
       "avgInOI": 0.58
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.15,
+      "avgInOI": 0.58
     }
   ],
   "HINDPETRO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.28,
-      "avgInOI": 2.75
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.29,
@@ -6601,14 +6596,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.58,
       "avgInOI": 0.27
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.58,
+      "avgInOI": 0.27
     }
   ],
   "SHRIRAMFIN": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.16,
-      "avgInOI": 12.68
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.01,
@@ -6653,14 +6648,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2,
       "avgInOI": 7.79
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2,
+      "avgInOI": 7.79
     }
   ],
   "ULTRACEMCO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.51,
-      "avgInOI": 3.24
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.53,
@@ -6705,14 +6700,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.57,
       "avgInOI": -0.21
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.57,
+      "avgInOI": -0.21
     }
   ],
   "DELHIVERY": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.93,
-      "avgInOI": 1.74
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.06,
@@ -6757,14 +6752,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.57,
       "avgInOI": -0.75
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.57,
+      "avgInOI": -0.75
     }
   ],
   "BLUESTARCO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.07,
-      "avgInOI": 0.8
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.97,
@@ -6809,14 +6804,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.47,
       "avgInOI": 0.91
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.47,
+      "avgInOI": 0.91
     }
   ],
   "AMBER": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.52,
-      "avgInOI": 1.02
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.54,
@@ -6861,14 +6856,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.2,
       "avgInOI": -0.39
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.2,
+      "avgInOI": -0.39
     }
   ],
   "TITAN": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.03,
-      "avgInOI": 1.15
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.02,
@@ -6913,14 +6908,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.68,
       "avgInOI": 0.42
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.68,
+      "avgInOI": 0.42
     }
   ],
   "ASIANPAINT": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.44,
-      "avgInOI": 3.43
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.41,
@@ -6965,14 +6960,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.89,
       "avgInOI": -0.03
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.89,
+      "avgInOI": -0.03
     }
   ],
   "INDUSTOWER": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.21,
-      "avgInOI": 0.85
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.08,
@@ -7017,14 +7012,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.92,
       "avgInOI": -0.08
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.92,
+      "avgInOI": -0.08
     }
   ],
   "CDSL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.48,
-      "avgInOI": 3.07
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.45,
@@ -7069,14 +7064,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.02,
       "avgInOI": 2.15
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.02,
+      "avgInOI": 2.15
     }
   ],
   "WAAREEENER": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -9.4,
-      "avgInOI": 57.88
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -9.25,
@@ -7121,14 +7116,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -8.28,
       "avgInOI": 62.83
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -8.28,
+      "avgInOI": 62.83
     }
   ],
   "UPL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.31,
-      "avgInOI": 3.55
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.35,
@@ -7173,14 +7168,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.15,
       "avgInOI": 1.02
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.15,
+      "avgInOI": 1.02
     }
   ],
   "SAGILITY": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.81,
-      "avgInOI": 2.71
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.84,
@@ -7225,14 +7220,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.15,
       "avgInOI": 0.81
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.15,
+      "avgInOI": 0.81
     }
   ],
   "COFORGE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.85,
-      "avgInOI": 5.6
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.9,
@@ -7277,14 +7272,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.19,
       "avgInOI": 3.18
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.19,
+      "avgInOI": 3.18
     }
   ],
   "CAMS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.11,
-      "avgInOI": 4.05
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.07,
@@ -7329,14 +7324,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.09,
       "avgInOI": 2.3
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.09,
+      "avgInOI": 2.3
     }
   ],
   "BPCL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.1,
-      "avgInOI": 0.15
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.14,
@@ -7381,14 +7376,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.64,
       "avgInOI": 0.42
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.64,
+      "avgInOI": 0.42
     }
   ],
   "SBICARD": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.79,
-      "avgInOI": 2.25
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.77,
@@ -7433,14 +7428,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.38,
       "avgInOI": 3.42
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.38,
+      "avgInOI": 3.42
     }
   ],
   "RVNL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.17,
-      "avgInOI": 1.91
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.12,
@@ -7485,14 +7480,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.22,
       "avgInOI": 1.01
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.22,
+      "avgInOI": 1.01
     }
   ],
   "ADANIGREEN": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.17,
-      "avgInOI": 1.77
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.22,
@@ -7537,14 +7532,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.91,
       "avgInOI": 0.87
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.91,
+      "avgInOI": 0.87
     }
   ],
   "TECHM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.55,
-      "avgInOI": 5.04
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.56,
@@ -7589,14 +7584,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.15,
       "avgInOI": 2.29
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.15,
+      "avgInOI": 2.29
     }
   ],
   "PETRONET": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.76,
-      "avgInOI": 1.07
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.76,
@@ -7641,14 +7636,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.36,
       "avgInOI": 1.64
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.36,
+      "avgInOI": 1.64
     }
   ],
   "PNB": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 2.09,
-      "avgInOI": -1.97
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 2.09,
@@ -7693,14 +7688,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.36,
       "avgInOI": -3.52
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.36,
+      "avgInOI": -3.52
     }
   ],
   "BAJFINANCE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.02,
-      "avgInOI": 1.38
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.07,
@@ -7745,14 +7740,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.44,
       "avgInOI": 0.86
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.44,
+      "avgInOI": 0.86
     }
   ],
   "IRFC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.78,
-      "avgInOI": 2.4
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.81,
@@ -7797,14 +7792,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.9,
       "avgInOI": 2.44
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.9,
+      "avgInOI": 2.44
     }
   ],
   "BAJAJFINSV": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.65,
-      "avgInOI": -0.9
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.63,
@@ -7849,14 +7844,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.27,
       "avgInOI": -1.05
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.27,
+      "avgInOI": -1.05
     }
   ],
   "SHREECEM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.32,
-      "avgInOI": 2.68
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.3,
@@ -7901,14 +7896,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.32,
       "avgInOI": 0.56
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.32,
+      "avgInOI": 0.56
     }
   ],
   "HEROMOTOCO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.89,
-      "avgInOI": -0.06
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.89,
@@ -7953,14 +7948,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.62,
       "avgInOI": -2.83
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.62,
+      "avgInOI": -2.83
     }
   ],
   "INOXWIND": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.95,
-      "avgInOI": 1.23
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.97,
@@ -8005,14 +8000,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.79,
       "avgInOI": -0.93
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.79,
+      "avgInOI": -0.93
     }
   ],
   "AXISBANK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.75,
-      "avgInOI": 1.76
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.75,
@@ -8057,14 +8052,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.7,
       "avgInOI": 0.74
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.7,
+      "avgInOI": 0.74
     }
   ],
   "MAZDOCK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.96,
-      "avgInOI": 0.47
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.98,
@@ -8109,14 +8104,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.8,
       "avgInOI": -0.63
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.8,
+      "avgInOI": -0.63
     }
   ],
   "TRENT": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.33,
-      "avgInOI": 7.66
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.28,
@@ -8161,14 +8156,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.78,
       "avgInOI": 8.22
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.78,
+      "avgInOI": 8.22
     }
   ],
   "SRF": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.68,
-      "avgInOI": -0.4
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.67,
@@ -8213,14 +8208,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.06,
       "avgInOI": -0.97
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.06,
+      "avgInOI": -0.97
     }
   ],
   "TMPV": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.47,
-      "avgInOI": 2.07
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.47,
@@ -8265,14 +8260,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.22,
       "avgInOI": -0.21
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.22,
+      "avgInOI": -0.21
     }
   ],
   "ONGC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.12,
-      "avgInOI": 0.4
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.19,
@@ -8317,14 +8312,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.7,
       "avgInOI": -0.12
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.7,
+      "avgInOI": -0.12
     }
   ],
   "NBCC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.63,
-      "avgInOI": 0.73
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.63,
@@ -8369,14 +8364,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.7,
       "avgInOI": -0.06
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.7,
+      "avgInOI": -0.06
     }
   ],
   "ASHOKLEY": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.19,
-      "avgInOI": 1.43
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.14,
@@ -8421,14 +8416,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.75,
       "avgInOI": 0.27
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.75,
+      "avgInOI": 0.27
     }
   ],
   "DLF": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -2.1,
-      "avgInOI": 3.04
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -2.09,
@@ -8473,14 +8468,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.74,
       "avgInOI": 2.39
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.74,
+      "avgInOI": 2.39
     }
   ],
   "FEDERALBNK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.34,
-      "avgInOI": 2.82
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.34,
@@ -8525,14 +8520,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.87,
       "avgInOI": 2.15
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.87,
+      "avgInOI": 2.15
     }
   ],
   "PGEL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.21,
-      "avgInOI": 5.31
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.06,
@@ -8577,14 +8572,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.8,
       "avgInOI": 5.49
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.8,
+      "avgInOI": 5.49
     }
   ],
   "VEDL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.95,
-      "avgInOI": 0.28
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.99,
@@ -8629,14 +8624,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.93,
       "avgInOI": 0.1
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.93,
+      "avgInOI": 0.1
     }
   ],
   "PREMIERENE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -10.31,
-      "avgInOI": 58.19
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -9.99,
@@ -8681,14 +8676,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -7.22,
       "avgInOI": 33.96
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -7.22,
+      "avgInOI": 33.96
     }
   ],
   "PERSISTENT": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.36,
-      "avgInOI": 0.74
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.29,
@@ -8733,14 +8728,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.78,
       "avgInOI": -1.66
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.78,
+      "avgInOI": -1.66
     }
   ],
   "SONACOMS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.51,
-      "avgInOI": 1.03
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.54,
@@ -8785,14 +8780,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -2.07,
       "avgInOI": 0.81
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -2.07,
+      "avgInOI": 0.81
     }
   ],
   "COCHINSHIP": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.18,
-      "avgInOI": 2.81
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.14,
@@ -8837,14 +8832,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.05,
       "avgInOI": 2.66
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.05,
+      "avgInOI": 2.66
     }
   ],
   "AUROPHARMA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.25,
-      "avgInOI": 2.74
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.19,
@@ -8889,14 +8884,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.69,
       "avgInOI": 1.02
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.69,
+      "avgInOI": 1.02
     }
   ],
   "YESBANK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 4.62,
-      "avgInOI": 1.72
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 4.68,
@@ -8941,14 +8936,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 4.79,
       "avgInOI": 1.45
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 4.79,
+      "avgInOI": 1.45
     }
   ],
   "NATIONALUM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 3,
-      "avgInOI": 0.91
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 3.1,
@@ -8993,14 +8988,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.05,
       "avgInOI": -1.99
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.05,
+      "avgInOI": -1.99
     }
   ],
   "HYUNDAI": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.03,
-      "avgInOI": 5.86
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.12,
@@ -9045,14 +9040,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.26,
       "avgInOI": 4.49
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.26,
+      "avgInOI": 4.49
     }
   ],
   "OFSS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.72,
-      "avgInOI": -2.4
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.66,
@@ -9097,14 +9092,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.17,
       "avgInOI": -3.86
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.17,
+      "avgInOI": -3.86
     }
   ],
   "JUBLFOOD": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.12,
-      "avgInOI": -0.35
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.1,
@@ -9149,14 +9144,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.56,
       "avgInOI": -2.06
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.56,
+      "avgInOI": -2.06
     }
   ],
   "360ONE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.16,
-      "avgInOI": 0.66
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.12,
@@ -9201,14 +9196,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.16,
       "avgInOI": 1.73
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.16,
+      "avgInOI": 1.73
     }
   ],
   "ICICIBANK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.55,
-      "avgInOI": 0.23
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.57,
@@ -9253,14 +9248,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.4,
       "avgInOI": -0.03
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.4,
+      "avgInOI": -0.03
     }
   ],
   "AMBUJACEM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.91,
-      "avgInOI": -0.2
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.9,
@@ -9305,14 +9300,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.12,
       "avgInOI": -0.34
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.12,
+      "avgInOI": -0.34
     }
   ],
   "UJJIVANSFB": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.19,
-      "avgInOI": -0.42
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.04,
@@ -9357,14 +9352,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.35,
       "avgInOI": -1.61
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.35,
+      "avgInOI": -1.61
     }
   ],
   "ANGELONE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.78,
-      "avgInOI": 2.4
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.74,
@@ -9409,14 +9404,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.03,
       "avgInOI": 0.73
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.03,
+      "avgInOI": 0.73
     }
   ],
   "PAGEIND": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.3,
-      "avgInOI": 3.46
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.3,
@@ -9461,14 +9456,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.82,
       "avgInOI": 2.06
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.82,
+      "avgInOI": 2.06
     }
   ],
   "IOC": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 2.09,
-      "avgInOI": -1.1
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 2.1,
@@ -9513,14 +9508,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.81,
       "avgInOI": -1.85
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.81,
+      "avgInOI": -1.85
     }
   ],
   "BHARATFORG": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.78,
-      "avgInOI": 2.19
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.76,
@@ -9565,14 +9560,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.95,
       "avgInOI": 1.13
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.95,
+      "avgInOI": 1.13
     }
   ],
   "IDFCFIRSTB": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.68,
-      "avgInOI": 1.1
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.68,
@@ -9617,14 +9612,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.49,
       "avgInOI": 0.47
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.49,
+      "avgInOI": 0.47
     }
   ],
   "BANDHANBNK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.09,
-      "avgInOI": -1.41
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.09,
@@ -9669,14 +9664,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.13,
       "avgInOI": -2.89
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.13,
+      "avgInOI": -2.89
     }
   ],
   "NAM-INDIA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.03,
-      "avgInOI": 0.77
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.01,
@@ -9721,14 +9716,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.11,
       "avgInOI": -0.97
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.11,
+      "avgInOI": -0.97
     }
   ],
   "INDIANB": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.71,
-      "avgInOI": 0.25
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.82,
@@ -9773,14 +9768,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.45,
       "avgInOI": -0.08
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.45,
+      "avgInOI": -0.08
     }
   ],
   "RELIANCE": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.86,
-      "avgInOI": 0.08
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.87,
@@ -9825,14 +9820,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.16,
       "avgInOI": -1.12
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.16,
+      "avgInOI": -1.12
     }
   ],
   "DIVISLAB": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.16,
-      "avgInOI": 1.64
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.18,
@@ -9877,14 +9872,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.62,
       "avgInOI": 1.53
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.62,
+      "avgInOI": 1.53
     }
   ],
   "MPHASIS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.95,
-      "avgInOI": -5.82
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.97,
@@ -9929,14 +9924,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.84,
       "avgInOI": -6.26
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.84,
+      "avgInOI": -6.26
     }
   ],
   "IDEA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.45,
-      "avgInOI": 2.54
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.36,
@@ -9981,14 +9976,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.99,
       "avgInOI": 1.25
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.99,
+      "avgInOI": 1.25
     }
   ],
   "COROMANDEL": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -2.37,
-      "avgInOI": 7.29
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -2.27,
@@ -10033,14 +10028,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.17,
       "avgInOI": 6.18
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.17,
+      "avgInOI": 6.18
     }
   ],
   "APARINDS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.89,
-      "avgInOI": -2.55
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.87,
@@ -10085,14 +10080,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 4.01,
       "avgInOI": -3.62
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 4.01,
+      "avgInOI": -3.62
     }
   ],
   "TCS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.41,
-      "avgInOI": 1.91
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.37,
@@ -10137,14 +10132,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 1.8,
       "avgInOI": 0.1
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 1.8,
+      "avgInOI": 0.1
     }
   ],
   "BAJAJ-AUTO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.72,
-      "avgInOI": 2.07
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.74,
@@ -10189,14 +10184,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.39,
       "avgInOI": 0.79
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.39,
+      "avgInOI": 0.79
     }
   ],
   "RBLBANK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.11,
-      "avgInOI": 0.82
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.1,
@@ -10241,14 +10236,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.71,
       "avgInOI": -0.07
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.71,
+      "avgInOI": -0.07
     }
   ],
   "TIINDIA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0,
-      "avgInOI": 0.48
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.08,
@@ -10293,14 +10288,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0,
       "avgInOI": 0.2
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0,
+      "avgInOI": 0.2
     }
   ],
   "KPITTECH": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.43,
-      "avgInOI": 2.19
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.51,
@@ -10345,14 +10340,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.45,
       "avgInOI": -0.56
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.45,
+      "avgInOI": -0.56
     }
   ],
   "WIPRO": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.19,
-      "avgInOI": 1.77
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.15,
@@ -10397,14 +10392,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.48,
       "avgInOI": 0.3
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.48,
+      "avgInOI": 0.3
     }
   ],
   "NAUKRI": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.84,
-      "avgInOI": 1.16
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.79,
@@ -10449,14 +10444,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.73,
       "avgInOI": 3.13
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.73,
+      "avgInOI": 3.13
     }
   ],
   "CANBK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 2.18,
-      "avgInOI": 2.39
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 2.19,
@@ -10501,14 +10496,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.31,
       "avgInOI": 0
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.31,
+      "avgInOI": 0
     }
   ],
   "TVSMOTOR": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.55,
-      "avgInOI": 2.44
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.52,
@@ -10553,14 +10548,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.12,
       "avgInOI": 1.24
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.12,
+      "avgInOI": 1.24
     }
   ],
   "INFY": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.6,
-      "avgInOI": 1.39
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.6,
@@ -10605,14 +10600,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.34,
       "avgInOI": -0.07
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.34,
+      "avgInOI": -0.07
     }
   ],
   "BANKBARODA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.96,
-      "avgInOI": 0.44
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.91,
@@ -10657,14 +10652,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 4.07,
       "avgInOI": 3.06
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 4.07,
+      "avgInOI": 3.06
     }
   ],
   "CROMPTON": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 2.17,
-      "avgInOI": 1.69
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 2.14,
@@ -10709,14 +10704,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.49,
       "avgInOI": 0.83
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.49,
+      "avgInOI": 0.83
     }
   ],
   "TATAELXSI": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -2.6,
-      "avgInOI": 16.81
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -2.67,
@@ -10761,14 +10756,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.01,
       "avgInOI": 12.74
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.01,
+      "avgInOI": 12.74
     }
   ],
   "GODFRYPHLP": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -1.43,
-      "avgInOI": -1.82
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -1.43,
@@ -10813,14 +10808,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -1.19,
       "avgInOI": -1.77
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -1.19,
+      "avgInOI": -1.77
     }
   ],
   "LTM": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.42,
-      "avgInOI": 4.39
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.46,
@@ -10865,14 +10860,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.81,
       "avgInOI": 3.86
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.81,
+      "avgInOI": 3.86
     }
   ],
   "CUB": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 5.48,
-      "avgInOI": 6
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 5.37,
@@ -10917,14 +10912,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 7.57,
       "avgInOI": 3.29
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 7.57,
+      "avgInOI": 3.29
     }
   ],
   "MOTILALOFS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 2.09,
-      "avgInOI": 2.13
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 2.09,
@@ -10969,14 +10964,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.33,
       "avgInOI": -1.16
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.33,
+      "avgInOI": -1.16
     }
   ],
   "PIIND": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.22,
-      "avgInOI": -0.24
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.28,
@@ -11021,14 +11016,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.54,
       "avgInOI": -1.53
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.54,
+      "avgInOI": -1.53
     }
   ],
   "SBIN": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 1.4,
-      "avgInOI": 0.01
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 1.44,
@@ -11073,14 +11068,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 2.7,
       "avgInOI": 0.14
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 2.7,
+      "avgInOI": 0.14
     }
   ],
   "HCLTECH": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 0.38,
-      "avgInOI": 4.06
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 0.34,
@@ -11125,14 +11120,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 0.88,
       "avgInOI": 3.29
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 0.88,
+      "avgInOI": 3.29
     }
   ],
   "UNIONBANK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 3.02,
-      "avgInOI": 0.26
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 3.06,
@@ -11177,14 +11172,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 3.8,
       "avgInOI": -1.35
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 3.8,
+      "avgInOI": -1.35
     }
   ],
   "LAURUSLABS": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.98,
-      "avgInOI": 5.12
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.86,
@@ -11229,14 +11224,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": -0.92,
       "avgInOI": 4.27
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": -0.92,
+      "avgInOI": 4.27
     }
   ],
   "BANKINDIA": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": 3.38,
-      "avgInOI": 2.47
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": 3.47,
@@ -11281,14 +11276,14 @@
       "timestamp": "2026-12-20T02:24:35+05:30",
       "pChange": 4.35,
       "avgInOI": -0.73
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
+      "pChange": 4.35,
+      "avgInOI": -0.73
     }
   ],
   "MAHABANK": [
-    {
-      "timestamp": "2026-12-18T14:39:08+05:30",
-      "pChange": -0.32,
-      "avgInOI": -3.5
-    },
     {
       "timestamp": "2026-12-18T14:42:06+05:30",
       "pChange": -0.36,
@@ -11331,6 +11326,11 @@
     },
     {
       "timestamp": "2026-12-20T02:24:35+05:30",
+      "pChange": 0.47,
+      "avgInOI": -6.41
+    },
+    {
+      "timestamp": "2026-12-20T02:57:34+05:30",
       "pChange": 0.47,
       "avgInOI": -6.41
     }
