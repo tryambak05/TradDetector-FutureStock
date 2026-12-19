@@ -103,7 +103,7 @@ const MIN_MOMENTUM_SNAPSHOTS = 3;
 const TOP_COUNT = 30;
 
 // Change to false if you don't want an immediate scan on startup.
-let RUN_ON_START = false;
+let RUN_ON_START = true;
 
 const value: boolean = process.argv[2] === "true";
 
@@ -289,7 +289,9 @@ function calculateRankings(
   }
 
   // 3. Save historical snapshots for ALL matched stocks.
-  const timestamp = new Date().toISOString();
+  const timestamp = new Date().toLocaleString("sv-SE", {
+    timeZone: "Asia/Kolkata"
+  }).replace(" ", "T") + "+05:30";
 
   const history = updateMomentumHistory(matched, timestamp);
 
@@ -303,6 +305,7 @@ function calculateRankings(
   });
 
   // 5. Create ranked BUY / SELL lists.
+
   function createRankedList(
     candidates: typeof matched,
     direction: "BUY" | "SELL"
@@ -331,10 +334,14 @@ function calculateRankings(
           momentum,
         };
       })
-      .sort(
-        (a, b) =>
+      .sort((a, b) =>
+        direction === "BUY"
+          ? b.pChange - a.pChange ||
           b.momentum.score - a.momentum.score ||
-          Math.abs(b.pChange) - Math.abs(a.pChange)
+          a.oiRank - b.oiRank
+          : a.pChange - b.pChange ||
+          b.momentum.score - a.momentum.score ||
+          a.oiRank - b.oiRank
       )
       .slice(0, TOP_COUNT);
   }
@@ -470,70 +477,93 @@ function calculateMomentumScore(
   const isPriceAligned = (value: number) =>
     direction === "BUY" ? value > 0 : value < 0;
 
-  // 1. Price and OI alignment (40 points).
+  // 1. Price consistency (35 points).
   const alignedIntervals = intervals.filter(
-    (item) => isPriceAligned(item.priceChange) && item.oiChange > 0
+    (item) => isPriceAligned(item.priceChange)
   ).length;
 
-  const alignmentRatio = alignedIntervals / totalIntervals;
+  const priceConsistency = alignedIntervals / totalIntervals;
 
-  const alignmentScore = alignmentRatio * 40;
+  const alignmentScore = priceConsistency * 35;
 
-  // 2. Price and OI consistency (30 points).
-  const priceConsistent = intervals.filter((item) =>
-    isPriceAligned(item.priceChange)
-  ).length;
+  // 2. Directional efficiency (25 points).
+  const totalMovement = intervals.reduce(
+    (sum, item) => sum + Math.abs(item.priceChange),
+    0
+  );
 
-  const oiConsistent = intervals.filter((item) => item.oiChange > 0).length;
+  const directionalMovement = intervals.reduce(
+    (sum, item) =>
+      sum +
+      (direction === "BUY" ? item.priceChange : -item.priceChange),
+    0
+  );
 
-  const priceConsistency = priceConsistent / totalIntervals;
+  const directionalEfficiency =
+    totalMovement > 0
+      ? Math.max(0, directionalMovement / totalMovement)
+      : 0;
 
-  const oiConsistency = oiConsistent / totalIntervals;
+  const consistencyScore = directionalEfficiency * 25;
 
-  const consistencyScore = priceConsistency * 15 + oiConsistency * 15;
-
-  // 3. Smoothness (20 points).
+  // 3. Price smoothness (20 points).
   const absolutePriceMoves = intervals.map((item) =>
     Math.abs(item.priceChange)
   );
 
-  const totalMovement = absolutePriceMoves.reduce(
-    (sum, value) => sum + value,
-    0
-  );
-
   const largestMove = Math.max(...absolutePriceMoves);
 
-  const spikeRatio = totalMovement > 0 ? largestMove / totalMovement : 0;
+  const spikeRatio =
+    totalMovement > 0 ? largestMove / totalMovement : 0;
 
-  const smoothnessScore =
+  const smoothnessRatio =
     totalMovement > 0 && totalIntervals > 1
       ? Math.max(
-          0,
-          Math.min(100, ((1 - spikeRatio) / (1 - 1 / totalIntervals)) * 100)
-        ) * 0.2
+        0,
+        Math.min(
+          1,
+          (1 - spikeRatio) / (1 - 1 / totalIntervals)
+        )
+      )
       : 0;
 
-  // 4. Latest interval confirmation (10 points).
+  const smoothnessScore = smoothnessRatio * 20;
+
+  // 4. OI strength (10 points).
+  // Positive and negative OI movement have equal importance.
+  const oiStrength = intervals.map((item) =>
+    Math.min(Math.abs(item.oiChange) / 5, 1)
+  );
+
+  const oiConfirmationRatio =
+    oiStrength.reduce((sum, value) => sum + value, 0) /
+    totalIntervals;
+
+  const oiScore = oiConfirmationRatio * 10;
+
+  // 5. Latest interval confirmation (10 points).
   const latest = intervals[intervals.length - 1];
 
   let latestConfirmationScore = 0;
 
-  if (isPriceAligned(latest.priceChange) && latest.oiChange > 0) {
-    latestConfirmationScore = 10;
-  } else if (isPriceAligned(latest.priceChange)) {
-    latestConfirmationScore = 3;
+  if (isPriceAligned(latest.priceChange)) {
+    latestConfirmationScore = 7;
+
+    if (Math.abs(latest.oiChange) >= 1) {
+      latestConfirmationScore += 3;
+    }
   }
 
-  // Final score.
+  // 6. Final score (100 points).
   const score = Math.round(
     alignmentScore +
-      consistencyScore +
-      smoothnessScore +
-      latestConfirmationScore
+    consistencyScore +
+    smoothnessScore +
+    oiScore +
+    latestConfirmationScore
   );
 
-  // Spike risk classification.
+  // 7. Spike risk classification.
   let spikeRisk: "LOW" | "MEDIUM" | "HIGH";
 
   if (totalMovement === 0) {
@@ -546,12 +576,12 @@ function calculateMomentumScore(
     spikeRisk = "LOW";
   }
 
-  // Trend consistency: price direction + OI consistency.
+  // 8. Trend consistency.
   const trendConsistency = Math.round(
-    ((priceConsistency + oiConsistency) / 2) * 100
+    (priceConsistency * 0.8 + oiConfirmationRatio * 0.2) * 100
   );
 
-  // Final status.
+  // 9. Final status.
   let status: MomentumDetails["status"];
 
   if (spikeRisk === "HIGH") {
@@ -579,6 +609,8 @@ function calculateMomentumScore(
     sampleCount: snapshots.length,
   };
 }
+
+
 
 // Save JSON output
 async function saveResult(result: ScannerResult): Promise<void> {
@@ -813,8 +845,7 @@ async function start(): Promise<void> {
 
   try {
     // 11:17 AM Monday to Friday
-    cron.schedule(
-      "*/17 9-14 * * 1-5",
+    cron.schedule("*/17 9-14 * * 1-5",
       async () => {
         await stockPCRScanner();
         log("Cron scheduled: Every 11:17 minutes (Asia/Kolkata)");

@@ -1,9 +1,13 @@
 import axios from "axios";
 import * as fs from "fs";
 import * as path from "path";
+import { randomBytes } from "crypto";
+
+const fsp = fs.promises;
 
 import { generateStockPCRRatio } from "./generate-stock-pcr-ratio";
 import { NseScraper } from "./nse";
+import { generateStockPCRDivergence } from "./generate-stock-pcr-divergence";
 
 interface OptionChainSummary {
   symbol: string;
@@ -37,6 +41,20 @@ interface CombinedRankData {
   generatedAt: string;
   buy: RankedStock[];
   sell: RankedStock[];
+}
+
+// PCR Divergence
+interface PCRRecord {
+  symbol: string;
+  expiry: string;
+  type: string;
+  oiPCR: number;
+  volumePCR: number;
+}
+
+interface PCRDivergenceRecord extends PCRRecord {
+  rank: number;
+  higherRatio: number;
 }
 
 const NSE_OPTION_CHAIN_URL =
@@ -102,6 +120,8 @@ export async function stockPCRScanner(): Promise<void> {
     const OUTPUT_DIR = path.join(process.cwd(), "output");
     const OUTPUT_FILE = path.join(OUTPUT_DIR, "combined-oi-price-rank.json");
     const PCR_JSON_FILE = path.join(OUTPUT_DIR, "pcr.json");
+    const PCR_DIVERGENCE_JSON_FILE = path.join(OUTPUT_DIR, "pcr-divergence.json");
+
 
     const data: CombinedRankData = JSON.parse(
       fs.readFileSync(OUTPUT_FILE, "utf-8")
@@ -157,18 +177,35 @@ export async function stockPCRScanner(): Promise<void> {
     const sortedOutput = JSON.stringify(sortedResults, null, 2);
     console.log(sortedOutput);
 
-    const isSaved = safeWriteFile(
+    const isSavedPCRRation = await safeWriteFile(
       PCR_JSON_FILE,
       JSON.stringify(sortedResults, null, 2)
     );
-    
-    if (isSaved) {
+
+    if (isSavedPCRRation) {
       fs.copyFileSync(
         PCR_JSON_FILE,
-          "/root/KingdomServices/Projects/TradingCopilotApi/data/pcr.json"
-        );
+        "/root/KingdomServices/Projects/TradingCopilotApi/data/pcr.json"
+      );
       await generateStockPCRRatio();
     }
+
+    // PCR Divergence Report
+    const resultPCRDivergence: PCRDivergenceRecord[] = await generatePCRDivergence(sortedResults);
+
+    const isSavedPCRDivergence = await safeWriteFile(
+      PCR_DIVERGENCE_JSON_FILE,
+      JSON.stringify(resultPCRDivergence, null, 2)
+    );
+
+    if (isSavedPCRDivergence) {
+      fs.copyFileSync(
+        PCR_DIVERGENCE_JSON_FILE,
+        "/root/KingdomServices/Projects/TradingCopilotApi/data/pcr-divergence.json"
+      );
+      await generateStockPCRDivergence();
+    }
+
   } catch (error: any) {
     console.error("PCR FILE WRITE ERROR:", error);
     console.error("Error Code:", error.code);
@@ -177,31 +214,62 @@ export async function stockPCRScanner(): Promise<void> {
   }
 }
 
-function safeWriteFile(
+async function generatePCRDivergence(
+  records: OptionChainSummary[],
+  minRatio = 1.5
+): Promise<PCRDivergenceRecord[]> {
+  return records
+    .map(item => ({
+      ...item,
+      oiPCR: item.CE.totOI > 0 ? item.PE.totOI / item.CE.totOI : 0,
+      volumePCR: item.CE.totVol > 0 ? item.PE.totVol / item.CE.totVol : 0
+    }))
+    .filter(item => item.oiPCR > 0 && item.volumePCR > 0)
+    .map(item => ({
+      symbol: item.symbol,
+      expiry: item.expiry,
+      type: item.type,
+      oiPCR: item.oiPCR,
+      volumePCR: item.volumePCR,
+      higherRatio: Math.max(
+        item.oiPCR / item.volumePCR,
+        item.volumePCR / item.oiPCR
+      )
+    }))
+    .filter(item => item.higherRatio >= minRatio)
+    .sort((a, b) => b.higherRatio - a.higherRatio)
+    .map((item, index) => ({
+      ...item,
+      oiPCR: Number(item.oiPCR.toFixed(3)),
+      volumePCR: Number(item.volumePCR.toFixed(3)),
+      rank: index + 1,
+      higherRatio: Number(item.higherRatio.toFixed(3))
+    }));
+}
+
+async function safeWriteFile(
   filePath: string,
   content: string
-): boolean {
+): Promise<boolean> {
+  const tempFile = `${filePath}.${process.pid}.${randomBytes(4).toString("hex")}.tmp`;
+
   try {
-    const directory = path.dirname(filePath);
-
-    // Ensure directory exists
-    fs.mkdirSync(directory, { recursive: true });
-
-    // Create unique temporary filename
-    const tempFile = `${filePath}.${process.pid}.tmp`;
-
-    // Write temporary file
-    fs.writeFileSync(tempFile, content, "utf-8");
-
-    // Atomically replace original file
-    fs.renameSync(tempFile, filePath);
+    await fsp.mkdir(path.dirname(filePath), { recursive: true });
+    await fsp.writeFile(tempFile, content, "utf-8");
+    await fsp.rename(tempFile, filePath);
 
     console.log(`File successfully saved: ${filePath}`);
-
     return true;
 
   } catch (error) {
     console.error("File write failed:", filePath, error);
+
+    try {
+      await fsp.unlink(tempFile);
+    } catch (e) {
+      // temp file may not exist, ignore
+    }
+
     return false;
   }
 }

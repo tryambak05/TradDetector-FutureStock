@@ -1,0 +1,173 @@
+[
+  {
+    "symbol": "UPL",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "oiPCR": 0.461,
+    "volumePCR": 0.136,
+    "higherRatio": 3.391,
+    "rank": 1
+  },
+  {
+    "symbol": "APARINDS",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 0.43,
+    "volumePCR": 1.212,
+    "higherRatio": 2.819,
+    "rank": 2
+  },
+  {
+    "symbol": "WAAREEENER",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "oiPCR": 0.368,
+    "volumePCR": 0.971,
+    "higherRatio": 2.643,
+    "rank": 3
+  },
+  {
+    "symbol": "SONACOMS",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "oiPCR": 0.862,
+    "volumePCR": 0.333,
+    "higherRatio": 2.588,
+    "rank": 4
+  },
+  {
+    "symbol": "LUPIN",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 0.837,
+    "volumePCR": 0.35,
+    "higherRatio": 2.39,
+    "rank": 5
+  },
+  {
+    "symbol": "RADICO",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "oiPCR": 0.345,
+    "volumePCR": 0.8,
+    "higherRatio": 2.318,
+    "rank": 6
+  },
+  {
+    "symbol": "CIPLA",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 0.682,
+    "volumePCR": 0.306,
+    "higherRatio": 2.23,
+    "rank": 7
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 0.907,
+    "volumePCR": 0.448,
+    "higherRatio": 2.023,
+    "rank": 8
+  },
+  {
+    "symbol": "PREMIERENE",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "oiPCR": 0.496,
+    "volumePCR": 0.965,
+    "higherRatio": 1.946,
+    "rank": 9
+  },
+  {
+    "symbol": "BSE",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 1.06,
+    "volumePCR": 0.546,
+    "higherRatio": 1.943,
+    "rank": 10
+  },
+  {
+    "symbol": "PERSISTENT",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 0.803,
+    "volumePCR": 0.436,
+    "higherRatio": 1.841,
+    "rank": 11
+  },
+  {
+    "symbol": "MOTILALOFS",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 0.653,
+    "volumePCR": 0.359,
+    "higherRatio": 1.821,
+    "rank": 12
+  },
+  {
+    "symbol": "PNB",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 0.761,
+    "volumePCR": 0.451,
+    "higherRatio": 1.686,
+    "rank": 13
+  },
+  {
+    "symbol": "NATIONALUM",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 0.646,
+    "volumePCR": 0.385,
+    "higherRatio": 1.679,
+    "rank": 14
+  },
+  {
+    "symbol": "CANBK",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 0.569,
+    "volumePCR": 0.346,
+    "higherRatio": 1.644,
+    "rank": 15
+  },
+  {
+    "symbol": "CGPOWER",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "oiPCR": 0.618,
+    "volumePCR": 0.381,
+    "higherRatio": 1.622,
+    "rank": 16
+  },
+  {
+    "symbol": "BANKBARODA",
+    "expiry": "29-Dec-2026",
+    "type": "BUY",
+    "oiPCR": 0.949,
+    "volumePCR": 0.595,
+    "higherRatio": 1.597,
+    "rank": 17
+  },
+  {
+    "symbol": "INDUSTOWER",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "oiPCR": 0.627,
+    "volumePCR": 0.397,
+    "higherRatio": 1.578,
+    "rank": 18
+  },
+  {
+    "symbol": "INDIGO",
+    "expiry": "29-Dec-2026",
+    "type": "SELL",
+    "oiPCR": 0.55,
+    "volumePCR": 0.863,
+    "higherRatio": 1.569,
+    "rank": 19
+  }
+]
